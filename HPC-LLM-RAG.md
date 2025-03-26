@@ -105,7 +105,8 @@ By combining **retrieval** with **generation**, RAG **significantly improves res
 1️⃣ Click **Terminal** in JupyterLab.    
 2️⃣ Run the following commands:    
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e47823-3c90-8011-8100-ee17baede0a2)
 
 ```bash
 # Install Pandas, a powerful library for data manipulation and analysis, 
@@ -156,6 +157,8 @@ unzip google-playstore-apps.zip
 # List extracted files to confirm successful download
 ls -lh  
 ```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
+
 3️⃣ **Click Run (▶) and check the output!** 
 
 ✅ **Now you have installed dependencies and downloaded the dataset! 🎉**
