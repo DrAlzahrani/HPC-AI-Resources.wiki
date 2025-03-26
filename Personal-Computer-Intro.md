@@ -153,6 +153,23 @@ print("Nice to meet you, " + name + "!")
 ⚠ **Warning:** Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.
 - [Fundamental AI Concepts](https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/)
 - [Fundamentals of Generative AI](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/)      
-  
+ 
+### 🔗 **Additional AI Resources** 📚   
+- [Google Colab Guide](https://colab.research.google.com/)     
+- [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>
+- [W3Schools Data Science Introduction](https://www.w3schools.com/datascience/ds_introduction.asp)
+- [Microsoft: Fundamentals of Generative AI](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/)      
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
+
+---
+
+### 📝 Workshop Feedback Survey 
+
+Thanks for completing this workshop!🎆
+
+We'd love to hear what you think so we can make future workshops even better. 💡
+
+📌 **[Survey link]**
+
+---
