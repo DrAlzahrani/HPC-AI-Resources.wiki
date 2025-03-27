@@ -211,10 +211,10 @@ AI **won't replace humans**, but **it will change jobs**. We must **train AI fai
  
 ### 🔗 **Additional AI Resources** 📚   
 
-- [Google Colab: Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)     
-- [Python Introduction](https://www.w3schools.com/python/python_intro.asp)](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons "Previous" and "Next" to navigate the tutorial and avoid ads.)<br>   
-- [AI for Beginners (Microsoft)](https://microsoft.github.io/AI-For-Beginners/?id=other-curricula)](https://microsoft.github.io/AI-For-Beginners/?id=other-curricula)
-- [Responsible AI by Microsoft](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices/)](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices/)
+- [Google Colab: Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)     
+- [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>   
+- [AI for Beginners (Microsoft)](https://microsoft.github.io/AI-For-Beginners/?id=other-curricula)
+- [Responsible AI by Microsoft](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices/)
 
 🚀 Keep exploring AI and **stay curious!**  
 
