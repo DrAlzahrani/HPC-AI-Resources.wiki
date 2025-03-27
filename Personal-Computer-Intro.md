@@ -53,7 +53,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 
 🔹 **Jupyter = Digital Lab Notebook for AI & Coding!** 🚀
 
-### Open Google Colab
+### 🚀 **Step 1: Open Google Colab**
 1️⃣ Open your browser and go to  **[Google Colab](https://colab.research.google.com/)**.  
 2️⃣ Click **+ New notebook**.
 
@@ -64,15 +64,16 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 ### 🔹 Print a Message 📢 
 ### **➕🐍 Add a New Code Cell**                              
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
-2️⃣ Copy and paste the following into the new code cell.     
-     
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e013-a50c-800b-9a61-0f0db5dbbc8f)
+2️⃣ Copy and paste the following into the new code cell.    
+      
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b2ac-9fc4-800e-bd82-c8dd2d9e8619)       
 ```python
 # The print function outputs the message to the screen
 print("Hello AI World!")  
 ```
-3️⃣ Click **Run** (▶) and check the output!   
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d10831-ef2c-800e-af89-1b0241fc58ce)  
 
+3️⃣ ▶ Click **Run** (▶) and check the output!   
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
 ---
@@ -80,9 +81,9 @@ print("Hello AI World!")
 ### 🔹 Do Basic Math ➕➖
 ### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** to add another code cell.  
-2️⃣ Copy and paste the following code into the new code cell.       
-
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e086-ded8-800b-b212-823aaa87f594) 
+2️⃣ Copy and paste the following code into the new code cell.  
+     
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b3c9-02d0-800e-9040-48507ab4de7f)      
 ```python
 # Assigning the value 10 to variable 'a'
 a = 10
@@ -96,18 +97,19 @@ sum = a + b
 # Printing the result of the sum to the screen
 print("The sum is:", sum)  
 ```
-3️⃣ Click **Run** (▶) and check the output.     
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d1089c-6ebc-800e-ad20-492feda68d7f) 
 
+3️⃣ ▶ Click **Run** (▶) and check the output.     
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
 
 ---
 
 ### 🔹 AI-Powered Interaction 🤖  
-### **➕🐍 Add a New Code Cell**          
+### **➕🐍 Add a New Code Cell**       
 1️⃣ Click **+ Code** to add another code cell.  
-2️⃣ Copy and paste the following code into the new code cell.     
-          
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d0e0db-22c8-800b-9caa-470c6045d528)
+2️⃣ Copy and paste the following code into the new code cell.  
+             
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b4d3-7390-800e-89f7-a15c444f0556)   
 ```python
 # Asking the user for their name and storing the input in the variable 'name'
 name = input("What’s your name? ")
@@ -115,11 +117,13 @@ name = input("What’s your name? ")
 # Printing a greeting message that includes the user's name
 print("Nice to meet you, " + name + "!")  
 ```
-3️⃣ Click **Run** (▶) , then type your name in the box that appears and hit Enter
-  
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d108fb-2c58-800e-8dd3-845a2888eedf)
+
+3️⃣▶ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
 ✅ AI will greet you with: `Nice to meet you, [Your Name]!   
 
 🎯 **Challenge:** Modify the message or numbers and rerun!
+
 💡 **Extra Tip:** Google Colab allows you to run one code block at a time. If something goes wrong, just re-run the block!  
 
 ---
@@ -145,8 +149,10 @@ print("Nice to meet you, " + name + "!")
 ✅ We wrote Python code: printing, doing math, and taking user input 🐍✍️  
 ✅ We trained an AI—without writing any code! 🎓🤖   
   
-🚀 **Next Workshop:** [📊 Visualize AI Data!](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-data-exploration)
- 
+🚀 **Next Workshop:** [📊 Visualize AI Data!](#)
+
+---
+
 ### 🔗 **Additional AI Resources** 📚   
 - [Google Colab Guide](https://colab.research.google.com/)     
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>
