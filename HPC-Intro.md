@@ -278,6 +278,7 @@ print("Nice to meet you, " + name + "!")
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons "Previous" and "Next" to navigate the tutorial and avoid ads.)<br>      
 - [Microsoft: Fundamentals of Generative AI](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/)  
 - [ACCESS CI](https://access-ci.org/get-started/for-educators/) (Free access to HPC for all using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government program)
+
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
 
 ---
