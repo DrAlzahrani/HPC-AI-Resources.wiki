@@ -68,7 +68,7 @@ Libraries save time and reduce errors by providing tested tools.
 1️⃣ Click **+ Code** in the top left to add a new code cell.\
 2️⃣ Copy and paste the following code into the new code cell:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11423-42b4-8011-94af-bca7e583a7e4)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c441-7d40-8011-9a91-00cd12ce6b51)
 
 ```python
 # Import the Pandas library to handle data
@@ -85,6 +85,8 @@ data = pd.DataFrame({
 # Display the dataset as a table
 data
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11423-42b4-8011-94af-bca7e583a7e4)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -103,7 +105,8 @@ data
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d114b8-a10c-8011-90b6-d0d926d484ef)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c5b1-eccc-8011-a4b3-1b72ada8e28d)
+
 ```python
 # Fill missing values with the column average (only for numeric columns)
 data.fillna(data.select_dtypes(include=['number']).mean(), inplace=True)  # Replace NaN with column averages
@@ -111,6 +114,8 @@ data.fillna(data.select_dtypes(include=['number']).mean(), inplace=True)  # Repl
 # Show the cleaned dataset
 data  # Display the updated table
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d114b8-a10c-8011-90b6-d0d926d484ef)
 
 3️⃣ **Click Run (▶) and check the output.** 
 
@@ -126,12 +131,13 @@ data  # Display the updated table
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11506-359c-8011-9bfa-6fbdef1b9a4f)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c5fb-23f4-8011-bd28-c2866809e5a2)
 
 ```python
 # Show basic statistics about the dataset
 data.describe()  # This provides mean, min, max, and other useful statistics
 ```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11506-359c-8011-9bfa-6fbdef1b9a4f)
 
 3️⃣ **Click Run (▶) to check the output.**
 
@@ -147,12 +153,14 @@ data.describe()  # This provides mean, min, max, and other useful statistics
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11558-66c0-8011-b65c-0a182f029c75)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c63c-7de0-8011-94ab-763ff73678f8)
 
 ```python
 # Sort students by their scores in descending order (highest first)
 data.sort_values(by="Score", ascending=False)
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11558-66c0-8011-b65c-0a182f029c75)
 
 3️⃣ **Click Run (▶) to check the output**
 
@@ -169,7 +177,7 @@ data.sort_values(by="Score", ascending=False)
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11592-09a0-8011-91e1-e760be39df24)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c6ac-d528-8011-bbeb-cec6f5fcb318)
 
 ```python
 # Import visualization libraries
@@ -181,6 +189,8 @@ sns.barplot(x=data["Name"], y=data["Score"])  # Draw a bar chart comparing score
 plt.title("Student Scores")  # Add a title to the chart
 plt.show()  # Show the graph
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11592-09a0-8011-91e1-e760be39df24)
 
 3️⃣ **Click Run (▶) and check the output.**
 
@@ -195,7 +205,7 @@ plt.show()  # Show the graph
 4️⃣ Click **+ Code** to add another code cell.\
 5️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d115c6-76d8-8011-bf4a-a5c71eff8201)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c6f7-8f18-8011-a647-af7b508c2a6d)
 
 ```python
 # Import visualization libraries
@@ -207,6 +217,8 @@ sns.scatterplot(x=data["Age"], y=data["Score"])  # Draw a scatter plot showing r
 plt.title("Age vs. Score")  # Add a title to the chart
 plt.show()  # Show the graph
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d115c6-76d8-8011-bf4a-a5c71eff8201)
 
 6️⃣ **Click Run (▶) and check the output**
 
