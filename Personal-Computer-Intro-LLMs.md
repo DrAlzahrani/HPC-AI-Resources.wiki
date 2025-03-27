@@ -69,7 +69,6 @@ predicting words based on context.
 ## 💻  Step 1: Open Google Colab
 
 1️⃣  Open [Google Colab](https://colab.research.google.com/)  
-
 2️⃣  Click **+ New Notebook**  
 
 ## 📚  Step 2: Import Required Libraries
@@ -77,7 +76,6 @@ predicting words based on context.
 ### **➕ 🐍  Add a New Code Cell**         
 
 1️⃣  Click **+ Code** in the top left to add a new code cell.  
-
 2️⃣  Copy and paste the following code into the new code cell.  
 
 🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/share/67e505fd-7298-800b-a710-446755328d7b) 
@@ -115,7 +113,6 @@ print(output)
 ### **➕ 🐍  Add a New Code Cell**           
 
 1️⃣  Click **+ Code** in the top left to add a new code cell.  
-
 2️⃣  Copy and paste the following code into the new code cell.  
 
 🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/share/67e507c7-a58c-800b-b183-3ec8627ee76a)
@@ -169,7 +166,6 @@ print("Generated text:\n", generated_text)
 ### **➕ 🐍  Add a New Code Cell**         
 
 1️⃣  Click **+ Code** in the top left to add a new code cell.  
-
 2️⃣  Copy and paste the following code into the new code cell.  
 
 🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/share/67e508c2-7e60-800b-a9ea-91b48ed3d183)
@@ -229,7 +225,6 @@ start with “In a haunted bakery...” or “The cat who ruled the internet...�
 ### **➕ 🐍  Add a New Code Cell**           
 
 1️⃣  Click **+ Code** in the top left to add a new code cell.  
-
 2️⃣  Copy and paste the following code into the new code cell. 
 
  
