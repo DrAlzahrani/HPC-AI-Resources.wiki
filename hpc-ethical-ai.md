@@ -43,7 +43,7 @@
 
 ## 🔍 **2: Access HPC Terminal via JupyterHub**
 
-1️⃣ Go to [[CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/)](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [[ACCESS CI](https://allocations.access-ci.org/get-your-first-project)](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like Jupyter for classroom use.<br>
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you are a learner or educator at CSUSB. Otherwise, have an educator from your school create an account for you using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support [ACCESS CI](https://allocations.access-ci.org/get-your-first-project), a U.S. government program that provides free access to HPC resources.<br>
 2️⃣ Click **CI Logon** to log in using your school account.<br>
 3️⃣ Select the GPU model that best fits your needs.<br>
 4️⃣ After logging in, Welcome to JupyterLab.<br>
@@ -108,7 +108,7 @@ We are working with **huge datasets** that require powerful GPUs for efficient c
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67d32091-ab88-8008-8f6d-e022ed28c630)](https://chatgpt.com/share/67d32091-ab88-8008-8f6d-e022ed28c630)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4be16-9ac4-8011-8764-edc272c960e7)
 
 ```python
 import torch  # Import PyTorch for tensor operations and model training
@@ -147,6 +147,9 @@ try:
 except Exception as e:
     print(f"Error loading dataset: {e}")
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e4bddd-c608-8011-8e0b-ec3d21bbcd7d)
+
 3️⃣ **Click Run (▶) and check the output!** 
 
 ✅ Dataset Loaded Successfully! You should now see the number of images available in the LAION-5B dataset. 🖼️📊🎉
@@ -161,7 +164,7 @@ except Exception as e:
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c)](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4be72-52a8-8011-9d84-e0375582f41c)
 
 ```python
 from transformers import ViTForImageClassification, ViTFeatureExtractor  # Import ViT model and feature extractor
@@ -177,6 +180,8 @@ model.to(device)
 print("Pre-trained Vision Transformer Model Loaded! 🚀")
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c)
+
 3️⃣ **Click Run (▶) and check the output!** 
 
 ✅ Pre-trained Vision Transformer Model Loaded! Your ViT model is now ready for image classification. 🚀🎉
@@ -188,7 +193,7 @@ print("Pre-trained Vision Transformer Model Loaded! 🚀")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bedf-b9d4-8011-9376-e2ee4c12a225)
 
 ```python
 import torch.optim as optim  # Import optimizers from PyTorch
@@ -219,6 +224,9 @@ for epoch in range(5):
 
 print("Training Complete! 🚀")
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)
+
 3️⃣ **Click Run (▶) and check the output!** 
 
 ✅ Training Complete! Your Vision Transformer model has been trained for 5 epochs. 🚀📊🎉
@@ -237,7 +245,7 @@ print("Training Complete! 🚀")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bf86-5464-8011-811b-2a996011e271)
 
 ```python
 import numpy as np  # Import NumPy for array operations
@@ -277,6 +285,9 @@ fairness_results = evaluate_fairness(y_pred, y_true, sensitive_attr)
 # Print fairness evaluation results
 print("Fairness Evaluation Results:", fairness_results)
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)
+
 
 3️⃣ **Click Run (▶) and check the output!** 
 
