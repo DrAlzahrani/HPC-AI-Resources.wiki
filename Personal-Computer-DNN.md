@@ -408,8 +408,7 @@ print(f"Predicted class: {predicted_class} 🎯")
 ### 🔗 **Additional AI Resources** 📚   
 
 - [Google Colab Guide](https://colab.research.google.com/)     
-- [Python Introduction](https://www.w3schools.com/python/python_intro.asp)<br>
-⚠ **Warning:** Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.      
+- [Python Introduction](https://www.w3schools.com/python/python_intro.asp)(Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>   
 - [Google Machine Learning Crash Course - Neural Networks](https://developers.google.com/machine-learning/crash-course/neural-networks)   
 - [IBM Deep Learning](https://www.ibm.com/think/topics/deep-learning)
 
