@@ -177,7 +177,7 @@ ls -lh
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1d6c-9c98-8004-8d4e-71cacaa3d24d)    
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bb8a-5610-8011-8921-f5442b100e1a)
 
 ```python
 # Import Pandas for data handling
@@ -192,6 +192,9 @@ playstore_df = pd.read_csv(dataset_path)
 # Display first few rows
 print(playstore_df.head())  
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1d6c-9c98-8004-8d4e-71cacaa3d24d)  
+
 3️⃣ Click **Run** (▶) and check the output.
 
 ✅ **You should now see your dataset displayed!** 🎉
@@ -202,7 +205,7 @@ print(playstore_df.head())
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1dbe-8580-8004-8d58-e95625a51e73)    
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bbce-aa0c-8011-9700-2634b4c45493)
 
 ```python
 # Check for missing values in the dataset - this helps identify data quality issues
@@ -220,6 +223,9 @@ playstore_df.drop_duplicates(inplace=True)
 # Display cleaned dataset
 print(playstore_df.head())  
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1dbe-8580-8004-8d58-e95625a51e73)   
+
 3️⃣ Click **Run** (▶) and check the output.
 
 ✅ **Now your dataset is clean and ready for retrieval-augmented generation.**
@@ -234,13 +240,16 @@ print(playstore_df.head())
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:    
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1e19-a334-8004-b603-1f7d4a2034a2)    
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bc04-3d20-8011-a0d5-b75cba9c9740)
 
 ```python
 # Import required Hugging Face and FAISS libraries
 from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration  
 import faiss  
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1e19-a334-8004-b603-1f7d4a2034a2)    
+
 3️⃣ Click **Run** (▶) to import the libraries.
 
 ✅ Libraries imported successfully! You're now ready to use RAG for retrieval-augmented generation. 🚀🎉
@@ -251,7 +260,7 @@ import faiss
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1e75-6a94-8004-b865-f43171fe3604)    
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bc4d-c320-8011-9d20-d68625d6d2eb)
 
 ```python
 # Define tokenizer model name
@@ -266,6 +275,9 @@ generation_model = "gpt2"
 # Load text generation model
 model = pipeline("text-generation", model=generation_model)  
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1e75-6a94-8004-b865-f43171fe3604)  
+
 3️⃣ Click **Run** (▶) to load the pre-trained model.
 
 ✅ Tokenizer and generation model loaded successfully! You're now ready to generate text with RAG and GPT-2. 🚀🎉
@@ -274,9 +286,9 @@ model = pipeline("text-generation", model=generation_model)
   
 ### **➕🐍 Add a New Code Cell**    
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
-2️⃣ Copy and paste the following code:  
-
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1ebe-2cf4-8004-98f1-4f71c9d6d1ab)    
+2️⃣ Copy and paste the following code: 
+ 
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bc8b-714c-8011-b49b-e0f47c88738c)
 
 ```python
 # Define a user query
@@ -291,6 +303,8 @@ input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")
 retrieved_docs = None  
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1ebe-2cf4-8004-98f1-4f71c9d6d1ab)    
+
 3️⃣ Click **Run** (▶) to retrieve information.
 
 ✅ Query tokenized successfully! Your input is now ready for processing. 🔍🎉
@@ -304,8 +318,8 @@ retrieved_docs = None
 ### **➕🐍 Add a New Code Cell**    
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code: 
- 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1f35-4c38-8004-b5dd-9f91a69c3fa2)    
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bcca-7c64-8011-b49a-d82a18b2b90b)
 
 ```python
 # Generate response based on retrieved documents
@@ -317,6 +331,9 @@ generated_response = output[0]['generated_text']
 # Print generated answer
 print("Generated Answer:", generated_response)  
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1f35-4c38-8004-b5dd-9f91a69c3fa2)    
+
 3️⃣ Click **Run** (▶) to generate a response.
 
 ✅ Response generated successfully! You should now see the AI-generated answer based on the query. 💡🎉
@@ -328,8 +345,8 @@ print("Generated Answer:", generated_response)
 ### **➕🐍 Add a New Code Cell**    
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
-
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1f85-ef38-8004-88b3-972f1e37ca9f)    
+ 
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bd03-6db8-8011-9561-b17cb2082979)
 
 ```python
 # Import visualization libraries
@@ -351,6 +368,9 @@ plt.title("Distribution of App Categories in Google Playstore")
 # Display the plot
 plt.show()  
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1f85-ef38-8004-88b3-972f1e37ca9f)   
+
 3️⃣ Click **Run** (▶) and check the output.
 
 ✅ **You should see a distribution of app categories.**
