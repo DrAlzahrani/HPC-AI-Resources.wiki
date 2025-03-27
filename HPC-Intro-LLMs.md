@@ -208,7 +208,7 @@ generator = pipeline(task, model=model_name)
 
 5️⃣  Generate text based on a given prompt:
 
-[ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f5a6-0448-800b-83d0-8682877726e2)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f5a6-0448-800b-83d0-8682877726e2)
 
 ```python
 
