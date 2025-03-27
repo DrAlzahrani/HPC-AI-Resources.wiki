@@ -91,7 +91,7 @@ By combining **retrieval** with **generation**, RAG **significantly improves res
 
 ## 🔍 **2: Access HPC Terminal via JupyterHub**
 
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like Jupyter for classroom use.<br>
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://access-ci.org/get-started/for-educators/) program, which provides free access to computing tools like Jupyter for classroom use.<br>
 2️⃣ Click **CI Logon** to log in using your school account.<br>
 3️⃣ Select the GPU model that best fits your needs.<br>
 4️⃣ After logging in, Welcome to JupyterLab.<br>
@@ -395,7 +395,7 @@ plt.show()
 - [Project Jupyter Documentation](https://docs.jupyter.org/en/latest/)     
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons "Previous" and "Next" to navigate the tutorial and avoid ads.)<br>      
 - [Microsoft: RAG and Knowledge Retrieval Fundamentals](https://learn.microsoft.com/en-us/shows/rag-time-ai-learning/rag-and-knowledge-retrieval-fundamentals)
-- [ACCESS CI](https://access-ci.org/) (Free access to HPC for all using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government program)<br>
+- [ACCESS CI](https://access-ci.org/get-started/for-educators/) (Free access to HPC for all using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government program)<br>
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
 
