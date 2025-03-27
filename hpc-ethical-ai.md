@@ -7,7 +7,7 @@
 
 ## 📌 **What You Will Learn** 🧠💡  
 
-✅ Understanding **Ethical AI** and its challenges (bias, fairnes, explainability) 🤖 <br>
+✅ Understanding **Ethical AI** and its challenges (bias, fairness, explainability) 🤖 <br>
 ✅ Exploring **HPC** as a solution for training large AI models responsibly 💻 <br>
 ✅ Training AI models on large-scale datasets using **multi-GPU HPC clusters** 🏗️ <br> 
 ✅ Evaluating AI fairness, transparency, and accountability 🔍  <br>
@@ -37,13 +37,13 @@
 ### 🌍 **Future Trends in Ethical AI**
 - **Explainable AI (XAI)**: Making AI decision-making understandable.
 - **Regulatory Frameworks**: EU AI Act, AI Ethics Guidelines from NIST, UNESCO.
-- **Sustainable AI**: Reducing AI’s carbon footprint through efficient HPC utilization.
+- **Sustainable AI**: Reducing AI's carbon footprint through efficient HPC utilization.
 
 ---
 
 ## 🔍 **2: Access HPC Terminal via JupyterHub**
 
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like Jupyter for classroom use.<br>
+1️⃣ Go to [[CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/)](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [[ACCESS CI](https://allocations.access-ci.org/get-your-first-project)](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like Jupyter for classroom use.<br>
 2️⃣ Click **CI Logon** to log in using your school account.<br>
 3️⃣ Select the GPU model that best fits your needs.<br>
 4️⃣ After logging in, Welcome to JupyterLab.<br>
@@ -53,30 +53,30 @@
 
 ## 🔍 **3. Hands-on: Loading a Large Dataset on HPC**
 
-We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
+We will use CSUSB's High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
 
-## 🚀 **Step 1**: Log In to HPC with CI Logon 🔐
+## 🚀 **Step 1**: Log In to HPC with [CI Logon](https://csusb-hpc.nrp-nautilus.io/) 🔐
 
-Let’s get you authenticated! Here’s how:
+Let's get you authenticated! Here's how:
 
 1️⃣ Go to the CI Logon Portal
 
 - Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.
-- Click Sign in with CILogon
+- Click Sign In with CI Logon
 
 2️⃣ Select Your Identity Provider & Log In
 
 - Choose "California State University, San Bernardino" 🎓 from the dropdown.
 - Check "Remember this selection" to save time next login. ✅
-- Click Log On to proceed. 🚀
+- Click Log in to proceed. 🚀
 
 ## 🖥️ **Step 2**: Launch Your JupyterHub Server
 
-Your HPC Jupyter environment is ready—let’s start coding!
+Your HPC Jupyter environment is ready—let's start coding!
 
 1️⃣ Check Out the Launcher Page
 
-- You’ll see several options like:
+- You'll see several options like:
 - Notebook: Start a Jupyter Notebook (e.g., Python 3 🐍).
 - Console: Open a Python console for quick commands 📟.
 - Other: Access Terminal, Text File, Markdown File, or Help 📚.
@@ -91,7 +91,7 @@ Your HPC Jupyter environment is ready—let’s start coding!
 - Type your Python code and press Shift + Enter to run.
 - Save often to keep your work safe! 💾
 
-❓ **Why Use 2 GPU Cores and RTX A5000?**
+❓ **Why Use 2 GPUs and RTX A5000?**
 
 We are working with **huge datasets** that require powerful GPUs for efficient computation. 
 
@@ -108,7 +108,7 @@ We are working with **huge datasets** that require powerful GPUs for efficient c
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d32091-ab88-8008-8f6d-e022ed28c630)
+🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67d32091-ab88-8008-8f6d-e022ed28c630)](https://chatgpt.com/share/67d32091-ab88-8008-8f6d-e022ed28c630)
 
 ```python
 import torch  # Import PyTorch for tensor operations and model training
@@ -140,9 +140,12 @@ train_loader = torch.utils.data.DataLoader(
     pin_memory=True  # Optimize memory usage when using a GPU
 )
 
-# Print dataset statistics
-print(f"Dataset Loaded: LAION-5B with {len(train_dataset)} images")
-
+# Error handling before printing dataset statistics
+try:
+    dataset_size = len(train_dataset)
+    print(f"Dataset Loaded: LAION-5B with {dataset_size} images")
+except Exception as e:
+    print(f"Error loading dataset: {e}")
 ```
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -158,7 +161,7 @@ print(f"Dataset Loaded: LAION-5B with {len(train_dataset)} images")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c)
+🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c)](https://chatgpt.com/share/67d320de-a97c-8008-8699-cb158b0c191c)
 
 ```python
 from transformers import ViTForImageClassification, ViTFeatureExtractor  # Import ViT model and feature extractor
@@ -171,13 +174,12 @@ model = ViTForImageClassification.from_pretrained("google/vit-base-patch16-224")
 model.to(device)
 
 # Print confirmation message
-print("Bias-aware Vision Transformer Model Loaded! 🚀")
-
+print("Pre-trained Vision Transformer Model Loaded! 🚀")
 ```
 
 3️⃣ **Click Run (▶) and check the output!** 
 
-✅ Bias-aware Vision Transformer Model Loaded! Your ViT model is now ready for image classification. 🚀🎉
+✅ Pre-trained Vision Transformer Model Loaded! Your ViT model is now ready for image classification. 🚀🎉
 
 ## 🚀 Step 2: Train the Model with Ethical AI Constraints
 
@@ -186,7 +188,7 @@ print("Bias-aware Vision Transformer Model Loaded! 🚀")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)
+🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)](https://chatgpt.com/share/67d3210a-0f70-8008-9557-cccb6f04276a)
 
 ```python
 import torch.optim as optim  # Import optimizers from PyTorch
@@ -216,7 +218,6 @@ for epoch in range(5):
     print(f"Epoch {epoch+1}: Loss {running_loss:.4f}")
 
 print("Training Complete! 🚀")
-
 ```
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -236,7 +237,7 @@ print("Training Complete! 🚀")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)
+🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)](https://chatgpt.com/share/67d3213c-6f40-8008-8452-6177d208a5a4)
 
 ```python
 import numpy as np  # Import NumPy for array operations
@@ -275,7 +276,6 @@ fairness_results = evaluate_fairness(y_pred, y_true, sensitive_attr)
 
 # Print fairness evaluation results
 print("Fairness Evaluation Results:", fairness_results)
-
 ```
 
 3️⃣ **Click Run (▶) and check the output!** 
