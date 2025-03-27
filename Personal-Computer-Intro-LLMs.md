@@ -102,7 +102,7 @@ print(output)
   
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -157,7 +157,7 @@ print("Generated text:\n", generated_text)
 
 
 ```
-  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4ed8a-b0ac-800b-b172-17a1492d822c)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4ed8a-b0ac-800b-b172-17a1492d822c)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -209,7 +209,7 @@ generated_text = tokenizer.decode(generated_output[0], skip_special_tokens=True)
 print("Generated Text:\n", generated_text)
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/c/67e4eea8-1084-800b-a745-cb7a37aa9387)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4eea8-1084-800b-a745-cb7a37aa9387)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -267,7 +267,7 @@ print(f"Answer: {answer['answer']}")
 
 ```
 
-[ChatGPT explanation for the code](https://chatgpt.com/c/67e4efa3-ac7c-800b-a8ec-1bcc84fd3fd9)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4efa3-ac7c-800b-a8ec-1bcc84fd3fd9)
 
 
 3️⃣  **Click Run (▶) and check the output!** 
