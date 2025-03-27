@@ -352,18 +352,6 @@ inspect_retrieved_documents(query)
 ✅ Implement **Retrieval-Augmented Generation (RAG)** to improve text generation.  
 ✅ Use **Hugging Face** for easy access to pre-trained models and retrieval systems.  
 
-### 🤔 **Key Concepts to Remember:**
-1. RAG combines **retrieval** (finding information) with **generation** (creating answers).
-2. The retriever component searches a knowledge base for relevant information.
-3. Retrieved documents provide context to the model, improving answer quality.
-4. RAG helps reduce hallucinations by grounding responses in retrieved facts.
-
-### 🚀 **Ideas to Extend This Project:**
-- Create a custom knowledge base with your own documents
-- Fine-tune the RAG model on a specific domain
-- Implement a user interface for your RAG system
-- Experiment with different retrieval methods
-
 🚀 **Next Workshop:** [🔍 Ethical AI & Future Trends](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-ethical-ai)  
 
 ### 🔗 **Additional AI Resources** 📚   
