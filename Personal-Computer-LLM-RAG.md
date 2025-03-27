@@ -110,7 +110,7 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4ac60-f484-8011-ba1b-81a3881df8bc)
 
 ```python
 # Import Hugging Face login module
@@ -120,6 +120,8 @@ from huggingface_hub import notebook_login
 # Trigger login prompt to authenticate with your access token
 notebook_login()  
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57)
 
 3️⃣ **Click Run (▶) and follow the instructions.**  
 
