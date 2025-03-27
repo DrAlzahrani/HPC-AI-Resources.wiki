@@ -31,7 +31,7 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 Once you sign in to the CSUSB HPC portal, follow these steps to configure and launch your server:
 
 ### Step 1: Access the HPC JupyterHub   
-1️⃣ Log into [CSUSB HPC Portal](https://csusb-hpc.nrp-nautilus.io/) using your school credentials.   
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://access-ci.org/get-started/for-educators/) program, which provides free access to computing tools like Jupyter for classroom use.<br>
 2️⃣ Click CI Logon and authenticate.
 
 ### Step 2: Configure Your Server   
