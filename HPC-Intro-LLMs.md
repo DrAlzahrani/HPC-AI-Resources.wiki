@@ -53,16 +53,14 @@ Once you sign in to the CSUSB HPC portal, follow these steps to configure and la
 
 ---
 
-# 🔧  3. Install essential Libraries and Kaggle dataset ✍   
+## 🔧  3. Install essential Libraries and Kaggle dataset ✍   
 
 ### **➕ 🐍  Add a New Code Cell**  
-
-  
 
 1️⃣  Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f062-0e94-800b-ab6b-aaf91f1bc009)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5022a-b808-800b-b70c-794ee6bc8662)
 
 ```bash
 
@@ -114,7 +112,7 @@ print(f'Files extracted: {extracted_files}')
 
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4f0e3-2148-800b-951e-729f10fa2746)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e50288-c82c-800b-9fb7-808e9277bfb3)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -128,8 +126,8 @@ print(f'Files extracted: {extracted_files}')
 
 1️⃣  In **JupyterLab**, open a **new notebook** (Python 3 Kernel).  
 2️⃣  In the first code cell, run:  
-  
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f158-1818-800b-98c7-517b42dfb42c)
+
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e50324-9ec0-800b-99cc-c6f59d7e72f1)
 
 ```python
 
@@ -153,7 +151,7 @@ print(df.columns)
 
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4f18e-9b44-800b-b4a8-1b615b9f9ec9)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e5033e-8480-800b-9a95-779cef4526b4)
 
 
 3️⃣  **Click Run (▶) and check the output!** 
@@ -171,7 +169,7 @@ This step demonstrates how an LLM can generate text based on a given prompt.
 1️⃣  Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f3b6-aaa8-800b-9a48-9fdaad419a16)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e50387-b430-800b-888e-2925f23a8b7a)
 
 3️⃣  import the necessary library:
 
@@ -182,11 +180,11 @@ This step demonstrates how an LLM can generate text based on a given prompt.
 from transformers import pipeline  
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4f495-1a58-800b-b673-e8e17a0cc144)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67e503b3-a040-800b-9fe2-9b681d992351)
 
 4️⃣  Load the GPT-2 model, which is a pre-trained language model:
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f504-ef34-800b-9884-a405bad8279a)
+[ChatGPT prompt to generate the code](https://chatgpt.com/share/67e503cf-3fa8-800b-bb16-a1301ceb6602)
 
 ```python
 
@@ -203,12 +201,12 @@ model_name = "gpt2"
 generator = pipeline(task, model=model_name)  
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4f543-5fc4-800b-9298-2d91c54ad4d7)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67e503ee-fce8-800b-9f0a-52d3aad73937)
 
 
 5️⃣  Generate text based on a given prompt:
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4f5a6-0448-800b-83d0-8682877726e2)
+[ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5040f-3ddc-800b-84e0-f51e0e1bde34)
 
 ```python
 
@@ -234,8 +232,7 @@ print("Generated Story:")
 print(generated_story)  
 
 ```
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/c/67e4f5c3-44a8-800b-9e06-820ff30efe13)
-
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e50436-4a68-800b-ba83-8932f401c0f5)
 
 6️⃣  **Click Run (▶) and check the output!** 
 
@@ -254,9 +251,10 @@ automatically.
 ### **➕ 🐍  Add a New Code Cell**    
 
 1️⃣  Click **+ Code** in Jupyter Notebook to add a new code cell.  
+
 2️⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4fb2c-3818-800b-89b4-8c7d4fbb336f)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5045a-6430-800b-a98a-9f519ed45f4d)
 
 3️⃣  Extract app names and format them into prompts:
 
@@ -272,12 +270,12 @@ app_descriptions = [f"{str(app)} is an app that " for app in app_names]
 
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4fb8f-7a20-800b-beb9-e9bc9bca394e)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e50481-8ba8-800b-adbb-d86d1c9ee51c)
 
 
 4️⃣  Use GPT-2 to generate descriptions for each app:
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4fbef-b390-800b-aec4-02123fd18d80)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5049f-7f8c-800b-8209-7efdae434384)
 
 ```python
 
@@ -294,12 +292,12 @@ max_description_tokens = 50
 outputs = generator(selected_apps, max_new_tokens=max_description_tokens)  
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4fc13-4b50-800b-bf38-629715d071f9)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e50555-aca8-800b-a92c-32957815cd46)
 
 
-5️⃣ Print generated app descriptions:
+5️⃣  Print generated app descriptions:
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/c/67e4fc74-1238-800b-ac77-c793af865505)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e50573-af9c-800b-a59b-36574c81eb40)
 
 ```python
 
@@ -313,7 +311,7 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
     print(f"{app}: {generated_text}")  
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4fc8f-eef4-800b-a0b3-f8b658790da8)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e5058e-187c-800b-838d-fd5841958e8a)
 
 
 6️⃣  **Click Run (▶) and check the output!** 
@@ -322,6 +320,7 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
 apps. 📱 ✨ 🎉 
 
 💡  **Challenge:** Try processing more than 10 apps to analyze the variety of AI-generated text.
+
 
 ---
 
