@@ -48,7 +48,7 @@ By the end of this session, you'll know how to **detect bias in AI**, **make AI 
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
  
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67d31f37-7644-8008-905c-8cd700608189)](https://chatgpt.com/share/67d31f37-7644-8008-905c-8cd700608189)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b9ba-2f64-8011-b888-bff6849b1cf0)
 
 ```python
 import pandas as pd
@@ -62,6 +62,8 @@ data = {'Gender': ['Male', 'Male', 'Male', 'Male', 'Female', 'Female'],
 df = pd.DataFrame(data)
 print(df)
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f37-7644-8008-905c-8cd700608189)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -78,7 +80,7 @@ print(df)
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67d31f5a-6238-8008-99db-10aa00f80011)](https://chatgpt.com/share/67d31f5a-6238-8008-99db-10aa00f80011)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4ba58-c7c8-8011-9b89-7f5790e04de8)
 
 ```python
 from sklearn.tree import DecisionTreeClassifier
@@ -121,6 +123,8 @@ except ValueError as e:
     print(e)
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e4ba1d-9d8c-8011-a77a-587d72832a28)
+
 3️⃣ **Click Run (▶) and check the output!** 
 
 ✅ The AI continues to reject females because it learned from biased data.
@@ -134,7 +138,7 @@ Now, let's **train AI with fair data** by **balancing the dataset**.
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
 2️⃣ Copy and paste the following into the new code cell.             
 
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67d31f71-a3b0-8008-90d9-ec15fae52e3a)](https://chatgpt.com/share/67d31f71-a3b0-8008-90d9-ec15fae52e3a)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4baee-d64c-8011-95f5-ece8cd8f45a0)
 
 ```python
 # Create a fair dataset (equal male & female hiring)
@@ -160,6 +164,8 @@ try:
 except ValueError as e:
     print(e)
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f71-a3b0-8008-90d9-ec15fae52e3a)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
