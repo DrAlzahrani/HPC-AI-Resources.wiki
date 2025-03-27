@@ -251,7 +251,6 @@ automatically.
 ### **➕ 🐍  Add a New Code Cell**    
 
 1️⃣  Click **+ Code** in Jupyter Notebook to add a new code cell.  
-
 2️⃣  Copy and paste the following code:  
 
 🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5045a-6430-800b-a98a-9f519ed45f4d)
