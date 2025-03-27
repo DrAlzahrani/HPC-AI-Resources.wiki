@@ -321,6 +321,6 @@ Thanks for completing this workshop!🎆
 
 We'd love to hear what you think so we can make future workshops even better. 💡
 
-📌 **[Survey link]**
+📌 **[Survey link](https://docs.google.com/forms/d/e/1FAIpQLSfqnVP2EwGiwS1RLEvOUH8po0QTlQngSONuWELZ6d-YV5ulyg/viewform)**
 
 ---
