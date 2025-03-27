@@ -234,7 +234,7 @@ print("Generated Story:")
 print(generated_story)  
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/c/67e4f5c3-44a8-800b-9e06-820ff30efe13)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/c/67e4f5c3-44a8-800b-9e06-820ff30efe13)
 
 
 6️⃣  **Click Run (▶) and check the output!** 
