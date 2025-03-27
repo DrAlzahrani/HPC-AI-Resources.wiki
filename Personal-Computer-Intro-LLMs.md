@@ -80,7 +80,7 @@ predicting words based on context.
 
 2️⃣  Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/c/67e4ebd8-8284-800b-be6c-7361af0c9db4) 
+🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/share/67e505fd-7298-800b-a710-446755328d7b) 
 ```python
 
 # Import the pipeline function from the transformers library
@@ -102,7 +102,7 @@ print(output)
   
 
 ```
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e50abd-4408-800b-9f23-48e5c7f03265)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -118,7 +118,7 @@ print(output)
 
 2️⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/c/67e4ecab-c668-800b-bb30-77207df97027)
+🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/share/67e507c7-a58c-800b-b183-3ec8627ee76a)
 ```python
 
 # First, we need to install the transformers and torch libraries if they are not already installed.
@@ -157,7 +157,7 @@ print("Generated text:\n", generated_text)
 
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4ed8a-b0ac-800b-b172-17a1492d822c)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e50881-bee8-800b-9a21-45bd0cb18b95)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -172,7 +172,7 @@ print("Generated text:\n", generated_text)
 
 2️⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/c/67e4ee56-88e0-800b-8656-4d8d0e89c2bf)
+🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/share/67e508c2-7e60-800b-a9ea-91b48ed3d183)
 
 ```python
 
@@ -209,7 +209,7 @@ generated_text = tokenizer.decode(generated_output[0], skip_special_tokens=True)
 print("Generated Text:\n", generated_text)
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4eea8-1084-800b-a745-cb7a37aa9387)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e508e5-540c-800b-a5fa-9a16b438b3ef)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -234,7 +234,7 @@ start with “In a haunted bakery...” or “The cat who ruled the internet...�
 
  
 
-🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/c/67e4ef50-c960-800b-9a0d-ab1c5cebc1c8)
+🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/share/67e50bac-1818-800b-837b-f8c83ed4681f)
 
 ```python
 
@@ -267,7 +267,7 @@ print(f"Answer: {answer['answer']}")
 
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/c/67e4efa3-ac7c-800b-a8ec-1bcc84fd3fd9)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e50bcc-dfdc-800b-8776-e8b619220e63)
 
 
 3️⃣  **Click Run (▶) and check the output!** 
