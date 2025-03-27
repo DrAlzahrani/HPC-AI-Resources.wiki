@@ -34,7 +34,7 @@ A **Large Language Model (LLM)** is a type of AI model that can understand and g
 
 <img src="https://github.com/user-attachments/assets/28f1e5d6-070b-405f-8a54-87c17ed5fbab" width="600">
 
-Source: [[RAG and LLM Integration](https://apmonitor.com/dde/index.php/Main/RAGLargeLanguageModel)](https://apmonitor.com/dde/index.php/Main/RAGLargeLanguageModel)
+Source: [RAG and LLM Integration](https://apmonitor.com/dde/index.php/Main/RAGLargeLanguageModel)
 
 ### 🧠 How RAG Enhances Large Language Models 🔗  
 
@@ -88,16 +88,16 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 
 ## 🔧 **3. Setting Up LLM and RAG for Text Generation**
 
-## 🚀 **Step 1: Open [[Google Colab](https://colab.research.google.com/)](https://colab.research.google.com/)**
+## 🚀 **Step 1: Open [Google Colab](https://colab.research.google.com/)**
 
-1️⃣ Open your browser and go to **[[Google Colab](https://colab.research.google.com/)](https://colab.research.google.com/)**.  
+1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.  
 2️⃣ Click **+ New Notebook** to begin.
 
 ## 🛠️ **Step 2: Set Up Hugging Face Account and Access Token**
 
-1️⃣ **Sign up on Hugging Face**: Go to [[Hugging Face Sign-Up](https://huggingface.co/join)](https://huggingface.co/join) and create a free account.  
+1️⃣ **Sign up on Hugging Face**: Go to [Hugging Face Sign-Up](https://huggingface.co/join) and create a free account.  
 2️⃣ **Generate an Access Token**:
-   - Click on your profile icon and go to **[[Your Account Settings](https://huggingface.co/settings/tokens)](https://huggingface.co/settings/tokens)**.
+   - Click on your profile icon and go to **[Your Account Settings](https://huggingface.co/settings/tokens)**.
    - Scroll down to **Access Tokens** and click **New Token**.
    - Give it a name (e.g., "Colab Access") and select **Read** access.
    - Click **Generate Token** and copy the token.
@@ -110,7 +110,7 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57)](https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57)
 
 ```python
 # Import Hugging Face login module
