@@ -15,4 +15,4 @@
     - [💬 Introduction to LLMs](hpc-intro-llms)
     - [📚 LLM + RAG](hpc-llm-rag)
     - [🔍 Ethical AI & Future Trends](hpc-ethical-ai)
-- **[Additional AI Resources](Additional AI Resources)**
+- **[Additional AI Resources](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Additional-AI-Resources)**
