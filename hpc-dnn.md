@@ -55,7 +55,13 @@ By leveraging **parallel processing, distributed computing, and GPU acceleration
 ---
 ## 🔍 **1: Access HPC Terminal via JupyterHub**
 
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/).<br>
+We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
+
+## 🚀 **Step 1**: Log In to HPC with CI Logon 🔐
+
+Let’s get you authenticated! Here’s how:
+
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like HPC Jupyter for classroom use.<br>
 2️⃣ Click CI Logon to log in using your school account.<br>
 3️⃣ Select GPU & Image.<br>
 
@@ -70,22 +76,7 @@ Once logged in:
 
 ## 🔍 **2. Hands-on: Loading a Large Dataset on HPC**
 
-We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
-
-## 🚀 **Step 1**: Log In to HPC with CI Logon 🔐
-
-Let’s get you authenticated! Here’s how:
-
-1️⃣ Go to the CI Logon Portal
-
-- Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.
-- Click Sign in with CILogon
-
-2️⃣ Select Your Identity Provider & Log In
-
-- Choose "California State University, San Bernardino" 🎓 from the dropdown.
-- Check "Remember this selection" to save time next login. ✅
-- Click Log On to proceed. 🚀
+Once we have access to JupyterHub we can begin loading our dataset!
 
 ## 🖥️ **Step 2**: Launch Your JupyterHub Server
 
@@ -124,8 +115,7 @@ We are working with **huge datasets** that require powerful GPUs for efficient c
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c30-d214-8008-a4de-4b2ba8a25cea)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31c30-d214-8008-a4de-4b2ba8a25cea)
 
 ```python
 import torch  # Import PyTorch library
@@ -181,6 +171,8 @@ print(f"Dataset Loaded: Places365 with {len(train_dataset)} training images")
 
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c30-d214-8008-a4de-4b2ba8a25cea)
+
 3️⃣ **Click Run (▶) and check the output!** 
 
 ✅ Dataset Loaded Successfully! You should now see the number of training images available in the Places365 dataset. 🏞️📊🎉
@@ -196,7 +188,7 @@ print(f"Dataset Loaded: Places365 with {len(train_dataset)} training images")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c73-0a78-8008-9741-6d3899048a62)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31c73-0a78-8008-9741-6d3899048a62)
 
 ```python
 import torch.nn as nn  # Import neural network module from PyTorch
@@ -237,6 +229,8 @@ print("Model created!")
 
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c73-0a78-8008-9741-6d3899048a62)
+
 3️⃣ **Click Run (▶) and check the output!** 
 
 ✅ Model created successfully! Your deep CNN is now ready for training. 🧠📊🎉
@@ -251,7 +245,7 @@ print("Model created!")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:   
 
-[ChatGpt Code Conversation](https://chatgpt.com/share/67d31c9f-9fb8-8008-9b5d-6ed60e3c83c4)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31c9f-9fb8-8008-9b5d-6ed60e3c83c4)
 
 ```python
 # Initialize counters for correct predictions and total samples
@@ -275,6 +269,7 @@ accuracy = 100 * correct / total
 print(f"Test Accuracy: {accuracy:.2f}% 🎯")
 
 ```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31c9f-9fb8-8008-9b5d-6ed60e3c83c4)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -291,7 +286,7 @@ print(f"Test Accuracy: {accuracy:.2f}% 🎯")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:   
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31cbd-fa98-8008-8961-ca1d34ad06d3)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d31cbd-fa98-8008-8961-ca1d34ad06d3)
 
 ```python
 import numpy as np  # Import NumPy for numerical operations
@@ -309,6 +304,9 @@ predicted_class = torch.argmax(prediction, dim=1).item()
 print(f"Predicted Class: {predicted_class} 🎯")
 
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31cbd-fa98-8008-8961-ca1d34ad06d3)
+
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -337,7 +335,6 @@ print(f"Predicted Class: {predicted_class} 🎯")
 - [Fundamentals of Facial Recognition](https://learn.microsoft.com/en-us/training/modules/detect-analyze-faces/)
 
 🚀 Keep learning and see you at the next workshop! 🎉
-
 ---
 
 ### 📝 Workshop Feedback Survey 
