@@ -32,7 +32,7 @@
 1️⃣ **Click Terminal to open a command-line interface** <br> 
 2️⃣ In the terminal, paste and run the following commands:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11672-d9f8-8011-a6be-87ad2ad65d11)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c81e-b498-8011-ac57-860a363fd761)
 
 ```bash
 # Install essential Python libraries for data analysis and visualization
@@ -51,6 +51,8 @@ unzip google-playstore-apps.zip
 # List extracted files
 ls -lh
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11672-d9f8-8011-a6be-87ad2ad65d11)
 
 3️⃣ **Click Run (▶) and check the output.**
 
@@ -71,7 +73,7 @@ ls -lh
 1️⃣ In the next available cell, add the following code.<br>
 2️⃣ Paste and run the following code:<br>
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d116b9-5134-8011-aad6-e89a0e557ef9)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c85a-b56c-8011-a5a8-8ce235f1dfbd)
 
 ```python
 import pandas as pd  # Pandas helps us handle structured data
@@ -82,6 +84,8 @@ playstore_df = pd.read_csv("~/playstore_data/Google-Playstore.csv")
 # Display the first few rows of the dataset
 playstore_df.head()
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d116b9-5134-8011-aad6-e89a0e557ef9)
 
 3️⃣ **Click Run (▶) and check the output.**
 
@@ -98,7 +102,7 @@ playstore_df.head()
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
 2️⃣ Copy and paste the following into the new code cell.   
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11701-ff08-8011-8fc1-687e777accba)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c8a4-6af0-8011-b4cb-12d5df3f7bd5)
 
 ```python
 # Check for missing values
@@ -115,6 +119,8 @@ playstore_df.head()  # Show cleaned data table
 print(playstore_df.columns) 
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11701-ff08-8011-8fc1-687e777accba)
+
 3️⃣ **Click Run (▶) and check the output.**
 
 ✅ No more missing values! Everything is clean and ready for analysis.🎉
@@ -130,7 +136,7 @@ print(playstore_df.columns)
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11733-c80c-8011-9c74-130a75d07642)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c8f4-47b4-8011-b2ca-9b14875071bf)
 
 ```python
 import matplotlib.pyplot as plt  # Import Matplotlib for creating plots
@@ -150,6 +156,7 @@ plt.ylabel("Category")
 # Display the plot
 plt.show()
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11733-c80c-8011-9c74-130a75d07642)
 
 ```
 
@@ -172,7 +179,7 @@ plt.show()
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11768-5ba8-8011-88dc-47e2fd105b26)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c937-5bb0-8011-a599-9ffb8d911bfc)
 
 ```python
 # Set the figure size to improve readability
@@ -190,6 +197,8 @@ plt.show()
 
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11768-5ba8-8011-88dc-47e2fd105b26)
+
 3️⃣ **Click Run (▶) and check the output.**
 
 ✅ A dynamic scatter plot appears, revealing app rating trends! 🎉
@@ -203,7 +212,7 @@ plt.show()
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d1179a-73b8-8011-918d-11a79164a854)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c978-46a0-8011-81de-d5097f57886d)
 
 ```python
 # Create a histogram of app ratings
@@ -214,6 +223,8 @@ plt.xlabel("Rating")  # Label for X-axis
 plt.ylabel("Frequency")  # Label for Y-axis
 plt.show()  # Display the plot
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d1179a-73b8-8011-918d-11a79164a854)
 
 3️⃣ **Click Run (▶) and check the output.**
 
@@ -231,11 +242,14 @@ plt.show()  # Display the plot
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d117e7-ddf8-8011-a918-334fe2d9dde7)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c9c6-0c8c-8011-9401-017423ea205f)
+
 ```python
 playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
 
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d117e7-ddf8-8011-a918-334fe2d9dde7)
 
 3️⃣ **Click Run (▶) and check the output.**
 
