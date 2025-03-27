@@ -133,12 +133,14 @@ notebook_login()
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67caface-5ed8-8004-a60c-5132ec7113bd)](https://chatgpt.com/share/67caface-5ed8-8004-a60c-5132ec7113bd)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b101-556c-8011-b3e0-994ab46f3ce5)
 
 ```python
 # Check if authentication is successful
 !huggingface-cli whoami  
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67caface-5ed8-8004-a60c-5132ec7113bd)
 
 3️⃣ **Click Run (▶) and check the output!** 
  
@@ -157,7 +159,7 @@ Before importing the libraries, install the necessary dependencies by running th
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67cafb46-9940-8004-8618-4f0cb0dfd5aa)](https://chatgpt.com/share/67cafb46-9940-8004-8618-4f0cb0dfd5aa)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b1b4-1b80-8011-89f0-28f7dc04c5df)
 
 ```python
 # Install Hugging Face Transformers, FAISS, and datasets
@@ -165,6 +167,8 @@ Before importing the libraries, install the necessary dependencies by running th
 # Datasets is needed to create and manage document collections for retrieval
 !pip install transformers faiss-cpu datasets torch
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafb46-9940-8004-8618-4f0cb0dfd5aa)
 
 3️⃣ **Click Run (▶) to install the required packages.**
 
@@ -174,7 +178,7 @@ Before importing the libraries, install the necessary dependencies by running th
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67cafbb3-4074-8004-8fd6-58b28b1cdd4d)](https://chatgpt.com/share/67cafbb3-4074-8004-8fd6-58b28b1cdd4d)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b230-42d0-8011-9228-f76a2c886b12)
 
 ```python
 # Import required libraries for RAG implementation
@@ -186,6 +190,8 @@ import torch
 import pandas as pd
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafbb3-4074-8004-8fd6-58b28b1cdd4d)
+
 3️⃣ **Click Run (▶) to import the libraries.**
 
 ✅ Libraries imported successfully! You're now ready to set up the knowledge base for retrieval. 🚀🎉
@@ -195,6 +201,8 @@ import pandas as pd
 ### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b76e-af5c-8011-9981-c235b7717aec)
 
 ```python
 # Load a small dataset to use as our knowledge base
@@ -215,6 +223,8 @@ for i in range(3):  # Show 3 examples
     print(f"Document: {dataset[i]['document_title']}")
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e4b726-2994-8011-b6dd-fc6bcad1ab65)
+
 3️⃣ **Click Run (▶) to set up the knowledge base.**
 
 ✅ Knowledge base set up successfully! Now, let's load the RAG model components. 🧠🎉
@@ -224,6 +234,8 @@ for i in range(3):  # Show 3 examples
 ### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b819-c904-8011-b8cc-9b0c46b8bb6c)
 
 ```python
 # Load the tokenizer for processing text input
@@ -247,6 +259,9 @@ model = RagSequenceForGeneration.from_pretrained("facebook/rag-sequence-nq")
 print("\nRAG model components loaded successfully!")
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e4b7c2-2154-8011-a43d-28fe6e40de07)
+
+
 3️⃣ **Click Run (▶) to load the RAG model components.**
 
 📌 **Note:** When running this step, you may see a prompt asking:
@@ -264,6 +279,8 @@ Type **'y'** and press **Enter** to allow the model to load properly. This is re
 ### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b892-5de4-8011-b0d9-b301ab8ed253)
 
 ```python
 # Define a function to generate responses using our RAG system
@@ -297,6 +314,8 @@ print("\n✨ Generated Answer:")
 print(response)
 ```
 
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e4b857-5190-8011-937f-f2243ad226c1)
+
 3️⃣ **Click Run (▶) to generate a response using the complete RAG system.**
 
 🎯 **Challenge: Try your own questions!**
@@ -312,6 +331,8 @@ print(response)
 ### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b93d-8364-8011-b620-4210763c0f7b)
 
 ```python
 # This function helps us see what documents were retrieved for a query
@@ -341,6 +362,8 @@ def inspect_retrieved_documents(question):
 # Let's see how retrieval works for our query
 inspect_retrieved_documents(query)
 ```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e4b8dc-e824-8011-a867-22c3b3e7a0a7)
 
 3️⃣ **Click Run (▶) to visualize the retrieval process.**
 
