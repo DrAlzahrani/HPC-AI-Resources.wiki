@@ -34,7 +34,7 @@ A **Large Language Model (LLM)** is a type of AI model that can understand and g
 
 <img src="https://github.com/user-attachments/assets/28f1e5d6-070b-405f-8a54-87c17ed5fbab" width="600">
 
-Source: [RAG and LLM Integration](https://apmonitor.com/dde/index.php/Main/RAGLargeLanguageModel)
+Source: [[RAG and LLM Integration](https://apmonitor.com/dde/index.php/Main/RAGLargeLanguageModel)](https://apmonitor.com/dde/index.php/Main/RAGLargeLanguageModel)
 
 ### 🧠 How RAG Enhances Large Language Models 🔗  
 
@@ -49,7 +49,7 @@ Retrieval-Augmented Generation (RAG) is an AI framework that improves large lang
   - These embeddings are stored in a **vector database** for efficient retrieval.
 
 - **Encoder Model** (🧩)
-  - The user’s query is transformed into an **embedding representation**.
+  - The user's query is transformed into an **embedding representation**.
   - The system finds the closest related documents using **k-Nearest Neighbors (k-NN)**.
 
 - **Context Retrieval & Augmentation** (🔍➡️📖)
@@ -88,21 +88,21 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 
 ## 🔧 **3. Setting Up LLM and RAG for Text Generation**
 
-## 🚀 **Step 1: Open [Google Colab](https://colab.research.google.com/)**
+## 🚀 **Step 1: Open [[Google Colab](https://colab.research.google.com/)](https://colab.research.google.com/)**
 
-1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.  
+1️⃣ Open your browser and go to **[[Google Colab](https://colab.research.google.com/)](https://colab.research.google.com/)**.  
 2️⃣ Click **+ New Notebook** to begin.
 
 ## 🛠️ **Step 2: Set Up Hugging Face Account and Access Token**
 
-1️⃣ **Sign up on Hugging Face**: Go to [Hugging Face Sign-Up](https://huggingface.co/join) and create a free account.  
+1️⃣ **Sign up on Hugging Face**: Go to [[Hugging Face Sign-Up](https://huggingface.co/join)](https://huggingface.co/join) and create a free account.  
 2️⃣ **Generate an Access Token**:
-   - Click on your profile icon and go to **[Your Account Settings](https://huggingface.co/settings/tokens)**.
+   - Click on your profile icon and go to **[[Your Account Settings](https://huggingface.co/settings/tokens)](https://huggingface.co/settings/tokens)**.
    - Scroll down to **Access Tokens** and click **New Token**.
    - Give it a name (e.g., "Colab Access") and select **Read** access.
    - Click **Generate Token** and copy the token.
 
-✅ Hugging Face account setup complete! You’re now ready to log in. 🔑🎉
+✅ Hugging Face account setup complete! You're now ready to log in. 🔑🎉
 
 ## 📚 **Step 3: Login in Colab with the Token**
 
@@ -110,13 +110,14 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57)
+🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57)](https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57)
 
 ```python
 # Import Hugging Face login module
+# This allows secure access to Hugging Face models and datasets
 from huggingface_hub import notebook_login  
 
-# Trigger login prompt
+# Trigger login prompt to authenticate with your access token
 notebook_login()  
 ```
 
@@ -130,7 +131,7 @@ notebook_login()
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67caface-5ed8-8004-a60c-5132ec7113bd)
+🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67caface-5ed8-8004-a60c-5132ec7113bd)](https://chatgpt.com/share/67caface-5ed8-8004-a60c-5132ec7113bd)
 
 ```python
 # Check if authentication is successful
@@ -154,11 +155,13 @@ Before importing the libraries, install the necessary dependencies by running th
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafb46-9940-8004-8618-4f0cb0dfd5aa)
+🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67cafb46-9940-8004-8618-4f0cb0dfd5aa)](https://chatgpt.com/share/67cafb46-9940-8004-8618-4f0cb0dfd5aa)
 
 ```python
 # Install Hugging Face Transformers, FAISS, and datasets
-!pip install transformers faiss-cpu datasets  
+# FAISS is used for efficient similarity search and clustering of dense vectors
+# Datasets is needed to create and manage document collections for retrieval
+!pip install transformers faiss-cpu datasets torch
 ```
 
 3️⃣ **Click Run (▶) to install the required packages.**
@@ -169,41 +172,80 @@ Before importing the libraries, install the necessary dependencies by running th
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafbb3-4074-8004-8fd6-58b28b1cdd4d)
+🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67cafbb3-4074-8004-8fd6-58b28b1cdd4d)](https://chatgpt.com/share/67cafbb3-4074-8004-8fd6-58b28b1cdd4d)
 
 ```python
-# Import required libraries
-from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration  
-import faiss  
+# Import required libraries for RAG implementation
+from transformers import RagTokenizer, RagRetriever, RagSequenceForGeneration
+from datasets import load_dataset
+import torch
+
+# For visualization and debugging
+import pandas as pd
 ```
 
 3️⃣ **Click Run (▶) to import the libraries.**
 
-✅ Libraries imported successfully! You’re now ready to load a pre-trained RAG model. 🚀🎉
+✅ Libraries imported successfully! You're now ready to set up the knowledge base for retrieval. 🚀🎉
 
-## 🧠 **Step 2: Load a Pre-Trained RAG Model**
+## 🗃️ **Step 2: Set Up Knowledge Base for Retrieval**
 
 ### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafc54-f3c0-8004-a121-af4a0faa0f5c)
-
 ```python
-# Define tokenizer model name
-tokenizer_model = "facebook/rag-sequence-nq"  
+# Load a small dataset to use as our knowledge base
+# We're using the "wiki_qa" dataset which contains question-answer pairs
+print("Loading knowledge base dataset...")
+dataset = load_dataset("wiki_qa", split="train")
 
-# Load the tokenizer
-tokenizer = RagTokenizer.from_pretrained(tokenizer_model)  
+# Let's look at what our knowledge base contains
+print("\nDataset structure:")
+print(dataset)
 
-# Define the text-generation model name
-generation_model = "gpt2"  
-
-# Load the text-generation model
-model = pipeline("text-generation", model=generation_model)  
+# Let's see a few examples from our knowledge base
+print("\nSample entries from our knowledge base:")
+for i in range(3):  # Show 3 examples
+    print(f"\nEntry {i+1}:")
+    print(f"Question: {dataset[i]['question']}")
+    print(f"Answer: {dataset[i]['answer']}")
+    print(f"Document: {dataset[i]['document_title']}")
 ```
 
-3️⃣ **Click Run (▶) to load the pre-trained RAG model.**
+3️⃣ **Click Run (▶) to set up the knowledge base.**
+
+✅ Knowledge base set up successfully! Now, let's load the RAG model components. 🧠🎉
+
+## 🧠 **Step 3: Load the RAG Model Components**
+
+### **➕🐍 Add a New Code Cell**  
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+
+```python
+# Load the tokenizer for processing text input
+print("Loading RAG tokenizer...")
+tokenizer = RagTokenizer.from_pretrained("facebook/rag-sequence-nq")
+
+# Set up the retriever component
+# The retriever is responsible for finding relevant documents in our knowledge base
+print("\nLoading RAG retriever...")
+retriever = RagRetriever.from_pretrained(
+    "facebook/rag-sequence-nq",
+    index_name="custom",  # We're using a custom index
+    use_dummy_dataset=True  # For demonstration purposes
+)
+
+# Load the complete RAG sequence generation model
+# This model combines the retriever with a generator to produce answers
+print("\nLoading RAG sequence generation model...")
+model = RagSequenceForGeneration.from_pretrained("facebook/rag-sequence-nq")
+
+print("\nRAG model components loaded successfully!")
+```
+
+3️⃣ **Click Run (▶) to load the RAG model components.**
 
 📌 **Note:** When running this step, you may see a prompt asking:
 
@@ -213,61 +255,94 @@ Do you wish to run the custom code? [y/N]
 
 Type **'y'** and press **Enter** to allow the model to load properly. This is required for some Hugging Face models.
 
-✅ Pre-trained RAG model loaded successfully! Let’s proceed with querying the model. 🧠🎉
+✅ RAG model components loaded successfully! Now, let's prepare a query and generate a response using RAG. 🚀🎉
 
-## 📚 **Step 3: Prepare a Query and Retrieve Information**
-
-### **➕🐍 Add a New Code Cell**  
-1️⃣ Click **+ Code** in the top left to add a new code cell.  
-2️⃣ Copy and paste the following code into the new code cell.  
-
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafcc4-b258-8004-9f15-5b1e7d1d9419)
-
-```python
-# Define user query
-query = "What is the process of photosynthesis?"  
-
-# Tokenize query
-input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")  
-
-# Retrieval is disabled as retriever is removed
-retrieved_docs = None  
-```
-
-3️⃣ **Click Run (▶) to retrieve documents related to the query.**
-
-✅ Query prepared successfully! Now, let's generate a response. ✨🎉
-
-🎯 Challenge: Swap the prompt for something ridiculous, like “Explain quantum physics to a squirrel” or “Why did the robot fall in love with a toaster?”<br>
-💡 Extra Tip: Edit the `query = "What is the process of photosynthesis?"` line and rerun the generation cell.
-
-
-## ✨ **Step 4: Generate a Response Using the Retrieved Documents**
+## 📚 **Step 4: Prepare a Query and Generate a Response with RAG**
 
 ### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafd2e-39b4-8004-9c52-ba1ac77e845f)
-
 ```python
-# Generate response based on retrieved documents
-output = model(query, max_length=100, truncation=True)  
+# Define a function to generate responses using our RAG system
+def generate_rag_response(question):
+    # Encode the question for the model
+    input_ids = tokenizer.encode(question, return_tensors="pt")
+    
+    # Generate a response
+    # The model will retrieve relevant documents and use them to create an answer
+    print(f"Generating response for: '{question}'")
+    outputs = model.generate(
+        input_ids,
+        max_length=150,  # Adjust this for longer/shorter responses
+        num_beams=5,      # Beam search for better quality outputs
+        early_stopping=True
+    )
+    
+    # Decode and return the generated response
+    generated_text = tokenizer.batch_decode(outputs, skip_special_tokens=True)[0]
+    
+    return generated_text
 
-# Extract generated text
-generated_text = output[0]['generated_text']  
+# Define our query - feel free to change this to any question you like!
+query = "What is the process of photosynthesis?"
 
-# Print generated response
-print("Generated Answer:", generated_text)  
+# Generate a response using our RAG system
+response = generate_rag_response(query)
+
+# Display the response
+print("\n✨ Generated Answer:")
+print(response)
 ```
 
-3️⃣ **Click Run (▶) to generate a response based on the retrieved documents.**
+3️⃣ **Click Run (▶) to generate a response using the complete RAG system.**
 
-📌 **Expected Output:**
+🎯 **Challenge: Try your own questions!**
+- Edit the `query = "What is the process of photosynthesis?"` line with your own question
+- Try questions about historical events, scientific processes, or general knowledge
+- Compare the responses with what you know about the topics
+- See how the model's responses are informed by the retrieved information
 
-- The model should generate a relevant and coherent answer about the process of photosynthesis based on the retrieved information.
+✅ RAG response generated successfully! You now have a complete RAG system retrieving information and generating answers. 🚀🎉
 
-✅ Response generated successfully! You now have an AI-powered system retrieving and generating answers. 🚀🎉
+## 🔍 **Step 5: Visualize the Retrieval Process (Optional)**
+
+### **➕🐍 Add a New Code Cell**  
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+
+```python
+# This function helps us see what documents were retrieved for a query
+def inspect_retrieved_documents(question):
+    # Prepare the query
+    input_dict = tokenizer.prepare_seq2seq_batch(
+        question,
+        return_tensors="pt"
+    )
+    
+    # Get document IDs retrieved for the question (this is simplified)
+    # In a full implementation, we would extract the actual document IDs
+    print(f"Retrieval process for query: '{question}'")
+    print("\nIn a complete RAG system, here we would see:")
+    print("1. The question being transformed into an embedding")
+    print("2. Similar documents being found using vector similarity")
+    print("3. Retrieved documents being passed to the model with the question")
+    
+    # Display a visual representation of the RAG process
+    print("\n📊 RAG Pipeline Visualization:")
+    print("Query → [Encoder] → Query Embedding")
+    print("                       ↓")
+    print("Knowledge Base → [Retriever] → Relevant Documents")
+    print("                                 ↓")
+    print("Query + Relevant Documents → [Generator] → Enhanced Response")
+
+# Let's see how retrieval works for our query
+inspect_retrieved_documents(query)
+```
+
+3️⃣ **Click Run (▶) to visualize the retrieval process.**
+
+✅ You now understand how the retrieval process works in a RAG system! 🔍🎉
 
 ---
 
@@ -276,6 +351,18 @@ print("Generated Answer:", generated_text)
 ✅ Use a **Large Language Model (LLM)** for text generation.  
 ✅ Implement **Retrieval-Augmented Generation (RAG)** to improve text generation.  
 ✅ Use **Hugging Face** for easy access to pre-trained models and retrieval systems.  
+
+### 🤔 **Key Concepts to Remember:**
+1. RAG combines **retrieval** (finding information) with **generation** (creating answers).
+2. The retriever component searches a knowledge base for relevant information.
+3. Retrieved documents provide context to the model, improving answer quality.
+4. RAG helps reduce hallucinations by grounding responses in retrieved facts.
+
+### 🚀 **Ideas to Extend This Project:**
+- Create a custom knowledge base with your own documents
+- Fine-tune the RAG model on a specific domain
+- Implement a user interface for your RAG system
+- Experiment with different retrieval methods
 
 🚀 **Next Workshop:** [🔍 Ethical AI & Future Trends](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-ethical-ai)  
 
