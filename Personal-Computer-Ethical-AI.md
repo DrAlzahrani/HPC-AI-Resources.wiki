@@ -35,9 +35,9 @@ By the end of this session, you'll know how to **detect bias in AI**, **make AI 
 
 ## 📚 2. Hands-on Experiment - Detecting AI Bias in Hiring
 
-## 🚀 **Step 1: Open [Google Colab](https://colab.research.google.com/)](https://colab.research.google.com/)** 
+## 🚀 **Step 1: Open [Google Colab](https://colab.research.google.com/)** 
  
-1️⃣ **Open your browser** and go to **[Google Colab](https://colab.research.google.com/)](https://colab.research.google.com/)**.  
+1️⃣ **Open your browser** and go to **[Google Colab](https://colab.research.google.com/)**.  
 
 2️⃣ **Click** **+ New notebook** to create a new notebook.  
 
