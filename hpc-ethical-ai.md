@@ -245,7 +245,7 @@ print("Training Complete! 🚀")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bf86-5464-8011-811b-2a996011e271)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bfbc-ad48-8011-aeb0-c6af61d99c32)
 
 ```python
 import numpy as np  # Import NumPy for array operations
