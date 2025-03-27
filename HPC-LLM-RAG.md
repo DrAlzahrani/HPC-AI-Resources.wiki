@@ -17,7 +17,7 @@ Traditional LLMs struggle with retrieving up-to-date information. **RAG enhances
 
 ---
 
-## 🚀 **1. Retrieval-Augmented Generation (RAG) Overvie**
+## 🚀 **1. Retrieval-Augmented Generation (RAG) Overview**
 
 
 ## 📌 **Introduction**
@@ -34,11 +34,11 @@ Source: [What is Retrieval-Augmented Generation?](https://aws.amazon.com/what-is
 ## ⚙️ **How RAG Works (Aligned with Diagram)**
 ### 🔹 **Key Processing Steps**
 1️⃣ **User Input 💬** → The user provides a **query** (e.g., a question or request for information).<br>
-2️⃣ **Query Sent to Retrieval System 🔎** → The system searches an external **knowledge base 📂** for relevant information.<br>
-3️⃣ **Relevant Documents Retrieved 📖** → The system finds the most **contextually relevant documents** and extracts useful content.<br>
-4️⃣ **Enhanced Context Generation 📝** → The **retrieved information is merged** with the original query, creating an enriched prompt.<br>
-5️⃣ **LLM Generates Response 🧠** → The **augmented prompt** is sent to the language model to generate a **fact-based answer**.<br>
-6️⃣ **Final Response ✅** → The user receives a response **grounded in retrieved knowledge**.<br>
+2️⃣ **Search Relevant Information 🔎** → The system searches an external **knowledge base 📂** for relevant information.<br>
+3️⃣ **Retrieve Information 📖** → The system finds the most **contextually relevant documents** and extracts useful content.<br>
+4️⃣ **Augment Prompt 📝** → The **retrieved information is merged** with the original query, creating an enriched prompt.<br>
+5️⃣ **Process with LLM 🧠** → The **augmented prompt** is sent to the language model to generate a **fact-based answer**.<br>
+6️⃣ **Generate Final Response ✅** → The user receives a response **grounded in retrieved knowledge**.<br>
 
 ### 🔍 **Core Components (Matching Workflow Elements)**
 | **Component**                | **Function** |
@@ -61,7 +61,7 @@ Source: [What is Retrieval-Augmented Generation?](https://aws.amazon.com/what-is
 
 ## 🔄 **Example Use Case**
 ### **Scenario: AI-powered Research Assistant 📑**
-📌 **User Query:** _“What are the latest advancements in renewable energy?”_
+📌 **User Query:** _"What are the latest advancements in renewable energy?"_
 
 🔍 **Without RAG:**
 - The LLM might generate an **outdated response** based only on its last training data.
@@ -97,6 +97,8 @@ By combining **retrieval** with **generation**, RAG **significantly improves res
 4️⃣ After logging in, Welcome to JupyterLab.<br>
 ✅ You're ready to go!
 
+**Important:** Make sure to select **Python 3** as your notebook kernel. This is essential for all code in this tutorial to work correctly!
+
 
 ---
 
@@ -122,7 +124,7 @@ pip install --user seaborn
 pip install --user matplotlib  
 
 # Install the Kaggle API library, which allows users to download datasets, 
-# submit solutions, and interact with Kaggle’s platform programmatically.
+# submit solutions, and interact with Kaggle's platform programmatically.
 pip install --user kaggle  
 
 # Install FAISS (Facebook AI Similarity Search), an efficient library for 
@@ -149,6 +151,8 @@ mkdir -p ~/playstore_data
 cd ~/playstore_data  
 
 # Download the Google Playstore dataset from Kaggle
+# Note: This dataset may not be found. If you encounter an error,
+# you may need to check if the dataset still exists or manually download it.
 kaggle datasets download -d gauthamp10/google-playstore-apps  
 
 # Unzip the downloaded dataset
@@ -201,14 +205,16 @@ print(playstore_df.head())
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1dbe-8580-8004-8d58-e95625a51e73)    
 
 ```python
-# Check for missing values in the dataset
+# Check for missing values in the dataset - this helps identify data quality issues
 missing_values = playstore_df.isnull().sum()  
 print("Missing Values:\n", missing_values)  
 
-# Remove missing values
+# Remove rows with missing values - ensures complete data for analysis
+# This step is important because incomplete data can cause errors in our analysis
 playstore_df.dropna(inplace=True)  
 
-# Remove duplicate entries
+# Remove duplicate entries - prevents bias from counting the same data multiple times
+# Duplicates can skew statistics and analysis results
 playstore_df.drop_duplicates(inplace=True)  
 
 # Display cleaned dataset
@@ -279,7 +285,9 @@ query = "What are the top categories in Google Playstore?"
 # Tokenize query
 input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")  
 
-# Retrieval disabled since retriever is removed
+# This is a fallback code - NOT part of the main RAG logic
+# We're setting retrieved_docs to None because we're simplifying the example
+# In a full RAG implementation, this would be actual retrieved documents
 retrieved_docs = None  
 ```
 
@@ -365,7 +373,7 @@ plt.show()
 ### 🔗 Additional AI & HPC Resources 📚  
 
 - [Project Jupyter Documentation](https://docs.jupyter.org/en/latest/)     
-- [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>      
+- [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons "Previous" and "Next" to navigate the tutorial and avoid ads.)<br>      
 - [Microsoft: RAG and Knowledge Retrieval Fundamentals](https://learn.microsoft.com/en-us/shows/rag-time-ai-learning/rag-and-knowledge-retrieval-fundamentals)
 - [ACCESS CI](https://access-ci.org/) (Free access to HPC for all using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government program)
 🎉 Keep learning AI, and see you at the next workshop! 🚀
