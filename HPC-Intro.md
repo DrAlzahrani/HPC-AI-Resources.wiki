@@ -1,18 +1,21 @@
 # 🚀✨ HPC: ✨ AI Magic with Jupyter! ✨
 
-## 🎯 Goal  
-🎉 Learn how AI works through fun demos and hands-on coding! In this interactive workshop, you'll **explore AI concepts, experiment with real-world examples, and write your first AI-powered Python code**—no experience needed—using **CSUSB's High-Performance Computing (HPC) system**. 🤖🔥  
+---
+
+## 🎯 **Goal**
+🎉 Welcome, future AI explorer! In this fun and interactive workshop, you'll discover **how AI works, see cool demos, and even write your first AI-powered Python code** -all while using **CSUSB's High-Performance Computing (HPC) system**! 🚀
 
 ---
 
-## 📌 What You Will Learn 🧠💡  
-✅ What AI is and how you already use it every day 🎬📱🤖  
-✅ Hands-on AI demos (like ChatGPT and DALL·E) 🎨📝  
-✅ How to use Jupyter Notebooks on CSUSB HPC 🖥️📊  
-✅ Python programming: Print messages, do math, and interact with AI 🐍💻  
-✅ No-code AI activities (Train an AI with just a few clicks!) 🔗🚀  
+## 📌 **What You Will Learn** 🧠💡
+✅ What AI is and how you already use it every day 🎬📱  
+✅ Hands-on **AI demos** (like ChatGPT and DALL·E) 🎨📝  
+✅ How to use Jupyter Notebooks in the easiest way possible 🖥️📊  
+✅ Python programming: Print messages, do math, and interact with AI 🐍💻   
+✅ No-code AI activities (Train an AI with just a few clicks!) 🚀  
 
 ---
+
 ## 📚 **1. Understanding AI** 🤔
 
 ### **What is AI?** 🤖 
@@ -141,8 +144,7 @@ We will use **CSUSB’s High-Performance Computing (HPC) system** to run our AI 
 ### 🚀 Step 1: Log In to HPC with CI Logon 🔐  
 Let’s get you authenticated! Here’s how:
 
-1️⃣ **Go to the CI Logon Portal**  
-   - Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.  
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like HPC Jupyter for classroom use  
    - Click **Sign in with CILogon** 
 
 2️⃣ **Select Your Identity Provider & Log In**  
@@ -186,37 +188,33 @@ Your HPC Jupyter environment is ready—let’s start coding!
 
 ---
 
-## 🐍 5.Your First Python Code on HPC 🚀
+##  🐍 5. Your First Python Code (Step-by-Step) 🚀
 
-### 🔹 Print a Message 📢  
+### 🔹 Print a Message 📢
+ 
+### **➕🐍 Add a New Code Cell**                              
+1️⃣ Click **+ Code** in the top left to add a new code cell.        
+2️⃣ Copy and paste the following into the new code cell.
 
-### **➕🐍 Add a New Code Cell**              
-
-1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
-2️⃣ Copy and paste the following code:  
-
-🔗 **[ChatGPT explanation for the code](https://chatgpt.com/share/67d10831-ef2c-800e-af89-1b0241fc58ce)**  
-
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b2ac-9fc4-800e-bd82-c8dd2d9e8619)     
 ```python
 # The print function outputs the message to the screen
-print("Hello AI World!")  # This will display "Hello AI World!" in the output
+print("Hello AI World!")  
 ```
-
-3️⃣ Press **Shift + Enter** or click the **Run** button ▶ to execute the code! 🎉  
-
-✅ **Expected Output:** `"Hello AI World!"` printed below the cell.  
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d10831-ef2c-800e-af89-1b0241fc58ce) 
+        
+▶ Click **Run** (▶) and check the output!   
+✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
 ---
 
-### 🔹 Do Basic Math ➕➖  
+### 🔹 Do Basic Math ➕➖
+ 
+### **➕🐍 Add a New Code Cell**  
+1️⃣ Click **+ Code** to add another code cell.  
+2️⃣ Copy and paste the following code into the new code cell.
 
-### **➕🐍 Add a New Code Cell**              
-
-1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
-2️⃣ Copy and paste the following code:  
-
-🔗 **[ChatGPT explanation for the code](https://chatgpt.com/share/67d1089c-6ebc-800e-ad20-492feda68d7f)**  
-
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b3c9-02d0-800e-9040-48507ab4de7f)    
 ```python
 # Assigning the value 10 to variable 'a'
 a = 10
@@ -228,76 +226,70 @@ b = 5
 sum = a + b
 
 # Printing the result of the sum to the screen
-print("The sum is:", sum)  # This will print: "The sum is: 15"
+print("The sum is:", sum)  
 ```
-
-3️⃣ Press **Shift + Enter** or click **Run** ▶.  
-🧐 **What's happening?** The computer adds `10 + 5` and prints the result! 🔢  
-
-✅ **Expected Output:** `"The sum is: 15"` 🎉  
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d1089c-6ebc-800e-ad20-492feda68d7f)
+             
+▶ Click **Run** (▶) and check the output. <br>
+🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢      
+✅ AI will calculate the sum for you: The sum is 15! 🎉
 
 ---
 
-### 🔹 AI-Powered Interaction 🤖  
+### 🔹 AI-Powered Interaction 🤖 
 
-### **➕🐍 Add a New Code Cell**             
+### **➕🐍 Add a New Code Cell**        
+1️⃣ Click **+ Code** to add another code cell.  
+2️⃣ Copy and paste the following code into the new code cell.
 
-1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
-2️⃣ Copy and paste the following code:  
-
-🔗 **[ChatGPT explanation for the code](https://chatgpt.com/share/67d108fb-2c58-800e-8dd3-845a2888eedf)** 
- 
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b4d3-7390-800e-89f7-a15c444f0556)
 ```python
 # Asking the user for their name and storing the input in the variable 'name'
 name = input("What’s your name? ")
 
 # Printing a greeting message that includes the user's name
-print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, [name]!"
+print("Nice to meet you, " + name + "!")  
 ```
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d108fb-2c58-800e-8dd3-845a2888eedf)
 
-3️⃣ Press **Shift + Enter** or click **Run** ▶.   
-4️⃣ Type your name when prompted and press **Enter**.  
+▶ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
+✅ AI will greet you with: `Nice to meet you, [Your Name]!
 
-✅ **Expected Output:** `"Nice to meet you, [Your Name]!"`  
-
----
-
-🎯 **Challenge:** Modify the message or numbers and rerun!  
-
-💡 **Extra Tip:** If you encounter any issues, restart the kernel by going to **Kernel > Restart Kernel** and re-run your code cells.  
+🎯 **Challenge:** Modify the message or numbers and rerun!<br>
+💡 **Extra Tip:** Google Colab allows you to run one code block at a time. If something goes wrong, just re-run the block!  
 
 ---
- ##  🎭 6. No-Code AI Activity (Hands-On!) 🎨
+
+##  🎭 **6. No-Code AI Activity (Hands-On!)**
 ### 🔹 Train Your Own AI! 🏆
-1️⃣ Go to Teachable Machine  
+1️⃣ Go to [Teachable Machine](https://teachablemachine.withgoogle.com/train)      
 2️⃣ Choose **Image Project → Standard Image Model**  
 3️⃣ Train AI to recognize three hand gestures (✋✊✌️)  
 4️⃣ Click **Train Model → Preview** to test!  
 
 ### 🔹 Play Quick, Draw! (AI That Learns From Your Sketches) ✏️
-1️⃣ Go to Quick, Draw!  
+1️⃣ Go to [Quick, Draw!](https://quickdraw.withgoogle.com/)      
 2️⃣ Draw simple objects (cat, house, tree)  
 3️⃣ Watch AI try to guess your drawings! 🎨  
 
 ---
-## 🎯 7. Wrap-Up & Next Steps   
-🎉 Great job! You explored AI, learned Python, and even trained an AI model on **HPC**! Here’s what we covered:  
-✅ AI is all around us—from voice assistants to movie recommendations! 🎥🎶  
-✅ Jupyter Notebooks on **HPC** let us write and run Python code efficiently on powerful machines! 🚀🖥️  
-✅ We wrote Python code: printing, doing math, and taking user input 🐍✍️  
-✅ We trained an AI model—leveraging HPC resources for fast computations! 🎓🤖  
 
-🚀 **Next Workshop:** [📊 Visualize AI Data!](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-data-exploration)  
+### 🔗 **Additional AI Resources** 📚   
+- [Google Colab Guide](https://colab.research.google.com/)     
+- [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>
+- [W3Schools Data Science Introduction](https://www.w3schools.com/datascience/ds_introduction.asp)
+- [Microsoft: Fundamentals of Generative AI](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/)      
 
-### 🔗 Additional AI & HPC Resources 📚  
+🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
 
-- [Project Jupyter Documentation](https://docs.jupyter.org/en/latest/)     
-- [Python Introduction](https://www.w3schools.com/python/python_intro.asp)<br>
-⚠ **Warning:** Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.      
-- [CSUSB: High-Performance Computing (HPC) Resources](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing)
-- [A guide to artificial intelligence](https://learn.microsoft.com/en-us/training/modules/a-guide-to-artificial-intelligence/)
+---
 
+### 📝 Workshop Feedback Survey 
 
+Thanks for completing this workshop!🎆
 
-🎉 You did it! Keep exploring AI & HPC, and see you at the next workshop! 🚀  
+We'd love to hear what you think so we can make future workshops even better. 💡
 
+📌 **[Survey link]**
+
+---
