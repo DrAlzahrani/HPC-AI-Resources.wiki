@@ -6,31 +6,32 @@
 ---
 
 ## 📌 **What You Will Learn** 🧠💡  
-✅ What a Machine Learning (ML) model is 🏗️  
-✅ Why HPC for ML training ⚡  
+✅ What is a **ML** model 🏗️  
+✅ Why **HPC** for ML training ⚡  
 ✅ What **Linear Regression** is and how it works 📈  
-✅ How to import data for ML 📥  
-✅ How to train a **simple ML model** using HPC 🤖  
-✅ How to make predictions with the model 🔮  
-✅ How to visualize ML predictions 🎨📊  
+✅ How to import **data** for ML 📥  
+✅ How to **train** a simple ML model using HPC 🤖  
+✅ How to make **predictions** with the model 🔮  
+✅ How to **visualize** ML predictions 🎨📊  
 
 ---
 
-## 🤖 **1. What is a Machine Learning (ML) Model?**  
+## 🤖 **1. What is a ML Model?**  
 ### **ML = Computers that Learn!** 💡  
-A **Machine Learning (ML) model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to make future decisions.  
+A **ML model** is a program that **learns from data** to make predictions. Instead of being manually programmed with rules, ML models **find patterns** in data and use them to make future decisions.  
 
 💡 **Where is ML used?**  
 - 🛍️ **Amazon & Shopify** → Suggests products based on your shopping history  
 - 📺 **Netflix & YouTube** → Recommends movies & videos you might like  
-- 📸 **Face Unlock** → Recognizes your face using AI  
+- 🦱 **Face Unlock** → Recognizes your face using AI  
 
 💡 **Quick Thought:** Can you think of other places you see ML in action? 🤔  
 
 ---
 
-## ⚡ **2. Why Use HPC for Machine Learning?**  
-High-Performance Computing (HPC) is like a **supercomputer** that can do many calculations **very fast**. ML models need a lot of calculations, and normal computers can take a long time to process them. With HPC, we can:  
+## ⚡ **2. Why Use HPC for ML?**  
+High-Performance Computing (HPC) is like a **supercomputer** that can do many calculations **very fast**. ML models need a lot of calculations, and normal computers can take a long time to process them. With HPC, we can:   
+
 ✅ Train ML models **faster** ⏩  
 ✅ Work with **bigger datasets** 📊  
 ✅ Run **complex AI programs** 🤖  
@@ -52,16 +53,17 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 - A house with **5 rooms** costs **$300,000**  
 
 📌 **Pattern:** More rooms generally mean higher prices.  
+
 📌 **Linear Regression** finds the best rule (line) to predict new prices.  
 
 💡 **That’s Linear Regression!** 🎉  
 
 ---
 
-## 🔍 **4. Hands-on: Building a Simple ML Model on a HPC**  
+## 🔍 **4. Hands-on: Preparing a Dataset for ML Model on a HPC**  
 
 ### 🚀 **Step 1: Access the HPC System**  
-1️⃣ Open your browser and go to **[HPC Portal](https://csusb-hpc.nrp-nautilus.io/)**.  
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like HPC Jupyter for classroom use.    
 2️⃣ Log in.  
 3️⃣ Increase the number of GPUs to 2.  
 4️⃣ Select Stack PySpark for the image.  
@@ -79,7 +81,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:   
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10c58-efc8-8009-b304-71747f899693)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10c58-efc8-8009-b304-71747f899693)**
 
 ```python
 # Pandas helps us work with data in tables (like spreadsheets).
@@ -113,6 +115,8 @@ y = df['House Value'].values
 
 ```  
 
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10c58-efc8-8009-b304-71747f899693)**
+
 3️⃣ **Click Run (▶) and check the output!**
 
 ✅ California Housing dataset loaded successfully! You should now see a preview of the cleaned data. 🏡📊🎉
@@ -127,14 +131,14 @@ y = df['House Value'].values
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
 
 ```python
-#Install packages not included in stack   
+#Install packages not included in the stack   
 !pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118   
 !pip install --upgrade typing_extensions   
 
-# PyTorch helps us create and train machine learning models.
+# PyTorch helps us create and train ML models.
 import torch  
 # This part is specifically for building neural networks (models like linear regression).
 import torch.nn as nn  
@@ -148,7 +152,7 @@ from sklearn.preprocessing import StandardScaler
 # Step 5: Split the data into training and testing sets (80% for training, 20% for testing)
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
-# Step 6: Standardize (normalize) the data so that all features have a mean of 0 and a standard deviation of 1
+# Step 6: Standardize the data so that all features have a mean of 0 and a standard deviation of 1
 # Create a scaler object
 scaler = StandardScaler()  
 # Fit and transform training data
@@ -216,6 +220,9 @@ with torch.no_grad():
     print(f'Test Loss: {test_loss.item():.4f}')
 
 ```  
+
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
+
 3️⃣ Click **Run** (▶) to train the ML model!  
 
 ✅ Model training complete! You should now see the loss decreasing over epochs and the final test loss displayed. 🔥📉🎉
@@ -233,7 +240,7 @@ with torch.no_grad():
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e0f-f620-8009-b0dd-1b43e5d15bce)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10e0f-f620-8009-b0dd-1b43e5d15bce)**
 
 ```python
 # Step 13: Make predictions on the training set
@@ -254,6 +261,9 @@ predicted_price = model(scaled_15_rooms_tensor).item()
 print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100000:,.2f}")
 
 ```  
+
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e0f-f620-8009-b0dd-1b43e5d15bce)**
+
 3️⃣ Click **Run** (▶) to see the prediction!  
 
 ✅ Prediction complete! You should now see the estimated house price for a home with 15 rooms. 🏡💰🎉
@@ -269,7 +279,7 @@ print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e6f-8fe4-8009-8115-e320b42510a0)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10e6f-8fe4-8009-8115-e320b42510a0)**
 
 ```python
 # NumPy helps with numerical operations, like handling arrays.
@@ -308,6 +318,9 @@ plt.legend()  # Show the legend
 plt.show()
 
 ```  
+
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e6f-8fe4-8009-8115-e320b42510a0)**
+
 3️⃣ Click **Run** (▶) and check the graph! 🎨📊  
 
 ✅ Visualization complete! You should now see a scatter plot with a regression line showing the relationship between average rooms and house value. 📊🎨🎉
@@ -316,24 +329,26 @@ plt.show()
 
 ## 🎯 **8. Wrap-Up & Next Steps**
 
-🎉 Great job! You just built, trained, and tested your first Machine Learning model on an **HPC system**!  
+🎉 Great job! You just built, trained, and tested your first ML model on an **HPC system**!  
 
-✅ Machine Learning helps computers learn from data 🤖📊  
+✅ ML helps computers learn from data 🤖📊  
 ✅ Linear Regression finds patterns and predicts outcomes 📈  
 ✅ We trained an ML model to predict the value of homes based on the number of rooms 🏆  
 ✅ We visualized predictions with a graph 🎨📊  
 
-🚀 **Next Workshop:** [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-dnn)   
+🚀 Next Workshop: [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-dnn)   
 
 ### 🔗 Additional AI & HPC Resources 📚  
 
 - [Project Jupyter Documentation](https://docs.jupyter.org/en/latest/)     
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp)<br>
 ⚠ **Warning:** Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.      
-- [CSUSB: High-Performance Computing (HPC) Resources](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing)  
-- [Microsoft Learn - Introduction to machine learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/) 
+- [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course/)   
+- [Microsoft Learn - Introduction to Machine Learning](https://learn.microsoft.com/en-us/training/modules/introduction-to-machine-learning/)
+- [ACCESS CI](https://access-ci.org/) (Free access to HPC for all using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government program)
 
-🎉 You did it! Now you know how HPC makes ML training faster! Keep exploring AI, and see you at the next workshop! 🚀
+🎉 **You did it! Now you know how HPC makes ML training faster! Keep exploring AI, and see you at the next workshop!** 🚀
+
 
 ---
 
