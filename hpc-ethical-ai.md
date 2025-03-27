@@ -43,7 +43,7 @@
 
 ## 🔍 **2: Access HPC Terminal via JupyterHub**
 
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you are a learner or educator at CSUSB. Otherwise, have an educator from your school create an account for you using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support [ACCESS CI](https://allocations.access-ci.org/get-your-first-project), a U.S. government program that provides free access to HPC resources.<br>
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you are a learner or educator at CSUSB. Otherwise, have an educator from your school create an account for you using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support [ACCESS CI](https://access-ci.org/get-started/for-educators/), a U.S. government program that provides free access to HPC resources.<br>
 2️⃣ Click **CI Logon** to log in using your school account.<br>
 3️⃣ Select the GPU model that best fits your needs.<br>
 4️⃣ After logging in, Welcome to JupyterLab.<br>
@@ -309,7 +309,7 @@ print("Fairness Evaluation Results:", fairness_results)
 - [Project Jupyter Documentation](https://docs.jupyter.org/en/latest/)     
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>      
 - [Responsible AI by Microsoft](https://learn.microsoft.com/en-us/training/modules/embrace-responsible-ai-principles-practices/)
-- [ACCESS CI](https://access-ci.org/) (Free access to HPC for all using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government program)
+- [ACCESS CI](https://access-ci.org/get-started/for-educators/) (Free access to HPC for all using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government program)
 
 🚀 Keep learning and see you at the next workshop! 🎉
 
