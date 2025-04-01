@@ -196,8 +196,7 @@ answer_text = result['answer']
 print("Answer:", answer_text)
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb584c-d45c-800b-9b83-046962f1dfb3)
-
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb584c-d45c-800b-9b83-046962f1dfb3)<br>
 
 3️⃣  **Click Run (▶) and check the output!** 
 
