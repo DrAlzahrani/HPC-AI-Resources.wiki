@@ -38,7 +38,7 @@ This fun guide will help you access powerful Jupyter Notebooks on SDSC's Expanse
    ╰───┴───────┴───────┴─────────┴──────────────┴──────┴───────────┴─────────────────╯
    ```
 
-4. ✏️ Note your PROJECT value (e.g., "XXXX" in this example)
+4. ✏️ Note your PROJECT value (e.g., "YYYY" in this example)
 
 ## 🚀 Step 4: Launch Your Notebook 🚀
 
