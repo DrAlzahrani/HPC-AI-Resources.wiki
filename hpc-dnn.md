@@ -61,7 +61,7 @@ We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code
 
 Let’s get you authenticated! Here’s how:
 
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like HPC Jupyter for classroom use.<br>
+1️⃣Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, follow the steps here [Extra Steps to Connect to HPC](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC)<br>
 2️⃣ Click CI Logon to log in using your school account.<br>
 3️⃣ Select GPU & Image.<br>
 
