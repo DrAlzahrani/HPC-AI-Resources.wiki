@@ -63,7 +63,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 ## 🔍 **4. Hands-on: Preparing a Dataset for ML Model on a HPC**  
 
 ### 🚀 **Step 1: Access the HPC System**  
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like HPC Jupyter for classroom use.    
+1️⃣Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, follow the steps here [Extra Steps to Connect to HPC](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC)   
 2️⃣ Click CI Logon to log in using your school account.
 3️⃣ Increase the number of GPUs to 2.  
 4️⃣ Select Stack PySpark for the image.  
