@@ -1,4 +1,6 @@
-# 🚀✨ HPC: ✨ AI Magic with Jupyter! ✨
+# 🚀✨ **HPC: ✨Intro to HPC, AI & Jupyter!** ✨🚀
+
+---
 
 ## 🎯 **Goal**
 🎉 Welcome, future AI explorer! In this fun and interactive workshop, you'll discover **how AI works, see cool demos, and even write your first AI-powered Python code** -all while using **CSUSB's High-Performance Computing (HPC) system**! 🚀
@@ -142,7 +144,7 @@ We will use **CSUSB’s High-Performance Computing (HPC) system** to run our AI 
 ### 🚀 Step 1: Log In to HPC with CI Logon 🔐  
 Let’s get you authenticated! Here’s how:
 
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://access-ci.org/get-started/for-educators/) program, which provides free access to computing tools like HPC Jupyter for classroom use  
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like HPC Jupyter for classroom use  
    - Click **Sign in with CILogon** 
 
 2️⃣ **Select Your Identity Provider & Log In**  
@@ -269,6 +271,20 @@ print("Nice to meet you, " + name + "!")
 1️⃣ Go to [Quick, Draw!](https://quickdraw.withgoogle.com/)      
 2️⃣ Draw simple objects (cat, house, tree)  
 3️⃣ Watch AI try to guess your drawings! 🎨  
+
+---
+
+## 🎯 **7. Wrap-Up & Next Steps**  
+
+Congratulations, AI Explorer! 🎊 You've successfully completed **Intro to HPC, AI & Jupyter!** In this workshop, you:  
+
+✅ Discovered how AI is part of your daily life 🤖  
+✅ Explored cool AI tools like ChatGPT and DALL·E 🎨💬  
+✅ Learned about Jupyter Notebooks and HPC 🖥️⚡  
+✅ Ran your first Python code in Jupyter! 🐍💡  
+✅ Experienced no-code AI by training your own models 🚀  
+
+🚀 Next Workshop: [📊 Visualize AI Data!](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-data-exploration)
 
 ---
 
