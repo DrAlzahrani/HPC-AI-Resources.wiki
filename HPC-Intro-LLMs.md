@@ -1,55 +1,77 @@
-# 🚀✨ HPC: Introduction to Large Language Models (LLMs) ✨🚀
+# 🚀 ✨  HPC: Introduction to Large Language Models (LLMs) ✨ 🚀 
 
-## 🎯 Goal
-🤖 Learn how to efficiently run Large Language Models (LLMs) on **High-Performance Computing (HPC) systems**, leveraging **JupyterLab** for scalable text generation and question-answering tasks. Whether you're new to LLMs or HPC, this hands-on workshop will guide you through the essentials! 🚀
+## 🎯  Goal
 
----
-
-## 📌 What You Will Learn 🧠💡
-✅ Why use **HPC** for running LLMs? 🚀  
-✅ How to access and navigate **CSUSB HPC & JupyterLab** 🖥️  
-✅ Install essential Libraries and Kaggle dataset ✍️  
-✅ How to run **pre-trained LLMs on HPC** for faster processing ⏩  
-✅ Using **Hugging Face Transformers** for text generation and QA  
-✅ Working with a **Kaggle dataset** for real-world applications 📊  
+🤖  Learn how to efficiently run Large Language Models (LLMs) on **High-Performance 
+Computing (HPC) systems**, leveraging **JupyterLab** for scalable text generation and 
+question-answering tasks. Whether you're new to LLMs or HPC, this hands-on workshop will 
+guide you through the essentials! 🚀 
 
 ---
 
-## 🏆 1. Why use **HPC** for running LLMs? 🚀
-### 🚀 The Power of High-Performance Computing (HPC)
-LLMs are computationally expensive! Running them on personal devices can be **slow**, **memory-intensive**, and sometimes **impossible**. HPC systems solve this by:
-- **Parallelizing workloads** for faster execution ⚡
-- **Providing GPU acceleration** to handle large-scale deep learning models 🎮
-- **Handling large datasets** efficiently 📊
+## 📌  What You Will Learn 🧠 💡 
 
-💡 *Think: What AI tasks can benefit from HPC? Jot down your ideas! 📝*
+✅  Why use **HPC** for running LLMs? 🚀   
+✅  How to access and navigate **CSUSB HPC & JupyterLab** 🖥   
+✅  Install essential Libraries and Kaggle dataset ✍   
+✅  How to run **pre-trained LLMs on HPC** for faster processing ⏩   
+✅  Using **Hugging Face Transformers** for text generation and QA  
+✅  Working with a **Kaggle dataset** for real-world applications 📊   
 
 ---
 
-## 🔥 2. How to access and navigate **CSUSB HPC & JupyterLab** 🖥️
+## 🏆  1. Why use **HPC** for running LLMs? 🚀 
 
-Once you sign in to the CSUSB HPC portal, follow these steps to configure and launch your server:
+### 🚀  The Power of High-Performance Computing (HPC)
+
+LLMs are computationally expensive! Running them on personal devices can be **slow**, 
+**memory-intensive**, and sometimes **impossible**. HPC systems solve this by:
+
+- **Parallelizing workloads** for faster execution ⚡ 
+
+- **Providing GPU acceleration** to handle large-scale deep learning models 🎮 
+
+- **Handling large datasets** efficiently 📊 
+
+💡  *Think: What AI tasks can benefit from HPC? Jot down your ideas! 📝 *
+
+---
+
+## 🔥  2. How to access and navigate **CSUSB HPC & JupyterLab** 🖥 
+
+Once you sign in to the CSUSB HPC portal, follow these steps to configure and launch your 
+server:
 
 ### Step 1: Access the HPC JupyterHub   
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://access-ci.org/get-started/for-educators/) program, which provides free access to computing tools like Jupyter for classroom use.<br>
-2️⃣ Click CI Logon and authenticate.
 
+1️⃣  Log into [CSUSB HPC Portal](https://csusb-hpc.nrp-nautilus.io/) using your school 
+credentials.   
+2️⃣  Click CI Logon and authenticate.
 ### Step 2: Configure Your Server   
-1️⃣ Click Start My Server or Launch Server if prompted.   
-2️⃣ Under Advanced Options, adjust the following:   
+
+1️⃣  Click Start My Server or Launch Server if prompted.   
+2️⃣  Under Advanced Options, adjust the following:   
 
 - GPUs: 2
-- GPU Type: Leave as Any
-- Cores: 4 (default)
-- RAM: 16 GB (default)
- 
-3️⃣ Under Image, select:   
-✅ Stack Datascience   
-### Step 3: Start Your Server   
-1️⃣ Scroll down and click Start to launch the server.   
-2️⃣ Wait for the server to initialize. Once it is ready, JupyterHub will open in a new tab.
 
-✅ Now your server is ready for the workshop! 🚀
+- GPU Type: Leave as Any
+
+- Cores: 4 (default)
+
+- RAM: 16 GB (default)
+
+ 
+
+3️⃣  Under Image, select:   
+
+✅  Stack Datascience   
+
+### Step 3: Start Your Server   
+
+1️⃣  Scroll down and click Start to launch the server.   
+2️⃣  Wait for the server to initialize. Once it is ready, JupyterHub will open in a new tab.
+
+✅  Now your server is ready for the workshop! 🚀 
 
 ---
 
@@ -57,62 +79,67 @@ Once you sign in to the CSUSB HPC portal, follow these steps to configure and la
 
 ### **➕ 🐍  Add a New Code Cell**  
 
+  
+
 1️⃣  Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5022a-b808-800b-b70c-794ee6bc8662)
+    
+
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5abb-0af8-800b-9b60-4154d5672d07)
 
 ```bash
 
-# Step 1: Install necessary Python libraries for data manipulation and analysis
-# Install pandas, numpy, and other essential libraries
-!pip install pandas numpy scipy scikit-learn
+# Install essential Python libraries for data manipulation and analysis
 
-# Step 2: Install seaborn and matplotlib for data visualization
-!pip install seaborn matplotlib
+!pip install --user pandas  
 
-# Step 3: Install Kaggle API library to interact with Kaggle
-!pip install kaggle
+# Install seaborn for data visualization, useful for plotting and analyzing trends
 
-# Step 4: Set up the Kaggle API authentication
-# Make sure to upload your kaggle.json API key to the appropriate directory.
-# If you don't have a kaggle.json file, you can get it by going to:
-# https://www.kaggle.com/docs/api and generating a new API token.
+!pip install --user seaborn  
 
-# You need to add your Kaggle API credentials (kaggle.json) to the system path
-import os
-# Place your kaggle.json in the location '/root/.kaggle/kaggle.json' (for Jupyter Notebook) or your user's Kaggle directory
-os.environ['KAGGLE_CONFIG_DIR'] = '/root/.kaggle'  # Adjust path if running locally
+# Install matplotlib for creating static, animated, and interactive visualizations
 
-# Step 5: Download the Google Playstore dataset from Kaggle using the Kaggle API
-# Set the dataset name for Google Playstore dataset
-dataset_name = 'google-playstore-dataset'
-# Use Kaggle API to download the dataset
-!kaggle datasets download -d 'google-playstore/google-playstore-dataset'
+!pip install --user matplotlib  
 
-# Step 6: Unzip the downloaded dataset into a new directory
-import zipfile
+# Install Kaggle API to download datasets directly from Kaggle into the HPC environment
 
-# Define the path where the dataset will be extracted
-output_dir = 'google_playstore_data'
-# Create the directory if it doesn't exist
-if not os.path.exists(output_dir):
-    os.makedirs(output_dir)
+!pip install --user kaggle  
+
+# Temporarily add Kaggle to system PATH
+
+!export PATH=~/.local/bin:$PATH  
+
+# Permanently add Kaggle to system PATH
+
+!echo 'export PATH=~/.local/bin:$PATH' >> ~/.bashrc 
+# Apply changes immediately
+
+!source ~/.bashrc  
+
+# Create a new directory for dataset storage
+
+!mkdir -p ~/playstore_data  
+
+# Navigate into the dataset directory
+
+!cd ~/playstore_data  
+
+# Download the Google Playstore dataset from Kaggle
+
+!kaggle datasets download -d gauthamp10/google-playstore-apps  
 
 # Unzip the downloaded dataset
-with zipfile.ZipFile(f'{dataset_name}.zip', 'r') as zip_ref:
-    zip_ref.extractall(output_dir)
 
-# Step 7: Verify the contents of the extracted dataset
-# Check the files that were extracted
-extracted_files = os.listdir(output_dir)
-print(f'Files extracted: {extracted_files}')
+!unzip google-playstore-apps.zip  
 
-# Now the Google Playstore dataset is ready for use.
+# List extracted files to confirm successful download
+
+!ls -lh  
 
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e50288-c82c-800b-9fb7-808e9277bfb3)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67eb5e1d-9974-800b-84a7-ceec827a3e81)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -127,7 +154,9 @@ print(f'Files extracted: {extracted_files}')
 1️⃣  In **JupyterLab**, open a **new notebook** (Python 3 Kernel).  
 2️⃣  In the first code cell, run:  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e50324-9ec0-800b-99cc-c6f59d7e72f1)
+  
+
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5fd5-e628-800b-aec0-b30566644a25)
 
 ```python
 
@@ -151,7 +180,7 @@ print(df.columns)
 
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e5033e-8480-800b-9a95-779cef4526b4)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67eb604e-a088-800b-aa4b-fc119455f325)
 
 
 3️⃣  **Click Run (▶) and check the output!** 
@@ -169,7 +198,7 @@ This step demonstrates how an LLM can generate text based on a given prompt.
 1️⃣  Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e50387-b430-800b-888e-2925f23a8b7a)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb61f7-8edc-800b-bbf6-1a8cf29ffb7c)
 
 3️⃣  import the necessary library:
 
@@ -180,7 +209,6 @@ This step demonstrates how an LLM can generate text based on a given prompt.
 from transformers import pipeline  
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e503b3-a040-800b-9fe2-9b681d992351)
 
 4️⃣  Load the GPT-2 model, which is a pre-trained language model:
 
@@ -201,12 +229,8 @@ model_name = "gpt2"
 generator = pipeline(task, model=model_name)  
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67e503ee-fce8-800b-9f0a-52d3aad73937)
-
 
 5️⃣  Generate text based on a given prompt:
-
-[ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5040f-3ddc-800b-84e0-f51e0e1bde34)
 
 ```python
 
@@ -232,7 +256,8 @@ print("Generated Story:")
 print(generated_story)  
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e50436-4a68-800b-ba83-8932f401c0f5)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67eb626a-2720-800b-a4a0-1f4f7f831651)
+
 
 6️⃣  **Click Run (▶) and check the output!** 
 
@@ -253,7 +278,7 @@ automatically.
 1️⃣  Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5045a-6430-800b-a98a-9f519ed45f4d)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb63d0-c008-800b-b164-b056dd7579cc)
 
 3️⃣  Extract app names and format them into prompts:
 
@@ -269,12 +294,7 @@ app_descriptions = [f"{str(app)} is an app that " for app in app_names]
 
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e50481-8ba8-800b-adbb-d86d1c9ee51c)
-
-
 4️⃣  Use GPT-2 to generate descriptions for each app:
-
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e5049f-7f8c-800b-8209-7efdae434384)
 
 ```python
 
@@ -291,12 +311,9 @@ max_description_tokens = 50
 outputs = generator(selected_apps, max_new_tokens=max_description_tokens)  
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e50555-aca8-800b-a92c-32957815cd46)
 
 
 5️⃣  Print generated app descriptions:
-
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e50573-af9c-800b-a59b-36574c81eb40)
 
 ```python
 
@@ -310,7 +327,7 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
     print(f"{app}: {generated_text}")  
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67e5058e-187c-800b-838d-fd5841958e8a)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67eb6438-a558-800b-9d3f-3b879acb5820)
 
 
 6️⃣  **Click Run (▶) and check the output!** 
@@ -319,7 +336,6 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
 apps. 📱 ✨ 🎉 
 
 💡  **Challenge:** Try processing more than 10 apps to analyze the variety of AI-generated text.
-
 
 ---
 
