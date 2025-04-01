@@ -58,7 +58,6 @@ Source: [What is Retrieval-Augmented Generation?](https://aws.amazon.com/what-is
 ✔ **Improves Accuracy 🎯** – Ensures answers **align with verified sources**.  
 
 
-
 ## 🔄 **Example Use Case**
 ### **Scenario: AI-powered Research Assistant 📑**
 📌 **User Query:** _"What are the latest advancements in renewable energy?"_
@@ -98,11 +97,12 @@ By combining **retrieval** with **generation**, RAG **significantly improves res
 ✅ You're ready to go!
 
 **Important:** Make sure to select **Python 3** as your notebook kernel. This is essential for all code in this tutorial to work correctly!
-
+            ** We'll be switching between the Terminal (for installing packages) and the Jupyter Notebook (for running code). Make sure you're in the correct environment when following each step.
 
 ---
 
 ## 💻 **3. Install Dependencies, Setup Kaggle, and Download Dataset**
+⚠️ Switch back to your Terminal for the following steps.
 
 1️⃣ Click **Terminal** in JupyterLab.    
 2️⃣ Run the following commands:    
@@ -163,13 +163,22 @@ ls -lh
 ```
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
 
-3️⃣ **Click Run (▶) and check the output!** 
+3️⃣ **Click Run (▶) and check the output!** <br>
 
 ✅ **Now you have installed dependencies and downloaded the dataset! 🎉**
 
 ---
 
 ## 📚 **4: Load and Preprocess the Dataset in Jupyter Notebook**
+
+**⚠️ Switch back to your Jupyter Notebook** for the following steps.<br>
+
+🐍 Create a New Python Notebook 📓<br>
+1️⃣ Click on the "+" button in the top left corner of the JupyterLab interface<br>
+2️⃣ Select "Python 3 (ipykernel)" under the "Notebook" section<br>
+3️⃣ This will create a new untitled Jupyter notebook where you can run your Python code<br>
+4️⃣ You can rename the notebook by right-clicking on "Untitled.ipynb" in the file browser and selecting "Rename" ✏️<br>
+5️⃣ Choose a name you like for your notebook! Maybe "RAG_Workshop" or "MyFirstRAG" 🚀<br>
 
 ## Step 1: Load the Dataset into a Pandas DataFrame 
    
@@ -195,9 +204,10 @@ print(playstore_df.head())
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1d6c-9c98-8004-8d4e-71cacaa3d24d)  
 
-3️⃣ Click **Run** (▶) and check the output.
+3️⃣ Click **Run** (▶) and check the output.<br>
 
 ✅ **You should now see your dataset displayed!** 🎉
+
 
 ## Step 2: Clean and Prepare Data for RAG    
 
@@ -226,117 +236,216 @@ print(playstore_df.head())
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1dbe-8580-8004-8d58-e95625a51e73)   
 
-3️⃣ Click **Run** (▶) and check the output.
+3️⃣ Click **Run** (▶) and check the output.<br>
 
-✅ **Now your dataset is clean and ready for retrieval-augmented generation.**
+✅ Data cleaning completed! Your dataset is now free of missing values and duplicates. Ready for accurate analysis! 📊✨🎉
 
 ---
 
 ## 🤖 **5. Implementing Retrieval-Augmented Generation (RAG)**
 
-## Step 1: Install and Import Required Libraries    
+### **➕🐍 Add a New Code Cell**  
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
 
-### **➕🐍 Add a New Code Cell**    
-1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
-2️⃣ Copy and paste the following code:    
-
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bc04-3d20-8011-a0d5-b75cba9c9740)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e79d8f-cfe4-8011-9e92-7d537e1eb102)
 
 ```python
-# Import required Hugging Face and FAISS libraries
-from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration  
-import faiss  
+# Import required libraries
+import numpy as np
+from transformers import pipeline
+import faiss
 ```
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e79dd7-4ef0-8011-95f1-c08f0cee6274)
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1e19-a334-8004-b603-1f7d4a2034a2)    
+3️⃣ Click **Run** (▶) to import the libraries!<br>
 
-3️⃣ Click **Run** (▶) to import the libraries.
+✅ Required libraries imported successfully! Ready to roll with NumPy, Transformers, and FAISS. 📚<br>
 
-✅ Libraries imported successfully! You're now ready to use RAG for retrieval-augmented generation. 🚀🎉
+⚠️ **Don't worry about that warning!** The message about "TqdmWarning: IProgress not found" is completely normal and won't affect your code at all.
 
-## Step 2: Load a Pre-Trained RAG Model 
-   
-### **➕🐍 Add a New Code Cell**    
-1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
-2️⃣ Copy and paste the following code:  
+💡 **Pro tip:** This is just a suggestion about an optional update for progress bars. You can safely ignore it and continue with the workshop - everything will work perfectly fine!
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bc4d-c320-8011-9d20-d68625d6d2eb)
+## Step 2: Create Text Embeddings
 
-```python
-# Define tokenizer model name
-tokenizer_model = "facebook/rag-sequence-nq"  
+### **➕🐍 Add a New Code Cell**  
 
-# Load tokenizer
-tokenizer = RagTokenizer.from_pretrained(tokenizer_model)  
-
-# Define generation model
-generation_model = "gpt2"  
-
-# Load text generation model
-model = pipeline("text-generation", model=generation_model)  
-```
-
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1e75-6a94-8004-b865-f43171fe3604)  
-
-3️⃣ Click **Run** (▶) to load the pre-trained model.
-
-✅ Tokenizer and generation model loaded successfully! You're now ready to generate text with RAG and GPT-2. 🚀🎉
-
-## Step 3: Define Query and Retrieve Information  
-  
-### **➕🐍 Add a New Code Cell**    
-1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
-2️⃣ Copy and paste the following code: 
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell. 
  
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bc8b-714c-8011-b49b-e0f47c88738c)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e79e1d-1ba8-8011-8100-ec59b0a9be37)
+
+```python
+# Define a simple function to create embeddings for our text data
+def create_embeddings(texts, dimension=768):
+    """
+    Create simple embeddings for demonstration purposes.
+    In a real implementation, you would use a pre-trained embedding model.
+    """
+    np.random.seed(42)  # For reproducibility
+    embeddings = []
+    
+    for _ in range(len(texts)):
+        # Create a random vector to represent the embedding
+        embedding = np.random.normal(0, 1, dimension)
+        # Normalize the embedding vector
+        embedding = embedding / np.linalg.norm(embedding)
+        embeddings.append(embedding)
+    
+    return np.array(embeddings).astype('float32')
+
+# Select a sample of app descriptions for our knowledge base
+# Limit to a smaller number for demonstration purposes
+sample_size = min(1000, len(playstore_df))
+app_descriptions = playstore_df['App Name'].iloc[:sample_size].tolist()
+
+print(f"Created a knowledge base with {len(app_descriptions)} app descriptions")
+
+# Create embeddings for our app descriptions
+embeddings = create_embeddings(app_descriptions)
+print(f"Generated embeddings with shape: {embeddings.shape}")
+```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e79e4a-7df4-8011-adbd-30c18ea36e26)
+
+3️⃣ Click **Run** (▶) to create embeddings!<br>
+
+✅ Embeddings generated! You've successfully created a knowledge base with 1000 app descriptions and embeddings. Ready for further analysis! 📊✨🎉
+
+## Step 3: Build a FAISS Index for Retrieval
+
+### **➕🐍 Add a New Code Cell**  
+
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e79ec6-997c-8011-98d8-af9c91e7f80b)
+
+```python
+# Build a FAISS index for fast similarity search
+dimension = embeddings.shape[1]  # Get the dimension of our embeddings
+index = faiss.IndexFlatL2(dimension)  # Create a simple L2 distance index
+index.add(embeddings)  # Add our embeddings to the index
+
+print(f"Created FAISS index with {index.ntotal} vectors of dimension {dimension}")
+```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e79ee9-a1b0-8011-9ead-367faf184a53)
+
+3️⃣ Click **Run** (▶) to build the search index!<br>
+
+✅ FAISS index created successfully! You've added 1000 vectors to the index, ready for fast similarity searches. 🚀🔍🎉
+
+## Step 4: Load a Text Generation Model
+
+### **➕🐍 Add a New Code Cell**  
+
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e7a2b4-d8b8-8011-843b-79c392e42ee8)
+
+```python
+# Load a text generation model
+try:
+    # Try to load the text generation model
+    model = pipeline("text-generation", model="gpt2")
+    print("Successfully loaded GPT-2 model")
+except Exception as e:
+    print(f"Error loading model: {e}")
+    print("Using a fallback mock model for demonstration")
+    
+    # Define a mock model function
+    def mock_model(prompt, max_length=100, truncation=True):
+        return [{"generated_text": f"This is a mock response to: '{prompt}'"}]
+    
+    model = mock_model
+```
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e7a2dc-6488-8011-a54b-2151d72489e2)
+
+3️⃣ Click **Run** (▶) to load the text generation model!<br>
+
+✅ Model loaded successfully! You've got GPT-2 ready for text generation. 📚🤖✨🎉
+If there's an issue, a fallback mock model will kick in to keep things running smoothly. 🚑👌
+
+## Step 5: Define Query and Retrieve Information
+
+### **➕🐍 Add a New Code Cell**  
+
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e7a042-ffe4-8011-b764-8261097b0e46)
 
 ```python
 # Define a user query
-query = "What are the top categories in Google Playstore?"  
+query = "What are the top categories in Google Playstore?"
 
-# Tokenize query
-input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")  
+# Create an embedding for the query
+query_embedding = create_embeddings([query])[0].reshape(1, -1)
 
-# This is a fallback code - NOT part of the main RAG logic
-# We're setting retrieved_docs to None because we're simplifying the example
-# In a full RAG implementation, this would be actual retrieved documents
-retrieved_docs = None  
+# Search the FAISS index for the most similar documents
+k = 5  # Number of similar documents to retrieve
+distances, indices = index.search(query_embedding, k)
+
+# Retrieve the most similar documents
+retrieved_docs = [app_descriptions[i] for i in indices[0]]
+
+print("Query:", query)
+print(f"Retrieved {len(retrieved_docs)} similar documents:")
+for i, doc in enumerate(retrieved_docs):
+    print(f"{i+1}. {doc}")
+
+# Create an augmented prompt with the retrieved documents
+augmented_prompt = f"""
+Query: {query}
+Retrieved information:
+{', '.join(retrieved_docs)}
+
+Based on the above information, please answer the query.
+"""
+
+print("\nAugmented prompt created for the language model")
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1ebe-2cf4-8004-98f1-4f71c9d6d1ab)    
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e7a071-74f8-8011-8522-f1b1584bcaf9)
 
-3️⃣ Click **Run** (▶) to retrieve information.
+3️⃣ Click **Run** (▶) to retrieve relevant information!<br>
 
-✅ Query tokenized successfully! Your input is now ready for processing. 🔍🎉
+✅ Augmented prompt created successfully! Your query has been matched with the top 5 most similar documents from the knowledge base. Ready for the language model to work its magic! 🔍🤖✨🎉
 
-🎯 Challenge: Replace the prompt with something completely unexpected
+🎯 **Challenge**: Replace the default query with your own question about apps, such as "What are popular gaming apps?" <br>
+💡 **Extra Tip**: Try modifying both the query text and the number of documents to retrieve (k value) to see how it affects your results.
 
-💡 Extra Tip: Edit the `query = "What are the top categories in Google Playstore?"`
+## Step 6: Generate a Response
 
-## Step 4: Generate a Response  
-  
-### **➕🐍 Add a New Code Cell**    
-1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
-2️⃣ Copy and paste the following code: 
+### **➕🐍 Add a New Code Cell**  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bcca-7c64-8011-b49a-d82a18b2b90b)
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e7a097-f9a0-8011-a4fe-a6d7eb23fd69)
 
 ```python
-# Generate response based on retrieved documents
-output = model(query, max_length=100, truncation=True)  
+# Generate response based on the augmented prompt
+if callable(model):  # Check if we're using the mock model
+    output = model(augmented_prompt, max_length=100, truncation=True)
+else:
+    output = model(augmented_prompt, max_length=100, truncation=True)
 
 # Extract generated response
-generated_response = output[0]['generated_text']  
+generated_response = output[0]['generated_text']
 
 # Print generated answer
-print("Generated Answer:", generated_response)  
+print("\nGenerated Answer:", generated_response)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1f35-4c38-8004-b5dd-9f91a69c3fa2)    
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e7a0ba-01dc-8011-8a61-496cfe091d52)
 
-3️⃣ Click **Run** (▶) to generate a response.
+3️⃣ Click **Run** (▶) to generate the response!<br>
 
-✅ Response generated successfully! You should now see the AI-generated answer based on the query. 💡🎉
+✅ Response generated! Your language model has crafted an answer based on the augmented prompt. Ready to see the AI’s take on your query! 🤖✨🎉
 
 ---
 
@@ -373,10 +482,9 @@ plt.show()
 
 3️⃣ Click **Run** (▶) and check the output.
 
-✅ **You should see a distribution of app categories.**
+✅ **You should see a distribution of app categories.**<br>
 
 <img src="https://github.com/user-attachments/assets/b1d73377-5b32-46de-9a8d-a38376673770" alt="Self-Service System" width="650">
-
 
 ---
 
@@ -393,9 +501,9 @@ plt.show()
 ### 🔗 Additional AI & HPC Resources 📚  
 
 - [Project Jupyter Documentation](https://docs.jupyter.org/en/latest/)     
-- [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons "Previous" and "Next" to navigate the tutorial and avoid ads.)<br>      
+- [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons "Previous" and "Next" to navigate the tutorial and avoid ads.)    
 - [Microsoft: RAG and Knowledge Retrieval Fundamentals](https://learn.microsoft.com/en-us/shows/rag-time-ai-learning/rag-and-knowledge-retrieval-fundamentals)
-- [ACCESS CI](https://access-ci.org/get-started/for-educators/) (Free access to HPC for all using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government program)<br>
+- [ACCESS CI](https://access-ci.org/get-started/for-educators/) (Free access to HPC for all using the Advanced Cyberinfrastructure Coordination Ecosystem: Services & Support (ACCESS) U.S. government program)
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
 
