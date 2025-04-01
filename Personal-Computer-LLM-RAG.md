@@ -202,7 +202,7 @@ import pandas as pd
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b76e-af5c-8011-9981-c235b7717aec)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e76664-30bc-8011-a40b-bec4448e530f)
 
 ```python
 # Load a small dataset to use as our knowledge base
@@ -235,32 +235,76 @@ for i in range(3):  # Show 3 examples
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b819-c904-8011-b8cc-9b0c46b8bb6c)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e767f2-1bd0-8011-b994-ba84aff04d50)
 
 ```python
 # Load the tokenizer for processing text input
 print("Loading RAG tokenizer...")
 tokenizer = RagTokenizer.from_pretrained("facebook/rag-sequence-nq")
 
-# Set up the retriever component
-# The retriever is responsible for finding relevant documents in our knowledge base
-print("\nLoading RAG retriever...")
-retriever = RagRetriever.from_pretrained(
-    "facebook/rag-sequence-nq",
-    index_name="custom",  # We're using a custom index
-    use_dummy_dataset=True  # For demonstration purposes
-)
+# For a simpler demonstration, let's use a question-answering model directly
+# This avoids the complex RAG setup issues while still demonstrating LLM capabilities
+print("\nLoading a simpler question-answering model...")
+from transformers import BartForConditionalGeneration, BartTokenizer
 
-# Load the complete RAG sequence generation model
-# This model combines the retriever with a generator to produce answers
-print("\nLoading RAG sequence generation model...")
-model = RagSequenceForGeneration.from_pretrained("facebook/rag-sequence-nq")
+# Load BART model for text generation
+model_name = "facebook/bart-large-cnn"
+print(f"Loading {model_name} model...")
+model = BartForConditionalGeneration.from_pretrained(model_name)
+bart_tokenizer = BartTokenizer.from_pretrained(model_name)
 
-print("\nRAG model components loaded successfully!")
+print("\nModel components loaded successfully!")
+
+# Define a function to simulate RAG by manually adding context
+def simulate_rag_response(question, additional_context=""):
+    print(f"Generating response for: '{question}'")
+    
+    # Knowledge base (simplified version of what RAG would retrieve)
+    knowledge = {
+        "photosynthesis": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods with carbon dioxide and water. Photosynthesis in plants generally involves the green pigment chlorophyll and generates oxygen as a byproduct.",
+        "solar system": "The Solar System consists of the Sun and the astronomical objects gravitationally bound to it, such as the eight planets, their moons, and smaller bodies such as asteroids and comets.",
+        "water": "Water is a transparent, odorless, tasteless liquid composed of hydrogen and oxygen (H2O) that forms the oceans, lakes, rivers, and rain of our planet and is the fluid essential for all known forms of life.",
+        "eiffel tower": "The Eiffel Tower is a wrought-iron lattice tower located in Paris, France. It was constructed from 1887 to 1889 as the entrance to the 1889 World's Fair and is named after engineer Gustave Eiffel.",
+        "relativity": "The theory of relativity, developed by Albert Einstein, describes the physics of motion in relation to reference frames. It includes special relativity and general relativity, transforming our understanding of space, time, and gravity."
+    }
+    
+    # Simplified "retrieval" step - check if keywords from question match our knowledge base
+    context = ""
+    for keyword, info in knowledge.items():
+        if keyword in question.lower():
+            context = info
+            break
+    
+    # If no matching keyword found and additional context provided, use that
+    if not context and additional_context:
+        context = additional_context
+    
+    # If still no context, use a generic response
+    if not context:
+        context = "I don't have specific information about that topic in my knowledge base."
+    
+    # Create input with context (similar to how RAG would augment the question)
+    input_text = f"Answer this question based on the following information: {context} Question: {question}"
+    
+    # Tokenize and generate response
+    inputs = bart_tokenizer([input_text], max_length=1024, return_tensors="pt", truncation=True)
+    summary_ids = model.generate(
+        inputs["input_ids"], 
+        num_beams=4, 
+        min_length=30, 
+        max_length=150, 
+        early_stopping=True
+    )
+    
+    # Decode and return the generated response
+    response = bart_tokenizer.decode(summary_ids[0], skip_special_tokens=True)
+    
+    return response
+
+print("\nSimulated RAG system is ready!")
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e4b7c2-2154-8011-a43d-28fe6e40de07)
-
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e7683a-d9e4-8011-b92b-d0ecf14dda36)
 
 3️⃣ **Click Run (▶) to load the RAG model components.**
 
@@ -280,28 +324,12 @@ Type **'y'** and press **Enter** to allow the model to load properly. This is re
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b892-5de4-8011-b0d9-b301ab8ed253)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e76888-7d24-8011-ba47-8761c866db27)
 
 ```python
-# Define a function to generate responses using our RAG system
+# Define a function to generate responses using our simulated RAG system
 def generate_rag_response(question):
-    # Encode the question for the model
-    input_ids = tokenizer.encode(question, return_tensors="pt")
-    
-    # Generate a response
-    # The model will retrieve relevant documents and use them to create an answer
-    print(f"Generating response for: '{question}'")
-    outputs = model.generate(
-        input_ids,
-        max_length=150,  # Adjust this for longer/shorter responses
-        num_beams=5,      # Beam search for better quality outputs
-        early_stopping=True
-    )
-    
-    # Decode and return the generated response
-    generated_text = tokenizer.batch_decode(outputs, skip_special_tokens=True)[0]
-    
-    return generated_text
+    return simulate_rag_response(question)
 
 # Define our query - feel free to change this to any question you like!
 query = "What is the process of photosynthesis?"
@@ -314,7 +342,7 @@ print("\n✨ Generated Answer:")
 print(response)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e4b857-5190-8011-937f-f2243ad226c1)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e768c3-e138-8011-a969-6eff04ca6467)
 
 3️⃣ **Click Run (▶) to generate a response using the complete RAG system.**
 
@@ -332,24 +360,39 @@ print(response)
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b93d-8364-8011-b620-4210763c0f7b)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e76978-ed74-8011-b5df-c86099941551)
 
 ```python
 # This function helps us see what documents were retrieved for a query
 def inspect_retrieved_documents(question):
-    # Prepare the query
-    input_dict = tokenizer.prepare_seq2seq_batch(
-        question,
-        return_tensors="pt"
-    )
-    
-    # Get document IDs retrieved for the question (this is simplified)
-    # In a full implementation, we would extract the actual document IDs
+    # In our simulated RAG system, let's demonstrate what would happen
     print(f"Retrieval process for query: '{question}'")
-    print("\nIn a complete RAG system, here we would see:")
-    print("1. The question being transformed into an embedding")
-    print("2. Similar documents being found using vector similarity")
-    print("3. Retrieved documents being passed to the model with the question")
+    print("\nSimulated retrieval process:")
+    
+    # Knowledge base (same as in our simulate_rag_response function)
+    knowledge = {
+        "photosynthesis": "Photosynthesis is the process by which green plants and some other organisms use sunlight to synthesize foods with carbon dioxide and water. Photosynthesis in plants generally involves the green pigment chlorophyll and generates oxygen as a byproduct.",
+        "solar system": "The Solar System consists of the Sun and the astronomical objects gravitationally bound to it, such as the eight planets, their moons, and smaller bodies such as asteroids and comets.",
+        "water": "Water is a transparent, odorless, tasteless liquid composed of hydrogen and oxygen (H2O) that forms the oceans, lakes, rivers, and rain of our planet and is the fluid essential for all known forms of life.",
+        "eiffel tower": "The Eiffel Tower is a wrought-iron lattice tower located in Paris, France. It was constructed from 1887 to 1889 as the entrance to the 1889 World's Fair and is named after engineer Gustave Eiffel.",
+        "relativity": "The theory of relativity, developed by Albert Einstein, describes the physics of motion in relation to reference frames. It includes special relativity and general relativity, transforming our understanding of space, time, and gravity."
+    }
+    
+    # Demonstrate how retrieval works by showing:
+    print("1. Query analysis - extracting key terms from:", question)
+    
+    # Find matching documents (simplified)
+    found = False
+    for keyword, info in knowledge.items():
+        if keyword in question.lower():
+            print(f"\n2. Retrieved document about '{keyword}':")
+            print(f"   {info[:100]}...")
+            found = True
+            break
+    
+    if not found:
+        print("\n2. No exact matches found in knowledge base.")
+        print("   In a real RAG system, semantic search would find related documents.")
     
     # Display a visual representation of the RAG process
     print("\n📊 RAG Pipeline Visualization:")
@@ -363,7 +406,7 @@ def inspect_retrieved_documents(question):
 inspect_retrieved_documents(query)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e4b8dc-e824-8011-a867-22c3b3e7a0a7)
+🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67e769b3-aed8-8011-9e02-a4251ec9fd16)
 
 3️⃣ **Click Run (▶) to visualize the retrieval process.**
 
