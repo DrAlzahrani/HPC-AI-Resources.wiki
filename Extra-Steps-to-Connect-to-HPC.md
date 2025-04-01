@@ -2,7 +2,7 @@
 
 ## 👋 Welcome to Your Supercomputing Journey! 👋
 
-if you're not a student or teacher at CSUSB [make it link to CSUSB webpage], ask a teacher from your school to create an allocation for you on SDSC's Expanse supercomputer [make it link to SDSC's Expanse supercomputer  webpage] using the ACCESS CI program, which provides free access to computing tools like Jupyter for classroom use.
+if you're not a student or teacher at [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/), ask a teacher from your school to create an allocation for you on SDSC's Expanse supercomputer [ACCESS CI](https://access-ci.org/get-started/for-educators/) using the ACCESS CI program, which provides free access to computing tools like Jupyter for classroom use.
 
 This fun guide will help you access powerful Jupyter Notebooks on SDSC's Expanse supercomputer. Let's get computing! ✨
 
