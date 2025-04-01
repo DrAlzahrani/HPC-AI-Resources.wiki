@@ -78,7 +78,7 @@ predicting words based on context.
 1️⃣  Click **+ Code** in the top left to add a new code cell.  
 2️⃣  Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt for generating the code](https://chatgpt.com/share/67eb5467-bc64-800b-aeaa-c7474405f39c) 
+🔗  [ChatGPT prompt for generating the code](https://chatgpt.com/share/67eb74b6-d270-8011-b65f-5d9704551737) 
 ```python
 
 # Import pipeline from Hugging Face for easy LLM use
@@ -86,6 +86,8 @@ predicting words based on context.
 from transformers import pipeline 
   
 ```
+
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb7308-dfe4-8011-9ea8-bfc9a39d1c1a)<br>
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -99,6 +101,8 @@ from transformers import pipeline
 
 1️⃣  Click **+ Code** in the top left to add a new code cell.  
 2️⃣  Copy and paste the following code into the new code cell.  
+
+🔗  [ChatGPT prompt for generating the code](https://chatgpt.com/share/67eb74b6-d270-8011-b65f-5d9704551737) 
 
 ```python
 
@@ -117,6 +121,8 @@ generator = pipeline(task, model=model_name)
 
 ```
 
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb7595-d3fc-8011-918b-9c8e36b90c3a)<br>
+
 3️⃣  **Click Run (▶) and check the output!** 
 
 ✅  Pre-trained LLM loaded successfully! You're now ready to generate text using GPT-2. 🧠
@@ -128,6 +134,8 @@ generator = pipeline(task, model=model_name)
 
 1️⃣  Click **+ Code** in the top left to add a new code cell.  
 2️⃣  Copy and paste the following code into the new code cell.  
+
+🔗  [ChatGPT prompt for generating the code](https://chatgpt.com/share/67eb75cf-4684-8011-886d-5a052bac1cb2) 
 
 ```python
 
@@ -145,7 +153,7 @@ generated_text = output[0]['generated_text']
 print(generated_text)
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb562f-f9c8-800b-b165-956cced54d3a)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb7600-7918-8011-8f9f-2dc9f5cdd20e)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
