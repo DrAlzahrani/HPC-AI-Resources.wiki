@@ -358,7 +358,7 @@ else:
 
 ✅ Fairness evaluation should complete successfully! You should now see accuracy metrics per sensitive attribute group. 📊⚖️🎉
 
-![image](https://github.com/user-attachments/assets/f6709b43-1680-4d69-9117-3555e49720ed)---
+<img src="https://github.com/user-attachments/assets/f6709b43-1680-4d69-9117-3555e49720ed" width="500">
 
 ## 🎉 6. **Wrap-Up & Next Steps**
 
