@@ -44,10 +44,10 @@ This fun guide will help you access powerful Jupyter Notebooks on SDSC's Expanse
 
 1. 🔥 Launch Jupyter with your project information:
    ```bash
-   galyleo launch --account XXXX --partition shared --cpus 2 --memory 4 --time-limit 00:30:00 --env-modules cpu/0.17.3b,anaconda3/2021.05
+   galyleo launch --account YYYY --partition shared --cpus 2 --memory 4 --time-limit 00:30:00 --env-modules cpu/0.17.3b,anaconda3/2021.05
    ```
 
-   - ⚠️ Replace `XXXXX` with YOUR project ID!
+   - ⚠️ Replace `YYYY` with YOUR project ID!
    - This config gives you:
      - 🧠 2 CPU cores
      - 💾 4GB of memory
