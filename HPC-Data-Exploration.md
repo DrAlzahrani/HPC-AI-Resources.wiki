@@ -18,7 +18,7 @@
 
 ## 🔍 **1: Access HPC Terminal via JupyterHub**
 
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://access-ci.org/get-started/for-educators/) program, which provides free access to computing tools like Jupyter for classroom use.<br>
+1️⃣Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, follow the steps here [Extra Steps to Connect to HPC](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC)<br>
 2️⃣ Click **CI Logon** to log in using your school account.<br>
 3️⃣ Select the GPU model that best fits your needs.<br>
 4️⃣ After logging in, Welcome to JupyterLab.<br>
