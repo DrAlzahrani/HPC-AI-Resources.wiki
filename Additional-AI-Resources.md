@@ -34,17 +34,17 @@ This fun guide will help you access powerful Jupyter Notebooks on SDSC's Expanse
    ╭───┬───────┬───────┬─────────┬──────────────┬──────┬───────────┬─────────────────╮
    │   │ NAME  │ STATE │ PROJECT │  TG PROJECT  │ USED │ AVAILABLE │ USED BY PROJECT │
    ├───┼───────┼───────┼─────────┼──────────────┼──────┼───────────┼─────────────────┤
-   │ 1 │ usr42 │ allow │ cs270   │ TG-ABC123456 │  10  │    3000   │        25       │
+   │ 1 │ XXXX  │ allow │ YYYY    │ TG-ABC123456 │  10  │    3000   │        25       │
    ╰───┴───────┴───────┴─────────┴──────────────┴──────┴───────────┴─────────────────╯
    ```
 
-4. ✏️ Note your PROJECT value (e.g., "cs270" in this example)
+4. ✏️ Note your PROJECT value (e.g., "XXXX" in this example)
 
 ## 🚀 Step 4: Launch Your Notebook 🚀
 
 1. 🔥 Launch Jupyter with your project information:
    ```bash
-   galyleo launch --account cs270 --partition shared --cpus 2 --memory 4 --time-limit 00:30:00 --env-modules cpu/0.17.3b,anaconda3/2021.05
+   galyleo launch --account XXXX --partition shared --cpus 2 --memory 4 --time-limit 00:30:00 --env-modules cpu/0.17.3b,anaconda3/2021.05
    ```
 
    - ⚠️ Replace `cs270` with YOUR project ID!
@@ -62,7 +62,7 @@ This fun guide will help you access powerful Jupyter Notebooks on SDSC's Expanse
 
 2. 📝 Look for the HTTPS URL that looks like:
    ```
-   https://mountain-sunrise-butterfly.expanse-user-content.sdsc.edu/?token=b42f8d71c9e3516ab723490c8d51f3e9
+   https://mountain-sunrise-butterfly.expanse-user-content.sdsc.edu/?token=XXXXXXXXXXXXXXXXXXXXXX
    ```
 
 3. 🖱️ Copy the ENTIRE URL (this is your secure access key!)
