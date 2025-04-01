@@ -139,7 +139,7 @@ credentials.
 
 ```
 
-[ChatGPT explanation for the code](https://chatgpt.com/share/67eb5e1d-9974-800b-84a7-ceec827a3e81)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb5e1d-9974-800b-84a7-ceec827a3e81)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -180,7 +180,7 @@ print(df.columns)
 
 ```
 
-[ChatGPT explanation for the code](https://chatgpt.com/share/67eb604e-a088-800b-aa4b-fc119455f325)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb604e-a088-800b-aa4b-fc119455f325)
 
 
 3️⃣  **Click Run (▶) and check the output!** 
@@ -212,7 +212,7 @@ from transformers import pipeline
 
 4️⃣  Load the GPT-2 model, which is a pre-trained language model:
 
-[ChatGPT prompt to generate the code](https://chatgpt.com/share/67e503cf-3fa8-800b-bb16-a1301ceb6602)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e503cf-3fa8-800b-bb16-a1301ceb6602)
 
 ```python
 
@@ -256,7 +256,7 @@ print("Generated Story:")
 print(generated_story)  
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67eb626a-2720-800b-a4a0-1f4f7f831651)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb626a-2720-800b-a4a0-1f4f7f831651)
 
 
 6️⃣  **Click Run (▶) and check the output!** 
@@ -327,7 +327,7 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
     print(f"{app}: {generated_text}")  
 
 ```
-[ChatGPT explanation for the code](https://chatgpt.com/share/67eb6438-a558-800b-9d3f-3b879acb5820)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb6438-a558-800b-9d3f-3b879acb5820)
 
 
 6️⃣  **Click Run (▶) and check the output!** 
