@@ -47,7 +47,7 @@ This fun guide will help you access powerful Jupyter Notebooks on SDSC's Expanse
    galyleo launch --account XXXX --partition shared --cpus 2 --memory 4 --time-limit 00:30:00 --env-modules cpu/0.17.3b,anaconda3/2021.05
    ```
 
-   - ⚠️ Replace `cs270` with YOUR project ID!
+   - ⚠️ Replace `XXXXX` with YOUR project ID!
    - This config gives you:
      - 🧠 2 CPU cores
      - 💾 4GB of memory
