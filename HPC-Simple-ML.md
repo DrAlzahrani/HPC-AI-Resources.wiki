@@ -37,10 +37,10 @@ High-Performance Computing (HPC) is like a **supercomputer** that can do many ca
 ✅ Run **complex AI programs** 🤖  
 
 ### 💡 **Think of HPC Like a Super-Powered Kitchen**  
-Imagine making **100 pizzas** by yourself. It would take **forever**! 🍕😫  
+- Imagine making **100 pizzas** by yourself. It would take **forever**! 🍕😫  
 Now imagine you have **100 chefs** working together—that's **HPC**! They divide the work, cook faster, and get the job done efficiently. 🔥👨‍🍳  
 
-In the same way, HPC **splits big ML tasks** across many powerful computers, making them run **much faster**! 🚀  
+- In the same way, HPC **splits big ML tasks** across many powerful computers, making them run **much faster**! 🚀  
 
 ---
 
@@ -54,7 +54,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 📌 **Pattern:** More rooms generally mean higher prices.  
 
-📌 **Linear Regression** finds the best rule (line) to predict new prices.  
+📌 **Linear Regression** finds the best line to predict new prices.  
 
 💡 **That’s Linear Regression!** 🎉  
 
@@ -64,7 +64,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 ### 🚀 **Step 1: Access the HPC System**  
 1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, ask a teacher from your school to create an account for you using the [ACCESS CI](https://allocations.access-ci.org/get-your-first-project) program, which provides free access to computing tools like HPC Jupyter for classroom use.    
-2️⃣ Log in.  
+2️⃣ Click CI Logon to log in using your school account.
 3️⃣ Increase the number of GPUs to 2.  
 4️⃣ Select Stack PySpark for the image.  
 5️⃣ Launch a Jupyter Notebook instance.  
@@ -81,7 +81,7 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:   
 
-**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10c58-efc8-8009-b304-71747f899693)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb596c-58ac-8002-b1a4-aa8dee9d7e56)**
 
 ```python
 # Pandas helps us work with data in tables (like spreadsheets).
@@ -131,7 +131,7 @@ y = df['House Value'].values
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5926-cb58-8002-b5fe-4165b3c6fa0a)**
 
 ```python
 #Install packages not included in the stack   
@@ -221,7 +221,7 @@ with torch.no_grad():
 
 ```  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10d4a-6810-8009-bda6-f9298d3d05a7)**
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e6fdb9-7ebc-8009-afe6-1bb68ccb6913)**
 
 3️⃣ Click **Run** (▶) to train the ML model!  
 
@@ -240,7 +240,7 @@ with torch.no_grad():
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10e0f-f620-8009-b0dd-1b43e5d15bce)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5857-2104-8002-b23b-2c1bb906beb9)**
 
 ```python
 # Step 13: Make predictions on the training set
@@ -279,7 +279,7 @@ print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67d10e6f-8fe4-8009-8115-e320b42510a0)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5a19-c430-8002-8a1a-61327a0fede0)**
 
 ```python
 # NumPy helps with numerical operations, like handling arrays.
