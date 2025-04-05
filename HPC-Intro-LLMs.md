@@ -44,7 +44,8 @@ server:
 
 ### Step 1: Access the HPC JupyterHub   
 
-Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, follow the steps here [Extra Steps to Connect to HPC](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC)
+Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at [CSUSB](https://csusb.edu/). If not, follow the steps [here](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC).
+
 
 1️⃣  Log into [CSUSB HPC Portal](https://csusb-hpc.nrp-nautilus.io/) using your school 
 credentials.   
