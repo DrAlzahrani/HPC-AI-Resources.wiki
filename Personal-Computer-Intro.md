@@ -99,7 +99,7 @@ print("The sum is:", sum)
 ```
 🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d1089c-6ebc-800e-ad20-492feda68d7f) 
 
-3️⃣ ▶ Click **Run** (▶) and check the output.     
+3️⃣ Click **Run** (▶) and check the output.     
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
 
 ---
@@ -119,7 +119,7 @@ print("Nice to meet you, " + name + "!")
 ```
 🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d108fb-2c58-800e-8dd3-845a2888eedf)
 
-3️⃣▶ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
+3️⃣ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
 ✅ AI will greet you with: `Nice to meet you, [Your Name]!   
 
 🎯 **Challenge:** Modify the message or numbers and rerun!
