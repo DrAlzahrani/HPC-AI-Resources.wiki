@@ -47,7 +47,7 @@ No coding needed! Teach AI to recognize hand gestures (✋✊✌️).
 
 ---
 
-## 🖥️ **3. Getting Started with Jupyter Notebooks**
+## 🖥️ **3. Getting Started with Jupyter Notebooks (Google Colab)**
 ### **What is a Jupyter Notebook? 📒**  
 A Jupyter Notebook is like a smart digital notebook where you can write and run Python code in small sections (cells). Think of it as typing notes and instantly running experiments on a computer! 📝💡  
 
@@ -73,7 +73,7 @@ print("Hello AI World!")
 ```
 🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d10831-ef2c-800e-af89-1b0241fc58ce)  
 
-3️⃣ ▶ Click **Run** (▶) and check the output!   
+3️⃣ Click **Run** (▶) and check the output!   
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
 ---
