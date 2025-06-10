@@ -51,9 +51,9 @@ Libraries save time and reduce errors by providing tested tools.
 
 ## 🔍 **3. Hands-on: Exploring a Real Dataset**
 
-### **[Open Google Colab](https://colab.research.google.com)**
+### **Open Google Colab**
 
-1️⃣ Open your browser and go to **Google Colab**.\
+1️⃣ Open your browser and go to **[Open Google Colab](https://colab.research.google.com)**.\
 2️⃣ Click **+ New notebook**.
 
 ✅ If everything went well, you should see a blank Colab notebook, ready for action!
