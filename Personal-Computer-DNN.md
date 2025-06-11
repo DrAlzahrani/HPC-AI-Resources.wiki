@@ -35,7 +35,7 @@ Neural networks are a fundamental part of AI. They learn by adjusting their inte
 
 - **Neurons** 🧠    
   - Represented by colored circles (blue, green, and purple).
-Each neuron processes inputs, applies an activation function, and passes the output to the next layer.
+Each neuron processes inputs, applies an activation function, and passes the output to the next layer (a layer is a column of circles in the image).
 
 - **Layers** 🏗️
   - Input Layer: The orange circles on the left take input features (e.g., x1, x2).
