@@ -34,7 +34,7 @@ Source: [Google Images](https://medium.com/data-science-365/overview-of-a-neural
 Neural networks are a fundamental part of AI. They learn by adjusting their internal settings based on data. This process involves two main steps: **forward propagation** (making predictions) and **backward propagation** (learning from mistakes). 
 
 - **Neurons** 🧠    
-  - Represented by colored circles (orange, blue, green, and purple).
+  - Represented by colored circles (blue, green, and purple).
 Each neuron processes inputs, applies an activation function, and passes the output to the next layer.
 
 - **Layers** 🏗️
