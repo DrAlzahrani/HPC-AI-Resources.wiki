@@ -2,7 +2,7 @@
 
 ## 🎯 Goal
 
-📊 Learn how to **build, train, and visualize** a Deep Neural Network (DNN) using PyTorch library. No prior experience needed—just bring your curiosity and creativity! 🚀
+📊 Learn how to **build, train, and visualize** a Deep Neural Network (DNN) using the PyTorch library. No prior experience needed—just bring your curiosity and creativity! 🚀
 
 ---
 ## 📌 What You Will Learn 🧠💡
