@@ -38,9 +38,9 @@ Neural networks are a fundamental part of AI. They learn by adjusting their inte
 Each neuron processes inputs, applies an activation function, and passes the output to the next layer (a layer is a column of circles in the image).
 
 - **Layers** 🏗️
-  - Input Layer: The orange circles on the left take input features (e.g., x1, x2).
-  - Hidden Layers: The blue and green circles process the information between input and output.
-  - Output Layer: The purple circle at the end provides the final prediction.
+  - Input Layer: The orange circles on the left take input features (e.g., x1, x2). There is one input layer in the image (the column of orange circles).
+  - Hidden Layers: The blue and green circles process the information between input and output. There are two hidden layers in the image (the columns of blue and green circles).
+  - Output Layer: The purple circle at the end provides the final prediction. There is one output layer in the image (the column with the purple circle).
 
 - **Activation Function** ⚡
   - Indicated inside the blue, green, and purple neurons as z, f.
