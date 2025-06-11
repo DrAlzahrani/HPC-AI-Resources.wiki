@@ -39,7 +39,7 @@ Each neuron processes inputs, applies an activation function, and passes the out
 
 - **Layers** 🏗️
   - Input Layer: The orange circles on the left take input features (e.g., x1, x2). There is one input layer in the image (the column of orange circles).
-  - Hidden Layers: The blue and green circles process the information between input and output. There are two hidden layers in the image (the columns of blue and green circles). When there is one hidden layer, it’s called a **neural network**. If there is more than one, it’s called a **deep neural network**.
+  - Hidden Layers: The blue and green circles process the information between input and output. There are two hidden layers in the image (the columns of blue and green circles). When there is only one hidden layer, it’s called a **neural network**. If there is more than one, it’s called a **deep neural network**.
   - Output Layer: The purple circle at the end provides the final prediction. There is one output layer in the image (the column with the purple circle).
 
 - **Activation Function** ⚡
