@@ -78,7 +78,7 @@ data = pd.DataFrame({
 data
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c84802-3138-8002-81a4-b7c3466bfeb8/)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/684b015b-55f8-8000-97da-6280bd7ccce4)
 
 3️⃣ **Click Run** (▶) and check the dataset!  
 
