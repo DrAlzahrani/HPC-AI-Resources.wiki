@@ -40,7 +40,7 @@ Source: [RAG and LLM Integration](https://apmonitor.com/dde/index.php/Main/RAGLa
 
 💡 Think: How do retrieval and generation work together to improve AI responses? 🤔
 
-Retrieval-Augmented Generation (RAG) is an AI framework that improves large language models (LLMs) by integrating an external knowledge retrieval process. This allows the model to **pull relevant information from a document database** instead of relying only on its pre-trained knowledge.
+Retrieval-Augmented Generation (RAG) is an AI framework that improves large language models (LLMs) by integrating an external knowledge retrieval process. This allows the model to **pull relevant information from a document database (vector database)** instead of relying only on its pre-trained knowledge.
 
 - **User Query** (💬): A user submits a question, which is then processed by the system to find relevant information.
 
