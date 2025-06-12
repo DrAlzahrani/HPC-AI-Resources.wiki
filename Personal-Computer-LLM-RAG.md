@@ -18,7 +18,7 @@
 
 ## 🤖 **1. What is a Large Language Model (LLM)?**  
 ### 🧠 Understanding LLMs in Simple Terms  
-A **Large Language Model (LLM)** is a type of AI model that can understand and generate human-like text. It learns by analyzing massive amounts of text data, recognizing patterns, and predicting words based on context.
+A **Large Language Model (LLM)** is a type of AI model (a very large deep neural network) that can understand and generate human-like text. It learns by analyzing massive amounts of text data, recognizing patterns, and predicting words based on context.
 
 ### 📌 Real-World Examples:  
 - ✅ Chatbots like Siri, Google Assistant, ChatGPT 🗣️  
