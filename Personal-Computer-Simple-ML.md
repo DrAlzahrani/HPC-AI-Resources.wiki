@@ -182,7 +182,7 @@ plt.legend()
 plt.show()
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c282-b3cc-8002-bc4d-f13e72845ad4/)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/684b04d3-58e4-8000-a07e-518554dfc5c2)
 
 3️⃣ Click **Run** (▶) and check the graph! 🎨📊  
 
