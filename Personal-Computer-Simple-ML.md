@@ -132,7 +132,7 @@ predicted_score = model.predict([[25]])
 print("Predicted Score for Age 25:", predicted_score[0])
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c20b-00c0-8002-accf-731a62f32f0e/)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/684b0390-365c-8000-abfb-eb6247bce9b2)
 
 3️⃣ Click **Run** (▶) to see the prediction!  
 
