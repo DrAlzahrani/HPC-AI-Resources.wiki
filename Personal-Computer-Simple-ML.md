@@ -146,7 +146,7 @@ print("Predicted Score for Age 25:", predicted_score[0])
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4db0d-0190-8009-94c9-3c84d6a9dd55)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/684b0470-1710-8000-80c0-60b8a44308a8)
 
 ```python
 # Import plotting library 
