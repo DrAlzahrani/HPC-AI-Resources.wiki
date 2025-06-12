@@ -109,7 +109,7 @@ model = LinearRegression()
 model.fit(X, y)  
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c8c1a6-ec0c-8002-9e5b-8833d632e572/)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/684b02b8-1528-8000-b4d4-c8ee0c80cd7f)
 
 3️⃣ Click **Run** (▶) to train the ML model!  
 
