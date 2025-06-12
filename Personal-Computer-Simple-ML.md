@@ -123,7 +123,7 @@ model.fit(X, y)
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4daba-c5b8-8009-a355-4478887494c5)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/684b033a-9f24-8000-8715-0053760522a9)
 
 ```python
 # Predict score for age 25 
