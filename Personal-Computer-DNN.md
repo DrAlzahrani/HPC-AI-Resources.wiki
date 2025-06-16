@@ -297,7 +297,7 @@ for epoch in range(epochs):
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e5f2-fcb8-8009-9e97-ac23d87cfecd)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a8ae-84a0-8000-bcb7-427f52593fdc)
 
 ```python
 # Import Matplotlib for plotting graphs
