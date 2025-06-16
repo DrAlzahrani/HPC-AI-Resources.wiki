@@ -257,7 +257,7 @@ print("DNN model created successfully! 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e5e0-69d0-8009-9da2-be714bce798d)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a829-4c4c-8000-92c0-f11b5a5dd0c4)
 
 ```python
 # Define loss function and optimizer
