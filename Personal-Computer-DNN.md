@@ -386,7 +386,7 @@ predicted_class = torch.argmax(prediction).item()
 print(f"Predicted class: {predicted_class} 🎯")  
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f98b-28d8-8002-8cd5-4291967bcf42)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/6850a98e-9d44-8000-8e30-845f47f5ac41)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
