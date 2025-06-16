@@ -334,7 +334,7 @@ The following graph shows the **loss (error) reduction** during training. The lo
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e60b-61c0-8009-9003-b29f4ab83d28)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a93a-03f0-8000-b922-c204fc676d17)
 
 ```python
 # Evaluate the model
