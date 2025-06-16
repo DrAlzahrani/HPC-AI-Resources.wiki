@@ -367,7 +367,7 @@ print(f"Test Accuracy: {test_accuracy:.2f}% 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e61f-19f0-8009-83be-9ecd108bef3a)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a93a-03f0-8000-b922-c204fc676d17)
 
 ```python
 # Import NumPy for numerical computations
