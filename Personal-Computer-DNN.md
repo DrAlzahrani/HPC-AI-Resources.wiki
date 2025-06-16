@@ -180,7 +180,7 @@ print("Dataset loaded successfully! 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e5a7-5494-8009-bb51-e15966b6daf7)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a686-0988-8000-87b5-ed4c715aaab0)
 
 ```python
 # Import function to split data into training and test sets
