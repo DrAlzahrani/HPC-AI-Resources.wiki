@@ -145,7 +145,7 @@ By using forward and backward propagation, AI **learns and improves over time**,
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4e564-414c-8009-92ef-f6d0fb8654a6)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a3dd-1994-8000-8526-64e70e418df1)
 
 ```python
 # Import pandas for handling data
