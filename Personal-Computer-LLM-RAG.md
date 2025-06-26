@@ -53,7 +53,7 @@ Retrieval-Augmented Generation (RAG) is an AI framework that improves large lang
   - The user's query is transformed into an **embedding representation**.
   - The system finds the closest related documents using **k-Nearest Neighbors (k-NN)**.
 
-- **Context Retrieval & Augmentation** (🔍➡️📖)
+- **Context Retrieval & Augmentation** (🔍➡️📖) (Arrow labeled “k-Nearest Neighbors” pointing from the database to the human head icon in the diagram)
   - The **most relevant documents** are retrieved from the vector database.
   - These documents are **added as extra context** for the LLM before generating a response.
 
