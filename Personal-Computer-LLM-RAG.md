@@ -103,9 +103,9 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
    - Give it a name (e.g., **"Colab Access"**), then go to the **Token type** tab and click **Read**.
    - Click **Create token** and copy the token.
 
-✅ Hugging Face account setup complete! You're now ready to log in. 🔑🎉
+✅ Hugging Face account setup complete! You're now ready to log in to Hugging Face from Colab. 🔑🎉
 
-## 📚 **Step 3: Login in Colab with the Token**
+## 📚 **Step 3: Use the token to log in to Hugging Face from Colab.**
 
 ### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
