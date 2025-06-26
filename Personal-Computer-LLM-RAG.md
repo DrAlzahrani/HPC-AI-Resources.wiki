@@ -42,14 +42,14 @@ Source: [RAG and LLM Integration](https://apmonitor.com/dde/index.php/Main/RAGLa
 
 Retrieval-Augmented Generation (RAG) is an AI framework that improves large language models (LLMs) by integrating an external knowledge retrieval process. This allows the model to **pull relevant information from a document database (vector database)** instead of relying only on its pre-trained knowledge.
 
-- **User Query** (💬): (Two user figures and a speech bubble with a question mark icon in the diagram)
+- **User Query** (💬) (Two user figures and a speech bubble with a question mark icon in the diagram)
   - A user submits a question, which is then processed by the system to find relevant information.
 
 - **Vector Database & Document Storage** (📂) (Document stack icon and database cylinder in the bottom-left of the diagram)
   - Documents are **converted into numerical embeddings** using an **encoder model**.
   - These embeddings are stored in a **vector database** for efficient retrieval.
 
-- **Encoder Model** (🧩)
+- **Encoder Model** (🧩) (Matrix-like pattern labeled "Encoder Model" in the diagram)
   - The user's query is transformed into an **embedding representation**.
   - The system finds the closest related documents using **k-Nearest Neighbors (k-NN)**.
 
