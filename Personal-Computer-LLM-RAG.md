@@ -58,6 +58,7 @@ Retrieval-Augmented Generation (RAG) is an AI framework that improves large lang
   - These documents are **added as extra context** for the LLM before generating a response.
 
 - **Large Language Model (LLM) Processing** (🧠)
+(Human head icon with circuit board patterns in the center of the diagram)
   - The LLM combines its **pre-trained knowledge** with the **retrieved external information**.
   - This **enhances accuracy and reduces hallucination**, improving response quality.
 
