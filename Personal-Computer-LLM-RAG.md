@@ -108,7 +108,7 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 ## 📚 **Step 3: Use the token to log in to Hugging Face from Colab.**
 
 ### **➕🐍 Add a New Code Cell**  
-1️⃣ Click **+ Code** in the top left to add a new code cell.  
+1️⃣ In Google Colab, click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
 🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4ac60-f484-8011-ba1b-81a3881df8bc)
