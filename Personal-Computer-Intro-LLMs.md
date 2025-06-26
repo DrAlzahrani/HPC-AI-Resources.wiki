@@ -31,7 +31,7 @@ predicting words based on context.
 
 - ✅  Chatbots like Siri, Google Assistant, ChatGPT 🗣   
 
-- ✅  AI-powered writing assistants ([Grammarly](https://[colab.research.google.com](https://www.grammarly.com/)/), [Jasper AI](https://[colab.research.google.com](https://www.jasper.ai/)/) ) ✍   
+- ✅  AI-powered writing assistants ([Grammarly](https://www.grammarly.com/), [Jasper AI](https://www.jasper.ai/) ✍   
 
 - ✅  Search engines predicting your queries 🔍   
 
