@@ -124,7 +124,7 @@ notebook_login()
 
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57)
 
-3️⃣ **Click Run (▶) and follow the instructions.**  
+3️⃣ **  Click **Run** (▶) and follow the instructions — when prompted, paste the token and click **Login**.
 
 ✅ Logged in successfully! Now, let's verify authentication. 🎉
 
