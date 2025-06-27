@@ -165,7 +165,7 @@ except ValueError as e:
     print(e)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f71-a3b0-8008-90d9-ec15fae52e3a)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/685e1c5a-cf80-8000-a2bc-dc4f1d54e621)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
