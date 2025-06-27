@@ -63,7 +63,7 @@ df = pd.DataFrame(data)
 print(df)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d31f37-7644-8008-905c-8cd700608189)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/685de042-7c6c-8000-8010-d6410cc8d05d)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
