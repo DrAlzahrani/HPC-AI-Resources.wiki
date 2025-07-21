@@ -155,10 +155,10 @@ plt.xlabel("Count")
 plt.ylabel("Category")  
 # Display the plot
 plt.show()
-
+```
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11733-c80c-8011-9c74-130a75d07642)
 
-```
+
 
 3️⃣ **Click Run (▶) and check the output.**
 
