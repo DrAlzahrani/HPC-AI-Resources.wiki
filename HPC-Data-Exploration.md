@@ -136,7 +136,7 @@ print(playstore_df.columns)
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c8f4-47b4-8011-b2ca-9b14875071bf)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/687e72b9-4788-8000-b601-18d651771eda)
 
 ```python
 import matplotlib.pyplot as plt  # Import Matplotlib for creating plots
