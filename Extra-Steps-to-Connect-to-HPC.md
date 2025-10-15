@@ -16,7 +16,7 @@ This fun guide will help you access powerful Jupyter Notebooks on SDSC's Expanse
 ## 💻 Step 2: Launch Shell Access 💻
 
 1. 👀 Find and click on the **"expanse Shell Access"** app
-   - Look in the Pinned Apps section with the terminal ">" icon
+   - Look in the Pinned Apps section with the terminal ">_" icon
    - It's in the first row of apps, on the right side
 
 ## 🛠️ Step 3: Set Up Your Environment 🛠️
