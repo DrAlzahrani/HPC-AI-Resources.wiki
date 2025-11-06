@@ -55,6 +55,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 
 ### 🚀 **Step 1: Open Google Colab**
 1️⃣ Open your browser and go to  **[Google Colab](https://colab.research.google.com/)**.  
+🔹 Make sure you are signed into your Google account. You need a Google account to create and save notebooks.  
 2️⃣ Click **+ New notebook**.
 
 ---
@@ -66,12 +67,12 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
 2️⃣ Copy and paste the following into the new code cell.    
       
-🔗[**ChatGPT prompt to generate the code**](https://chatgpt.com/share/67e4b2ac-9fc4-800e-bd82-c8dd2d9e8619)       
+🔗[**ChatGPT prompt to generate the code**](https://chatgpt.com/share/68ffcd34-d5cc-8010-9621-508127c7c0ed)       
 ```python
 # The print function outputs the message to the screen
 print("Hello AI World!")  
 ```
-🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d10831-ef2c-800e-af89-1b0241fc58ce)  
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/68ffcc96-497c-8010-bb86-3e641d4a4e7f)  
 
 3️⃣ Click **Run** (▶) and check the output!   
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
@@ -83,13 +84,13 @@ print("Hello AI World!")
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
      
-🔗[**ChatGPT prompt to generate the code**](https://chatgpt.com/share/67e4b3c9-02d0-800e-9040-48507ab4de7f)      
+🔗[**ChatGPT prompt to generate the code**](https://chatgpt.com/share/6902e23a-e588-8010-b3f0-3a72b9502b09)      
 ```python
 # Assigning the value 10 to variable 'a'
-a = 10
+a = 5
 
 # Assigning the value 5 to variable 'b'
-b = 5
+b = 3
 
 # Calculating the sum of 'a' and 'b' and storing it in the variable 'sum'
 sum = a + b
@@ -97,10 +98,10 @@ sum = a + b
 # Printing the result of the sum to the screen
 print("The sum is:", sum)  
 ```
-🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d1089c-6ebc-800e-ad20-492feda68d7f) 
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/6902e310-122c-8010-abb1-992442caa861) 
 
 3️⃣ Click **Run** (▶) and check the output.     
-✅ AI will calculate the sum for you: The sum is 15! 🎉
+✅ AI will calculate the sum for you: The sum is 8! 🎉
 
 ---
 
@@ -109,7 +110,7 @@ print("The sum is:", sum)
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
              
-🔗[**ChatGPT prompt to generate the code**](https://chatgpt.com/share/67e4b4d3-7390-800e-89f7-a15c444f0556)   
+🔗[**ChatGPT prompt to generate the code**](https://chatgpt.com/share/6902eb56-74c4-8010-966d-123a48fcbb49)   
 ```python
 # Asking the user for their name and storing the input in the variable 'name'
 name = input("What’s your name? ")
@@ -117,10 +118,10 @@ name = input("What’s your name? ")
 # Printing a greeting message that includes the user's name
 print("Nice to meet you, " + name + "!")  
 ```
-🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d108fb-2c58-800e-8dd3-845a2888eedf)
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/68ffee8c-91b4-8010-9354-0d2938ad974b)
 
-3️⃣ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
-✅ AI will greet you with: `Nice to meet you, [Your Name]!   
+3️⃣ Click **Run** (▶), then type your name in the box that appears and hit Enter  
+✅ AI will greet you with: `Nice to meet you, [Your Name]!`
 
 🎯 **Challenge:** Modify the message or numbers and rerun!
 
