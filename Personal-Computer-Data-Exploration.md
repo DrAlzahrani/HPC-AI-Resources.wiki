@@ -22,7 +22,7 @@
 
 ### **What is a Dataset? 📂**
 
-A **dataset** is a collection of structured information that AI models use to learn. Data can come in different formats, such as:
+A **dataset** is a structured collection of information that AI models use to learn patterns and make predictions. Data can come in different formats, such as: 
 
 📸 **Images** (e.g., photos of animals for recognition)  
 📜 **Text** (e.g., social media posts for chatbots)  
@@ -53,7 +53,8 @@ Libraries save time and reduce errors by providing tested tools.
 
 ### **Open Google Colab**
 
-1️⃣ Open your browser and go to **[Open Google Colab](https://colab.research.google.com)**.\
+1️⃣ Open your browser and go to **[Open Google Colab](https://colab.research.google.com)**.  
+🔹 Make sure you are signed into your Google account. You need a Google account to create and save notebooks.  
 2️⃣ Click **+ New notebook**.
 
 ✅ If everything went well, you should see a blank Colab notebook, ready for action!
@@ -68,7 +69,7 @@ Libraries save time and reduce errors by providing tested tools.
 1️⃣ Click **+ Code** in the top left to add a new code cell.\
 2️⃣ Copy and paste the following code into the new code cell:
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c441-7d40-8011-9a91-00cd12ce6b51)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ffae67-4a6c-8010-a86b-9ac81c602139)
 
 ```python
 # Import the Pandas library to handle data
@@ -86,7 +87,7 @@ data = pd.DataFrame({
 data
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11423-42b4-8011-94af-bca7e583a7e4)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68fffea5-bf98-8010-ae7e-135fe28cfe7b)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -105,17 +106,17 @@ data
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c5b1-eccc-8011-a4b3-1b72ada8e28d)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69071142-69fc-8010-949c-8e19878c2f98)
 
 ```python
-# Fill missing values with the column average (only for numeric columns)
-data.fillna(data.select_dtypes(include=['number']).mean(), inplace=True)  # Replace NaN with column averages
+# Replace missing numbers (NaN) with the average value of each column
+data.fillna(data.mean(numeric_only=True), inplace=True)
 
-# Show the cleaned dataset
-data  # Display the updated table
+# Show the updated table
+data
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d114b8-a10c-8011-90b6-d0d926d484ef)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690716e3-a224-8010-b29e-f0c707d2e404)
 
 3️⃣ **Click Run (▶) and check the output.** 
 
@@ -131,13 +132,13 @@ data  # Display the updated table
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c5fb-23f4-8011-bd28-c2866809e5a2)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/690d05aa-bdc4-8010-b884-e2d838b19dac)
 
 ```python
 # Show basic statistics about the dataset
 data.describe()  # This provides mean, min, max, and other useful statistics
 ```
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11506-359c-8011-9bfa-6fbdef1b9a4f)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69071869-a268-8010-b60b-8a38ecbf723c)
 
 3️⃣ **Click Run (▶) to check the output.**
 
@@ -153,14 +154,14 @@ data.describe()  # This provides mean, min, max, and other useful statistics
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c63c-7de0-8011-94ab-763ff73678f8)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/690001f6-158c-8010-99d3-7897e9c74154)
 
 ```python
 # Sort students by their scores in descending order (highest first)
 data.sort_values(by="Score", ascending=False)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11558-66c0-8011-b65c-0a182f029c75)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69071995-ce80-8010-a0b4-99fea8d72092)
 
 3️⃣ **Click Run (▶) to check the output**
 
@@ -177,7 +178,7 @@ data.sort_values(by="Score", ascending=False)
 1️⃣ Click **+ Code** to add another code cell.\
 2️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c6ac-d528-8011-bbeb-cec6f5fcb318)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69000345-0780-8010-8a89-9d12011b9d22)
 
 ```python
 # Import visualization libraries
@@ -185,12 +186,13 @@ import seaborn as sns  # Seaborn helps us make graphs
 import matplotlib.pyplot as plt  # Matplotlib is used for chart customization
 
 # Create a bar chart of student scores
+sns.set(style="whitegrid")
 sns.barplot(x=data["Name"], y=data["Score"])  # Draw a bar chart comparing scores
 plt.title("Student Scores")  # Add a title to the chart
 plt.show()  # Show the graph
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11592-09a0-8011-91e1-e760be39df24)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69071a70-ccd8-8010-97f3-2786543c2d47)
 
 3️⃣ **Click Run (▶) and check the output.**
 
@@ -205,7 +207,7 @@ plt.show()  # Show the graph
 4️⃣ Click **+ Code** to add another code cell.\
 5️⃣ Copy and paste the following code:
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c6f7-8f18-8011-a647-af7b508c2a6d)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6900044d-2750-8010-9df7-45fc82731b78)
 
 ```python
 # Import visualization libraries
@@ -213,12 +215,13 @@ import seaborn as sns  # Seaborn helps us make graphs
 import matplotlib.pyplot as plt  # Matplotlib is used for chart customization
 
 # Create a scatter plot for Age vs. Score
+
 sns.scatterplot(x=data["Age"], y=data["Score"])  # Draw a scatter plot showing relationships
 plt.title("Age vs. Score")  # Add a title to the chart
 plt.show()  # Show the graph
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d115c6-76d8-8011-bf4a-a5c71eff8201)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690004f1-9e10-8010-8ac4-7a08af1aa31a)
 
 6️⃣ **Click Run (▶) and check the output**
 
