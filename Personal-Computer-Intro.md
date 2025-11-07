@@ -123,9 +123,9 @@ print("Nice to meet you, " + name + "!")
 3️⃣ Click **Run** (▶), then type your name in the box that appears and hit Enter  
 ✅ AI will greet you with: `Nice to meet you, [Your Name]!`
 
-🎯 **Challenge:** Modify the message or numbers and rerun!
+🎯 **Challenge:** In Google Colab you can run one code cell at a time. If something goes wrong, re-run that cell.  
 
-💡 **Extra Tip:** Google Colab allows you to run one code block at a time. If something goes wrong, just re-run the block!  
+💡 **Tip:** Google Colab allows you to run one code block at a time. If something goes wrong, just re-run the block!  
 
 ---
 
