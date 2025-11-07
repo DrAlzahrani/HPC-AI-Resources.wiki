@@ -53,6 +53,7 @@ Linear Regression helps us **find patterns** in data and **make predictions**. �
 
 ### 🚀 **Step 1: [Open Google Colab](https://colab.research.google.com/)**  
 1️⃣ Open your browser and go to **Google Colab**.  
+🔹 Make sure you are signed into your Google account. You need a Google account to create and save notebooks.  
 2️⃣ Click **+ New notebook**.  
 
 ### 💾 **Step 2: Load and Explore the Dataset**  
@@ -60,7 +61,7 @@ Linear Regression helps us **find patterns** in data and **make predictions**. �
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/684aff48-7010-8000-ac9e-cdc10f4a8c02)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69012a9c-17a0-8010-9505-ce09e36c7b0a)
 
 ```python
 # Import Pandas for data handling
@@ -78,7 +79,7 @@ data = pd.DataFrame({
 data
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/684b015b-55f8-8000-97da-6280bd7ccce4)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690128fc-c450-8010-bb8c-54a193337449)
 
 3️⃣ **Click Run** (▶) and check the dataset!  
 
@@ -92,7 +93,7 @@ data
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/684b0250-8f60-8000-9411-8f55cf48f0d1)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69012af2-4c88-8010-839d-7ec7d6e70ecb)
 
 ```python
 # Import ML model
@@ -109,7 +110,7 @@ model = LinearRegression()
 model.fit(X, y)  
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/684b02b8-1528-8000-b4d4-c8ee0c80cd7f)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69012931-c208-8010-bec0-e5e0594647db)
 
 3️⃣ Click **Run** (▶) to train the ML model!  
 
@@ -123,7 +124,7 @@ model.fit(X, y)
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/684b033a-9f24-8000-8715-0053760522a9)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69012b1f-c0c8-8010-a224-fabbc285043b)
 
 ```python
 # Predict score for age 25 
@@ -132,11 +133,11 @@ predicted_score = model.predict([[25]])
 print("Predicted Score for Age 25:", predicted_score[0])
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/684b0390-365c-8000-abfb-eb6247bce9b2)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69012958-5acc-8010-922d-2a1fe8cd207c)
 
 3️⃣ Click **Run** (▶) to see the prediction!  
 
-✅ You should now see the predicted score for the age 25! 🎉
+✅ You should now see the predicted score for age 25! 🎉
 
 ---
 
@@ -146,7 +147,7 @@ print("Predicted Score for Age 25:", predicted_score[0])
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/684b0470-1710-8000-80c0-60b8a44308a8)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69012c78-080c-8010-a523-c3b36703f118)
 
 ```python
 # Import plotting library 
@@ -182,7 +183,7 @@ plt.legend()
 plt.show()
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/684b04d3-58e4-8000-a07e-518554dfc5c2)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69012974-7528-8010-ae2e-fc58ece77514)
 
 3️⃣ Click **Run** (▶) and check the graph! 🎨📊  
 
@@ -200,6 +201,8 @@ plt.show()
 ✅ ML helps computers learn from data 🤖📊  
 ✅ Linear Regression finds patterns and predicts outcomes 📈  
 ✅ We trained a simple ML model to predict test scores based on age, based on our dataset 🏆  
+✅ We trained a simple ML model to predict test scores from age using our dataset 🏆  
+
 ✅ We visualized predictions with a graph 🎨📊  
 
 🚀 Next Workshop: [🧠 Deep Neural Network (DNN)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-dnn)  
