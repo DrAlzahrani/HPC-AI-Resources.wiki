@@ -31,7 +31,7 @@ predicting words based on context.
 
 - ✅  Chatbots like Siri, Google Assistant, ChatGPT 🗣   
 
-- ✅  AI-powered writing assistants ([Grammarly](https://www.grammarly.com/), [Jasper AI](https://www.jasper.ai/) ✍   
+- ✅  AI-powered writing assistants ([Grammarly](https://www.grammarly.com/), [Jasper AI](https://www.jasper.ai/)) ✍ 
 
 - ✅  Search engines predicting your queries 🔍   
 
@@ -69,6 +69,7 @@ predicting words based on context.
 ## 💻  Step 1: Open Google Colab
 
 1️⃣  Open [Google Colab](https://colab.research.google.com/)  
+🔹 Make sure you are signed into your Google account. You need a Google account to create and save notebooks.  
 2️⃣  Click **+ New Notebook**  
 
 ## 📚  Step 2: Import Required Libraries
@@ -78,7 +79,7 @@ predicting words based on context.
 1️⃣  Click **+ Code** in the top left to add a new code cell.  
 2️⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb74b6-d270-8011-b65f-5d9704551737) 
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/68feff73-8dd0-8010-ab3b-566e1d75ea63) 
 ```python
 
 # Import pipeline from Hugging Face for easy LLM use
@@ -87,7 +88,7 @@ from transformers import pipeline
   
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb7308-dfe4-8011-9ea8-bfc9a39d1c1a)<br>
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/690252e1-cacc-8010-bed7-642b3e38e050)<br>
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -102,7 +103,7 @@ from transformers import pipeline
 1️⃣  Click **+ Code** in the top left to add a new code cell.  
 2️⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb74b6-d270-8011-b65f-5d9704551737) 
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff0283-0f1c-8010-995e-df13905a3d79) 
 
 ```python
 
@@ -121,7 +122,7 @@ generator = pipeline(task, model=model_name)
 
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb7595-d3fc-8011-918b-9c8e36b90c3a)<br>
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/68ff0304-de64-8010-9685-72aae49a90b9)<br>
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -135,7 +136,7 @@ generator = pipeline(task, model=model_name)
 1️⃣  Click **+ Code** in the top left to add a new code cell.  
 2️⃣  Copy and paste the following code into the new code cell.  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb75cf-4684-8011-886d-5a052bac1cb2) 
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff05b7-259c-8010-8905-303a5b4c1b1e) 
 
 ```python
 
@@ -153,7 +154,7 @@ generated_text = output[0]['generated_text']
 print(generated_text)
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb7600-7918-8011-8f9f-2dc9f5cdd20e)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/69025388-9624-8010-a50f-c273e3eea6cb)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -175,7 +176,7 @@ start with “In a haunted bakery...” or “The cat who ruled the internet...�
 1️⃣  Click **+ Code** in the top left to add a new code cell.  
 2️⃣  Copy and paste the following code into the new code cell. 
 
-🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/share/67eb57d9-0ac4-800b-87ec-c2a7ad2dfae6)
+🔗  [ChatGPT prompt for generating this code](https://chatgpt.com/share/68ff0adb-9f24-8010-9a31-d82ab4b6e568)
 
 ```python
 
@@ -205,7 +206,7 @@ answer_text = result['answer']
 print("Answer:", answer_text)
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb584c-d45c-800b-9b83-046962f1dfb3)<br>
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/68ff0b3b-b7d4-8010-86dd-14802e4eeee1)<br>
 
 3️⃣  **Click Run (▶) and check the output!** 
 
