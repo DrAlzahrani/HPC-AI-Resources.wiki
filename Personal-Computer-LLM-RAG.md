@@ -92,6 +92,7 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 ## 🚀 **Step 1: Open [Google Colab](https://colab.research.google.com/)**
 
 1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.  
+🔹 Make sure you are signed into your Google account. You need a Google account to create and save notebooks.  
 2️⃣ Click **+ New Notebook** to begin.
 
 ## 🛠️ **Step 2: Set Up Hugging Face Account and Access Token**
@@ -111,7 +112,7 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 1️⃣ In Google Colab, click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4ac60-f484-8011-ba1b-81a3881df8bc)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff5870-0340-8010-8c21-1646d381393e)
 
 ```python
 # Import Hugging Face login module
@@ -122,9 +123,9 @@ from huggingface_hub import notebook_login
 notebook_login()  
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69025467-c05c-8010-b971-f64b7a8ab8d5)
 
-3️⃣ **  Click **Run** (▶) and follow the instructions — when prompted, paste the token and click **Login**.
+3️⃣ Click **Run** (▶) and follow the instructions — when prompted, paste the token and click **Login**.
 
 ✅ Logged in successfully! Now, let's verify authentication. 🎉
 
@@ -134,14 +135,14 @@ notebook_login()
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b101-556c-8011-b3e0-994ab46f3ce5)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_690e400238588191984042c054b55981)
 
 ```python
 # Check if authentication is successful
 !huggingface-cli whoami  
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67caface-5ed8-8004-a60c-5132ec7113bd)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68ff5946-b07c-8010-ab9f-eaa811ce7e66)
 
 3️⃣ **Click Run (▶) and check the output!** 
  
@@ -160,7 +161,7 @@ Before importing the libraries, install the necessary dependencies by running th
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b1b4-1b80-8011-89f0-28f7dc04c5df)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff59fe-6aa0-8010-aef9-20a82f122697)
 
 ```python
 # Install Hugging Face Transformers, FAISS, and datasets
@@ -169,7 +170,7 @@ Before importing the libraries, install the necessary dependencies by running th
 !pip install transformers faiss-cpu datasets torch
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafb46-9940-8004-8618-4f0cb0dfd5aa)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690254fe-c5ac-8010-bd53-ee46286fc70f)
 
 3️⃣ **Click Run (▶) to install the required packages.**
 
@@ -179,7 +180,7 @@ Before importing the libraries, install the necessary dependencies by running th
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b230-42d0-8011-9228-f76a2c886b12)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff5b3a-08d8-8010-8582-01d931aa6a52)
 
 ```python
 # Import required libraries for RAG implementation
@@ -191,7 +192,7 @@ import torch
 import pandas as pd
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cafbb3-4074-8004-8fd6-58b28b1cdd4d)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68ff5b61-9c84-8010-8354-b8ac90f53260)
 
 3️⃣ **Click Run (▶) to import the libraries.**
 
@@ -203,7 +204,7 @@ import pandas as pd
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e76664-30bc-8011-a40b-bec4448e530f)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff5bd8-6ebc-8010-94e1-e7ca18abd657)
 
 ```python
 # Load a small dataset to use as our knowledge base
@@ -224,7 +225,7 @@ for i in range(3):  # Show 3 examples
     print(f"Document: {dataset[i]['document_title']}")
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e4b726-2994-8011-b6dd-fc6bcad1ab65)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68ff5c1c-72e0-8010-979a-0d88e596872a)
 
 3️⃣ **Click Run (▶) to set up the knowledge base.**
 
@@ -236,7 +237,7 @@ for i in range(3):  # Show 3 examples
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e767f2-1bd0-8011-b994-ba84aff04d50)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff5e9a-d90c-8010-8fea-76c517623e6f)
 
 ```python
 # Load the tokenizer for processing text input
@@ -305,7 +306,7 @@ def simulate_rag_response(question, additional_context=""):
 print("\nSimulated RAG system is ready!")
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e7683a-d9e4-8011-b92b-d0ecf14dda36)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690256f9-0fac-8010-bdd5-1640c3b74cb4)
 
 3️⃣ **Click Run (▶) to load the RAG model components.**
 
@@ -325,7 +326,7 @@ Type **'y'** and press **Enter** to allow the model to load properly. This is re
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e76888-7d24-8011-ba47-8761c866db27)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff5fc9-be30-8010-8b09-bcdf54234cc2)
 
 ```python
 # Define a function to generate responses using our simulated RAG system
@@ -343,15 +344,15 @@ print("\n✨ Generated Answer:")
 print(response)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e768c3-e138-8011-a969-6eff04ca6467)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690257b8-a9b4-8010-81b3-214418ed42ee)
 
 3️⃣ **Click Run (▶) to generate a response using the complete RAG system.**
 
-🎯 **Challenge: Try your own questions!**
-- Edit the `query = "What is the process of photosynthesis?"` line with your own question
-- Try questions about historical events, scientific processes, or general knowledge
-- Compare the responses with what you know about the topics
-- See how the model's responses are informed by the retrieved information
+🎯 **Challenge: Ask your own questions!**
+- Change the line `query = "What is the process of photosynthesis?"` to your own question.
+- Try topics like history, science, or fun facts.
+- Run the code again and read the answer.
+- Notice how the response changes based on your question.
 
 ✅ RAG response generated successfully! You now have a complete RAG system retrieving information and generating answers. 🚀🎉
 
@@ -361,7 +362,7 @@ print(response)
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e76978-ed74-8011-b5df-c86099941551)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff60cb-a55c-8010-b23d-25da9cfee2fc)
 
 ```python
 # This function helps us see what documents were retrieved for a query
@@ -407,7 +408,7 @@ def inspect_retrieved_documents(question):
 inspect_retrieved_documents(query)
 ```
 
-🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/67e769b3-aed8-8011-9e02-a4251ec9fd16)
+🔗 [[ChatGPT explanation for the code](https://chatgpt.com/share/69025952-8a70-8010-860a-7cddb12d4499)
 
 3️⃣ **Click Run (▶) to visualize the retrieval process.**
 
