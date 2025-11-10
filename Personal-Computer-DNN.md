@@ -134,6 +134,7 @@ By using forward and backward propagation, AI **learns and improves over time**,
 ### Open **[Google Colab](https://colab.research.google.com/)**
 
 1️⃣ Open your browser and go to Google Colab.<br>
+🔹 Make sure you are signed into your Google account. You need a Google account to create and save notebooks.  
 2️⃣ Click **+ New notebook**.<br>
 
 ---
@@ -145,7 +146,7 @@ By using forward and backward propagation, AI **learns and improves over time**,
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a3dd-1994-8000-8526-64e70e418df1)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69040a87-afc4-8010-bfa6-c0ff751c1d5b)
 
 ```python
 # Import pandas for handling data
@@ -166,7 +167,7 @@ data['species'] = overall_dataset.target
 print("Dataset loaded successfully! 🎉")
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f769-9cc4-8008-94dd-4603ea46574b)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69001445-1e34-8010-a201-beff88aaf3e6)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -180,7 +181,7 @@ print("Dataset loaded successfully! 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a686-0988-8000-87b5-ed4c715aaab0)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/690015a8-8a2c-8010-88a7-e3be5ee65abe)
 
 ```python
 # Import function to split data into training and test sets
@@ -243,7 +244,7 @@ print("DNN model created successfully! 🎉")
 
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f7fa-a7a4-8008-8a1c-9b7574327198)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69001880-6494-8010-bf6c-0a4f25cd1c0b)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -257,7 +258,7 @@ print("DNN model created successfully! 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a829-4c4c-8000-92c0-f11b5a5dd0c4)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/690019dc-a908-8010-8eed-0c455368f4f9)
 
 ```python
 # Define loss function and optimizer
@@ -282,7 +283,7 @@ for epoch in range(epochs):
 
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f85f-d1fc-8008-9c78-8b7bba0d3787)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69001be9-24d0-8010-9c16-bc0668e20c4d)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -297,7 +298,7 @@ for epoch in range(epochs):
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a8ae-84a0-8000-bcb7-427f52593fdc)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69001c8b-5ea4-8010-985f-cc2973cdb2ea)
 
 ```python
 # Import Matplotlib for plotting graphs
@@ -312,7 +313,7 @@ plt.show()
 
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f8a0-8ce8-8008-9655-b67415a10ee2)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69001d49-293c-8010-b482-88279feb4e7f)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -334,7 +335,7 @@ The following graph shows the **loss (error) reduction** during training. The lo
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a93a-03f0-8000-b922-c204fc676d17)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69001dff-e0d8-8010-a1b8-1cce8564b990)
 
 ```python
 # Evaluate the model
@@ -352,7 +353,7 @@ test_accuracy = correct / total * 100  # Calculate accuracy percentage
 print(f"Test Accuracy: {test_accuracy:.2f}% 🎉")
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e3f914-ea3c-8008-a0d2-464ef8e20ece)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69001f0c-da3c-8010-a172-2f95e7638650)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -367,7 +368,7 @@ print(f"Test Accuracy: {test_accuracy:.2f}% 🎉")
 1️⃣ Click **+ Code** in the top left to add a new code cell.<br>
 2️⃣ Copy and paste the following code into the new code cell.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/6850a93a-03f0-8000-b922-c204fc676d17)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/690e3d91-d2d8-8010-9d86-a2ce56f137fd)
 
 ```python
 # Import NumPy for numerical computations
@@ -386,7 +387,7 @@ predicted_class = torch.argmax(prediction).item()
 print(f"Predicted class: {predicted_class} 🎯")  
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/6850a98e-9d44-8000-8e30-845f47f5ac41)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690020db-afec-8010-adba-eb9d33544e8d)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
