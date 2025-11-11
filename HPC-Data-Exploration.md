@@ -18,21 +18,38 @@
 
 ## 🔍 **1: Access HPC Terminal via JupyterHub**
 
-1️⃣Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, follow the steps here [Extra Steps to Connect to HPC](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC)<br>
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at CSUSB. If not, follow the steps here [Extra Steps to Connect to HPC](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC)<br>
 2️⃣ Click **CI Logon** to log in using your school account.<br>
-3️⃣ Select the GPU model that best fits your needs.<br>
-4️⃣ After logging in, Welcome to JupyterLab.<br>
-✅ You're ready to go!
+3️⃣ Click Start My Server or Launch Server if prompted.<br>
+⚠️ **Reminder**: If your server is still running from the last workshop, make sure to shut it down to adjust the HPC settings. Go to **File > Hub Control Panel > Stop Server** to properly shut it down.  
+2️⃣ Under **Advanced Options**, set the following values:  
+
+- **GPUs**: 2
+
+- **GPU Type**: Any (default)
+
+- **Cores**: 4 (default)
+
+- **RAM**: 16 GB (default)
+
+3️⃣ Under **Image**, select:
+
+✅ Stack Datascience<br>
+
+4️⃣ Start Your Server 🚀
+Click **Start** to launch your Jupyter environment.
+
+Once it loads, you’ll see **JupyterLab** — you’re ready to begin! 🎉
 
 ---
 
 ## 💻 **2. Install Dependencies, Setup Kaggle, and Download Dataset**
 
 ### 📝 **Open Terminal in JupyterLab**
-1️⃣ **Click Terminal to open a command-line interface** <br> 
-2️⃣ In the terminal, paste and run the following commands:<br>
+1️⃣ In the JupyterLab menu bar, go to **File → New → Terminal** to open a command-line window. <br> 
+2️⃣ Copy the commands below **all at once** and paste them into the terminal, then press **Enter** to run them.<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c81e-b498-8011-ac57-860a363fd761)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ffb3d2-0b20-8010-a514-cb463396a2b8)
 
 ```bash
 # Install essential Python libraries for data analysis and visualization
@@ -52,28 +69,31 @@ unzip google-playstore-apps.zip
 ls -lh
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11672-d9f8-8011-a6be-87ad2ad65d11)
+💡 **Tip:**
+If you see a prompt like:  
+**replace Google-Playstore.csv? [y]es, [n]o, [A]ll, [N]one, [r]ename:**  
+Type y to overwrite the file, or n to skip if you don’t want to replace it.  
 
-3️⃣ **Click Run (▶) and check the output.**
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68fff499-9dfc-8010-84a8-058f5eadaac4)
+
+3️⃣ **Click Enter and check the output.**
 
 ✅ Dependencies installed, Kaggle configured, and dataset downloaded successfully! 🎉
-
-
 
 ---
 
 
 ## 💾 **3: Load the Dataset into Jupyter Notebook**
 
-### **📂 Step 1: Open the /playstore_data/ Directory**
-1️⃣ Navigate to **/playstore_data/** in JupyterLab.<br>
+### **📂 Step 1: Open the Dataset Folder**
+1️⃣ In JupyterLab, navigate to the **/playstore_data/** folder.<br>
 2️⃣ Inside the folder, create a new **Python 3 (ipykernel)** notebook.  
 
-### **📂 Step 2: Run the Following Code in a New Cell**
-1️⃣ In the next available cell, add the following code.<br>
-2️⃣ Paste and run the following code:<br>
+### **📂 Step 2: Add the Code to a Cell**
+1️⃣ In the first cell of your new notebook, paste the code below.<br>
+2️⃣ Run the cell by pressing **Shift + Enter** or Click **Run** (▶)<br>
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c85a-b56c-8011-a5a8-8ce235f1dfbd)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69112e941790819180ec3f09f1d00d5f)
 
 ```python
 import pandas as pd  # Pandas helps us handle structured data
@@ -85,7 +105,7 @@ playstore_df = pd.read_csv("~/playstore_data/Google-Playstore.csv")
 playstore_df.head()
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d116b9-5134-8011-aad6-e89a0e557ef9)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68fff4fa-0b88-8010-b5bd-9bde6c2bd9fa)
 
 3️⃣ **Click Run (▶) and check the output.**
 
@@ -102,11 +122,11 @@ playstore_df.head()
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
 2️⃣ Copy and paste the following into the new code cell.   
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c8a4-6af0-8011-b4cb-12d5df3f7bd5)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69112eed4180819197ac2f46055560a3)
 
 ```python
 # Check for missing values
-print(playstore_df.isnull().sum())  # Shows count of missing values per column
+playstore_df.isnull().sum()  # Shows count of missing values per column
 
 # Remove missing values and duplicates
 playstore_df.dropna(inplace=True)  # Remove rows with missing values
@@ -116,10 +136,10 @@ playstore_df.drop_duplicates(inplace=True)  # Remove duplicate rows
 playstore_df.head()  # Show cleaned data table
 
 # Check all columns
-print(playstore_df.columns) 
+playstore_df.columns  # Display column names in a readable format
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11701-ff08-8011-8fc1-687e777accba)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68fff54d-6e98-8010-bc53-36b4370c56e6)
 
 3️⃣ **Click Run (▶) and check the output.**
 
@@ -136,7 +156,7 @@ print(playstore_df.columns)
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/687e72b9-4788-8000-b601-18d651771eda)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69112fc000008191bfc378f44de19d89)
 
 ```python
 import matplotlib.pyplot as plt  # Import Matplotlib for creating plots
@@ -155,8 +175,10 @@ plt.xlabel("Count")
 plt.ylabel("Category")  
 # Display the plot
 plt.show()
-```
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11733-c80c-8011-9c74-130a75d07642)
+```  
+
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68fff59d-9b1c-8010-98f1-0c510d9ad3c9)
 
 
 
@@ -166,20 +188,19 @@ plt.show()
 
 <img src="https://github.com/user-attachments/assets/f1b02bca-fee0-474e-8e44-d92fe9586a74" width="500">
 
-🎯 Challenge: Modify the dataset by changing the x-axis column in the bar chart from "Category" to "Content Rating".
+🎯 **Challenge:** Change the bar chart so it shows **Content Rating** on the y-axis instead of **Category**.  
 
-💡 Extra Tip: Edit the `sns.countplot y=playstore_df["Category"]`.
+💡 **Tip:** In the `sns.countplot` line, replace `y=playstore_df["Category"]` with `y=playstore_df["Content Rating"]`.  
 
 
-
-### 📊 Scatter Plot: App Ratings vs. Number of Ratings**
+### 📊 **Scatter Plot: App Ratings vs. Number of Ratings**
 
 ### **Step 2: ➕🐍 Add a New Code Cell**
 
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c937-5bb0-8011-a599-9ffb8d911bfc)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ffb5d2-5a98-8010-b705-c394bcc3f68f)
 
 ```python
 # Set the figure size to improve readability
@@ -197,7 +218,7 @@ plt.show()
 
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d11768-5ba8-8011-88dc-47e2fd105b26)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68fff611-bb60-8010-be47-cfffebc80045)
 
 3️⃣ **Click Run (▶) and check the output.**
 
@@ -207,12 +228,12 @@ plt.show()
 
 ### 📊 **Histogram: App Ratings**
 
-### **Step 3: ➕🐍 Add a New Code Cell***
+### **Step 3: ➕🐍 Add a New Code Cell**
 
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c978-46a0-8011-81de-d5097f57886d)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69112f70ca808191babf3c971789a307)
 
 ```python
 # Create a histogram of app ratings
@@ -224,7 +245,7 @@ plt.ylabel("Frequency")  # Label for Y-axis
 plt.show()  # Display the plot
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d1179a-73b8-8011-918d-11a79164a854)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68fff67f-e09c-8010-bc99-c48c3e211384)
 
 3️⃣ **Click Run (▶) and check the output.**
 
@@ -242,14 +263,15 @@ plt.show()  # Display the plot
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4c9c6-0c8c-8011-9401-017423ea205f)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69113059849081919321a746d605687f)
 
 ```python
-playstore_df.to_csv("~/playstore_data/cleaned_playstore_data.csv", index=False)
-
+import os
+os.makedirs(os.path.expanduser("~/playstore_data"), exist_ok=True)
+playstore_df.to_csv(os.path.expanduser("~/playstore_data/cleaned_playstore_data.csv"), index=False)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d117e7-ddf8-8011-a918-334fe2d9dde7)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68fff6c8-e668-8010-a0b8-272154661db3)
 
 3️⃣ **Click Run (▶) and check the output.**
 
