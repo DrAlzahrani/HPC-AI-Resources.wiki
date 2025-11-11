@@ -261,7 +261,18 @@ playstore_df.head()
 
 ### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
-2️⃣ Copy and paste the following code into the new code cell.  
+2️⃣ Copy and paste the following code into the new code cell. 
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_6913a16c2d0881919c95945e6270d59c)
+
+```python
+!pip install --user ipywidgets
+# Install missing dependency
+!pip install --user mpmath
+
+# Also ensure PyTorch, torchvision, transformers, and faiss-cpu are installed/upgraded
+!pip install --user --upgrade torch torchvision transformers faiss-cpu
+```
 
 🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ffb814-8d68-8010-a729-f26eec51f320)
 
@@ -470,7 +481,7 @@ print("\nGenerated Answer:", generated_response)
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
  
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69116acf8dd48191a8e6175b0af4fa43)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_6913a243cb808191b08d5e1713c13101)
 
 ```python
 import pandas as pd
@@ -478,8 +489,8 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 
 # Load the dataset
-# Replace 'googleplaystore.csv' with the actual path to your dataset
-data = pd.read_csv('data/Google-Playstore.csv')
+file_path = 'playstore_data/Google-Playstore.csv'
+data = pd.read_csv(file_path)
 
 # Drop rows with missing or invalid category values
 data = data.dropna(subset=['Category'])
