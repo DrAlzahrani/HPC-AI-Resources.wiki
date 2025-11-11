@@ -63,12 +63,24 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 ## 🔍 **4. Hands-on: Preparing a Dataset for ML Model on a HPC**  
 
 ### 🚀 **Step 1: Access the HPC System**  
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at [CSUSB](https://csusb.edu/). If not, follow the steps [here](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC).
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at [CSUSB](https://csusb.edu/). If not, follow the steps [here](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC).                                                                     
+2️⃣ Click CI Logon to log in using your school account.   
+⚠️ Reminder: If your server is still running from the last workshop, make sure to shut it down to adjust the HPC settings. Go to **File > Hub Control Panel > Stop Server** to properly shut it down.<br>                                                                                                                                                  
+3️⃣ Under **Advanced Options**, set the following values:  
 
-2️⃣ Click CI Logon to log in using your school account.
-3️⃣ Increase the number of GPUs to 2.  
-4️⃣ Select Stack PySpark for the image.  
-5️⃣ Launch a Jupyter Notebook instance.  
+- **GPUs**: 2
+
+- **GPU Type**: Any (default)
+
+- **Cores**: 4 (default)
+
+- **RAM**: 16 GB (default) 
+                                                                                    
+4️⃣ Under **Image**, select: 
+
+✅ Stack PySpark<br>  
+  
+5️⃣ Launch a Jupyter Notebook instance.
 
 🔹 **Why use Jupyter Notebook on HPC?**  
 - It lets us run Python code **easily**.  
@@ -77,12 +89,13 @@ Linear Regression helps us **find patterns** in data and **make predictions** by
 
 ### 💾 **Step 2: Load and Explore the Dataset**  
 
-### **➕🐍 Add a New Code Cell**        
+### **➕🐍 Add a New Code Cell**  
 
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
+
 2️⃣ Copy and paste the following code:   
 
-**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb596c-58ac-8002-b1a4-aa8dee9d7e56)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff6fc5-c938-8010-8a71-ec029b2f0438)**
 
 ```python
 # Pandas helps us work with data in tables (like spreadsheets).
@@ -116,12 +129,14 @@ y = df['House Value'].values
 
 ```  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10c58-efc8-8009-b304-71747f899693)**
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69025e7a-22b4-8010-9de8-5781492d90bd)**
 
 3️⃣ **Click Run (▶) and check the output!**
 
 ✅ California Housing dataset loaded successfully! You should now see a preview of the cleaned data. 🏡📊🎉
- 
+
+⚠️ Note: If you get an error about NumPy before running the cell, run `!pip install numpy==1.26.4` in a new code cell first. 
+
 ---
 
 ## 🤖 **5. Training a Simple ML Model on HPC**  
@@ -132,66 +147,77 @@ y = df['House Value'].values
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5926-cb58-8002-b5fe-4165b3c6fa0a)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/690e44af-c208-8010-9f32-f2f3ac0e697b)**
 
 ```python
-#Install packages not included in the stack   
-!pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118   
-!pip install --upgrade typing_extensions   
+# Install packages not included in the stack
+!pip install --no-cache-dir torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+!pip install typing_extensions==4.12.2 --upgrade --force-reinstall
 
+import sys, importlib
+# Ensure the freshly installed packages are used (avoid half-loaded packages from being used)
+for k in list(sys.modules):
+    if k == "torch" or k.startswith("torch."):
+        sys.modules.pop(k, None)
+sys.modules.pop("typing_extensions", None)
+import typing_extensions; importlib.reload(typing_extensions)
 # PyTorch helps us create and train ML models.
-import torch  
+import torch
 # This part is specifically for building neural networks (models like linear regression).
-import torch.nn as nn  
+import torch.nn as nn
 # This part helps adjust the model during training to make it more accurate.
-import torch.optim as optim  
+import torch.optim as optim
+
+# Eagerly attach private submodule (avoids lazy-load edge case during optimizer/Dynamo init)
+setattr(torch, "_utils", importlib.import_module("torch._utils"))
+
 # This helps us split our data into a training set and a testing set.
-from sklearn.model_selection import train_test_split  
+from sklearn.model_selection import train_test_split
 # This helps to adjust the data to make it easier for the model to understand.
-from sklearn.preprocessing import StandardScaler  
+from sklearn.preprocessing import StandardScaler
 
 # Step 5: Split the data into training and testing sets (80% for training, 20% for testing)
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
 # Step 6: Standardize the data so that all features have a mean of 0 and a standard deviation of 1
 # Create a scaler object
-scaler = StandardScaler()  
+scaler = StandardScaler()
 # Fit and transform training data
-X_train_scaled = scaler.fit_transform(X_train)  
+X_train_scaled = scaler.fit_transform(X_train)
 # Use the same transformation for test data
-X_test_scaled = scaler.transform(X_test)       
+X_test_scaled = scaler.transform(X_test)
 
 # Step 7: Convert the scaled data into PyTorch tensors (which is the format the model uses)
 X_train_tensor = torch.tensor(X_train_scaled, dtype=torch.float32)
 X_test_tensor = torch.tensor(X_test_scaled, dtype=torch.float32)
 # Convert targets to column vectors
-y_train_tensor = torch.tensor(y_train, dtype=torch.float32).view(-1, 1) 
-y_test_tensor = torch.tensor(y_test, dtype=torch.float32).view(-1, 1)    
+y_train_tensor = torch.tensor(y_train, dtype=torch.float32).view(-1, 1)
+y_test_tensor = torch.tensor(y_test, dtype=torch.float32).view(-1, 1)
 
 # Step 8: Define the linear regression model (a simple neural network with 1 layer)
 class LinearRegressionModel(nn.Module):
     def __init__(self, input_dim):
         super(LinearRegressionModel, self).__init__()
         # Define the linear layer
-        self.linear = nn.Linear(input_dim, 1)  
+        self.linear = nn.Linear(input_dim, 1)
 
     def forward(self, x):
         # Return the model's output
-        return self.linear(x)  
+        return self.linear(x)
 
 # Step 9: Instantiate the model (create an object of the LinearRegressionModel class)
 # input_dim is the number of features in X
-model = LinearRegressionModel(X_train.shape[1])  
+model = LinearRegressionModel(X_train.shape[1])
 
 # Step 10: Define the loss function (how we measure the error) and optimizer (how we adjust the model)
 # Mean Squared Error loss function
-criterion = nn.MSELoss()  
+criterion = nn.MSELoss()
 # Stochastic Gradient Descent optimizer
-optimizer = optim.SGD(model.parameters(), lr=0.01)  
+optimizer = optim.SGD(model.parameters(), lr=0.01)
 
 # Step 11: Train the model
 # Number of times we will loop through the training data
-num_epochs = 1000  
+num_epochs = 1000
 for epoch in range(num_epochs):
     # Forward pass: Compute predicted y by passing X through the model
     y_pred = model(X_train_tensor)
@@ -201,28 +227,27 @@ for epoch in range(num_epochs):
 
     # Backward pass: Calculate gradients
     # Clear previous gradients
-    optimizer.zero_grad()  
+    optimizer.zero_grad()
     # Backpropagate the gradients
-    loss.backward()        
+    loss.backward()
 
     # Update the model's weights based on the gradients
     optimizer.step()
 
     # Print loss every 100 epochs to see the progress
-    if (epoch+1) % 100 == 0:
+    if (epoch + 1) % 100 == 0:
         print(f'Epoch [{epoch+1}/{num_epochs}], Loss: {loss.item():.4f}')
 
 # Step 12: Evaluate the model on the test set (check how well it generalizes)
 with torch.no_grad():
     # Get predictions for the test data
-    y_pred_test = model(X_test_tensor)  
+    y_pred_test = model(X_test_tensor)
     # Calculate the loss on the test set
-    test_loss = criterion(y_pred_test, y_test_tensor)  
+    test_loss = criterion(y_pred_test, y_test_tensor)
     print(f'Test Loss: {test_loss.item():.4f}')
-
 ```  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e6fdb9-7ebc-8009-afe6-1bb68ccb6913)**
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690e44f7-e8e4-8010-bd48-3867a9f3b12f)**
 
 3️⃣ Click **Run** (▶) to train the ML model!  
 
@@ -241,36 +266,40 @@ with torch.no_grad():
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5857-2104-8002-b23b-2c1bb906beb9)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/690e4219-8e28-8010-a0cc-0a9d57d034d4)**
 
 ```python
 # Step 13: Make predictions on the training set
+model.eval()  # ensure eval mode (good practice even for linear models)
 with torch.no_grad():
     # Get predictions for the training data
-    y_pred_train = model(X_train_tensor)  
+    y_pred_train = model(X_train_tensor)
 
 # Step 14: Predict the price for a house with 15 rooms
 # First, scale the input value (15 rooms) using the same scaler
-scaled_15_rooms = scaler.transform([[15]])   
+scaled_15_rooms = scaler.transform([[15]])
 
 # Convert the scaled value to a PyTorch tensor and make the prediction
-scaled_15_rooms_tensor = torch.tensor(scaled_15_rooms, dtype=torch.float32)
+_device = next(model.parameters()).device
+scaled_15_rooms_tensor = torch.tensor(scaled_15_rooms, dtype=torch.float32, device=_device)
 # Get the price prediction for 15 rooms
-predicted_price = model(scaled_15_rooms_tensor).item()  
+predicted_price = model(scaled_15_rooms_tensor).item()
 
 # Print the predicted price for a house with 15 rooms
-print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100000:,.2f}")
-
+print(f"The predicted price for a house with 15 rooms is: ${predicted_price * 100000:,.2f}")
 ```  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e0f-f620-8009-b0dd-1b43e5d15bce)**
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690e3fe6-8f7c-8010-a0f4-359f6adaf6b1)**
 
 3️⃣ Click **Run** (▶) to see the prediction!  
 
 ✅ Prediction complete! You should now see the estimated house price for a home with 15 rooms. 🏡💰🎉
 
 🎯 **Quick Challenge**
-* Change the number of rooms for the prediction and see the results change!
+* Change the number of rooms for the prediction and see how the result changes!  
+
+💡 **Tip**
+* Change the 15 in this line `scaled_15_rooms = scaler.transform([[15]])`
 
 ---
 
@@ -280,7 +309,7 @@ print(f"The predicted price for a house with 15 rooms is: ${predicted_price* 100
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5a19-c430-8002-8a1a-61327a0fede0)**
+**🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff734b-508c-8010-9dca-3ee9673adef2)**
 
 ```python
 # NumPy helps with numerical operations, like handling arrays.
@@ -317,10 +346,9 @@ plt.legend()  # Show the legend
 
 # Step 18: Display the plot
 plt.show()
-
 ```  
 
-**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67d10e6f-8fe4-8009-8115-e320b42510a0)**
+**🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68ff7389-00d0-8010-a2b5-103cbaa41d67)**
 
 3️⃣ Click **Run** (▶) and check the graph! 🎨📊  
 
