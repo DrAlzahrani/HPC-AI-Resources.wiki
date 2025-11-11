@@ -93,23 +93,31 @@ By combining **retrieval** with **generation**, RAG **significantly improves res
 1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at [CSUSB](https://csusb.edu/). If not, follow the steps [here](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC).
 <br>
 2️⃣ Click **CI Logon** to log in using your school account.<br>
-3️⃣ Select the GPU model that best fits your needs.<br>
+3️⃣ **Choose Your Resources (Image, CPU, RAM, GPU)**  
+⚠️ **Reminder**: If your server is still running from the last workshop, make sure to shut it down to adjust the HPC settings. Go to **File > Hub Control Panel > Stop Server** to properly shut it down.  
+Use the sliders and dropdowns to set up your environment:  
+- **GPUs**: 0 (default)
+- **GPU Type**: Any (default)
+- **Cores**: 4 (default)
+- **RAM**: 16 GB (default)
+- **Image**: Stack Minimal  
+
 4️⃣ After logging in, Welcome to JupyterLab.<br>
 ✅ You're ready to go!
 
 **Important:** Make sure to select **Python 3** as your notebook kernel. This is essential for all code in this tutorial to work correctly!
-            ** We'll be switching between the Terminal (for installing packages) and the Jupyter Notebook (for running code). Make sure you're in the correct environment when following each step.
+             We'll be switching between the Terminal (for installing packages) and the Jupyter Notebook (for running code). Make sure you're in the correct environment when following each step.
 
 ---
 
 ## 💻 **3. Install Dependencies, Setup Kaggle, and Download Dataset**
 ⚠️ Switch back to your Terminal for the following steps.
 
-1️⃣ Click **Terminal** in JupyterLab.    
-2️⃣ Run the following commands:    
+1️⃣ In the JupyterLab menu bar, go to **File → New → Terminal** to open a command-line interface.  
+2️⃣ Run the following commands:  
 
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e47823-3c90-8011-8100-ee17baede0a2)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69114992d1188191a2ed186c12336906)
 
 ```bash
 # Install Pandas, a powerful library for data manipulation and analysis, 
@@ -137,7 +145,7 @@ pip install --user faiss-cpu
 pip install --user transformers   
 
 # Temporarily add Kaggle to your system PATH
-export PATH=~/.local/bin:$PATH  
+export PATH="$HOME/.local/bin:$PATH"  
 
 # Permanently add Kaggle to your system PATH
 echo 'export PATH=~/.local/bin:$PATH' >> ~/.bashrc  
@@ -162,9 +170,15 @@ unzip google-playstore-apps.zip
 # List extracted files to confirm successful download
 ls -lh  
 ```
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68fff7aa-eb8c-8010-ad22-05de9d725e99)
 
 3️⃣ **Click Run (▶) and check the output!** <br>
+
+💡 Tip:
+If you see a prompt like:  
+**replace Google-Playstore.csv? [y]es, [n]o, [A]ll, [N]one, [r]ename:**  
+Type y to overwrite the file, or n to skip if you don’t want to replace it.  
+
 
 ✅ **Now you have installed dependencies and downloaded the dataset! 🎉**
 
@@ -187,7 +201,7 @@ ls -lh
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bb8a-5610-8011-8921-f5442b100e1a)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69114ba806008191822eaec22ec003cb)
 
 ```python
 # Import Pandas for data handling
@@ -200,10 +214,10 @@ dataset_path = "~/playstore_data/Google-Playstore.csv"
 playstore_df = pd.read_csv(dataset_path)  
 
 # Display first few rows
-print(playstore_df.head())  
+playstore_df.head()
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1d6c-9c98-8004-8d4e-71cacaa3d24d)  
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68fff7f1-3384-8010-abdf-d30665a146f5)  
 
 3️⃣ Click **Run** (▶) and check the output.<br>
 
@@ -216,7 +230,7 @@ print(playstore_df.head())
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bbce-aa0c-8011-9700-2634b4c45493)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69114c3d717081919453112e95a449d1)
 
 ```python
 # Check for missing values in the dataset - this helps identify data quality issues
@@ -232,10 +246,10 @@ playstore_df.dropna(inplace=True)
 playstore_df.drop_duplicates(inplace=True)  
 
 # Display cleaned dataset
-print(playstore_df.head())  
+playstore_df.head()
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1dbe-8580-8004-8d58-e95625a51e73)   
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68fff8e5-5fa8-8010-8f8a-23c18335e4c5)   
 
 3️⃣ Click **Run** (▶) and check the output.<br>
 
@@ -249,7 +263,7 @@ print(playstore_df.head())
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e79d8f-cfe4-8011-9e92-7d537e1eb102)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ffb814-8d68-8010-a729-f26eec51f320)
 
 ```python
 # Import required libraries
@@ -257,7 +271,7 @@ import numpy as np
 from transformers import pipeline
 import faiss
 ```
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e79dd7-4ef0-8011-95f1-c08f0cee6274)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68ffb842-a25c-8010-8d22-a5a08538e3e3)
 
 3️⃣ Click **Run** (▶) to import the libraries!<br>
 
@@ -274,7 +288,7 @@ import faiss
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell. 
  
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e79e1d-1ba8-8011-8100-ec59b0a9be37)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ffb86a-67d8-8010-ad95-7f4e3ca0a8ce)
 
 ```python
 # Define a simple function to create embeddings for our text data
@@ -307,7 +321,7 @@ embeddings = create_embeddings(app_descriptions)
 print(f"Generated embeddings with shape: {embeddings.shape}")
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e79e4a-7df4-8011-adbd-30c18ea36e26)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68ffb8b9-28a4-8010-b63b-6c59860fbda3)
 
 3️⃣ Click **Run** (▶) to create embeddings!<br>
 
@@ -320,7 +334,7 @@ print(f"Generated embeddings with shape: {embeddings.shape}")
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e79ec6-997c-8011-98d8-af9c91e7f80b)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ffb8fb-c180-8010-9de0-487a13c8da3a)
 
 ```python
 # Build a FAISS index for fast similarity search
@@ -331,7 +345,7 @@ index.add(embeddings)  # Add our embeddings to the index
 print(f"Created FAISS index with {index.ntotal} vectors of dimension {dimension}")
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e79ee9-a1b0-8011-9ead-367faf184a53)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68ffb92b-f120-8010-8681-b77e134b2b12)
 
 3️⃣ Click **Run** (▶) to build the search index!<br>
 
@@ -344,7 +358,7 @@ print(f"Created FAISS index with {index.ntotal} vectors of dimension {dimension}
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e7a2b4-d8b8-8011-843b-79c392e42ee8)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ffb95b-6b54-8010-8010-01fe8d8caea6)
 
 ```python
 # Load a text generation model
@@ -363,7 +377,7 @@ except Exception as e:
     model = mock_model
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e7a2dc-6488-8011-a54b-2151d72489e2)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68ffb979-d820-8010-a785-6845fc468662)
 
 3️⃣ Click **Run** (▶) to load the text generation model!<br>
 
@@ -377,7 +391,7 @@ If there's an issue, a fallback mock model will kick in to keep things running s
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e7a042-ffe4-8011-b764-8261097b0e46)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_6911671d1908819188aa2ad0d3ae103c)
 
 ```python
 # Define a user query
@@ -410,14 +424,14 @@ Based on the above information, please answer the query.
 print("\nAugmented prompt created for the language model")
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e7a071-74f8-8011-8522-f1b1584bcaf9)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68ffb9db-eb5c-8010-b373-119ef7901480)
 
 3️⃣ Click **Run** (▶) to retrieve relevant information!<br>
 
 ✅ Augmented prompt created successfully! Your query has been matched with the top 5 most similar documents from the knowledge base. Ready for the language model to work its magic! 🔍🤖✨🎉
 
-🎯 **Challenge**: Replace the default query with your own question about apps, such as "What are popular gaming apps?" <br>
-💡 **Extra Tip**: Try modifying both the query text and the number of documents to retrieve (k value) to see how it affects your results.
+🎯 **Challenge**: Change the question to something you want to ask about apps, for example: "What are popular gaming apps?" and run the code.<br>
+💡 **Tip**: You can also change how many results are retrieved by modifying the number (k). Then run the code again to see the difference.  
 
 ## Step 6: Generate a Response
 
@@ -426,7 +440,7 @@ print("\nAugmented prompt created for the language model")
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e7a097-f9a0-8011-a4fe-a6d7eb23fd69)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69116820d82c81919d2dedd0b1ca57cd)
 
 ```python
 # Generate response based on the augmented prompt
@@ -442,7 +456,7 @@ generated_response = output[0]['generated_text']
 print("\nGenerated Answer:", generated_response)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e7a0ba-01dc-8011-8a61-496cfe091d52)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/68ffba1d-53bc-8010-9025-a5f24231ea53)
 
 3️⃣ Click **Run** (▶) to generate the response!<br>
 
@@ -456,30 +470,32 @@ print("\nGenerated Answer:", generated_response)
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
  
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4bd03-6db8-8011-9561-b17cb2082979)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69116acf8dd48191a8e6175b0af4fa43)
 
 ```python
-# Import visualization libraries
-import matplotlib.pyplot as plt  
-import seaborn as sns  
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
 
-# Set figure size for better visualization
-plt.figure(figsize=(12, 5))  
+# Load the dataset
+# Replace 'googleplaystore.csv' with the actual path to your dataset
+data = pd.read_csv('data/Google-Playstore.csv')
 
-# Create bar plot for app categories
-sns.countplot(x=playstore_df["Category"])  
+# Drop rows with missing or invalid category values
+data = data.dropna(subset=['Category'])
 
-# Rotate x-axis labels for readability
-plt.xticks(rotation=90)  
-
-# Set title
-plt.title("Distribution of App Categories in Google Playstore")  
-
-# Display the plot
-plt.show()  
+# Plot
+plt.figure(figsize=(12, 5))
+sns.countplot(data=data, x='Category', order=data['Category'].value_counts().index)
+plt.xticks(rotation=45, ha='right')
+plt.title('Distribution of App Categories in Google Playstore')
+plt.xlabel('Category')
+plt.ylabel('Number of Apps')
+plt.tight_layout()
+plt.show()
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1f85-ef38-8004-88b3-972f1e37ca9f)   
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690bec31-9d94-8010-9e06-cb92ea3ee9c5)   
 
 3️⃣ Click **Run** (▶) and check the output.
 
