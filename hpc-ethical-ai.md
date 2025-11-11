@@ -47,33 +47,25 @@
 <br>
 2️⃣ Click **CI Logon** to log in using your school account.<br>
 3️⃣ Select the GPU model that best fits your needs.<br>
-4️⃣ After logging in, Welcome to JupyterLab.<br>
+⚠️ **Reminder**: If your server is still running from the last workshop, make sure to shut it down to adjust the HPC settings. Go to **File > Hub Control Panel > Stop Server** to properly shut it down.  
+Under **Advanced Options**, set the following values:  
+- **GPUs**: 1
+
+- **GPU Type**: Any (default)
+
+- **Cores**: 4 (default)
+
+- **RAM**: 16 GB (default)
+
+- **Image**: Stack Minimal  
+
+4️⃣ Start Your Server 🚀  
+Click **Start** to launch your Jupyter environment.  
 ✅ You're ready to go!
 
 ---
 
 ## 🔍 **3. Hands-on: Loading a Multimodal Dataset on HPC**
-
-We will use CSUSB's High-Performance Computing (HPC) system to run our AI code. Follow these steps to access JupyterHub on HPC.
-
-## 🚀 **Step 1**: Log In to HPC with [CI Logon](https://csusb-hpc.nrp-nautilus.io/) 🔐
-
-Let's get you authenticated! Here's how:
-
-1️⃣ Go to the CI Logon Portal
-
-- Open [CI Logon](https://csusb-hpc.nrp-nautilus.io/) in your browser.
-- Click Sign In with CI Logon
-
-2️⃣ Select Your Identity Provider & Log In
-
-- Choose "California State University, San Bernardino" 🎓 from the dropdown.
-- Check "Remember this selection" to save time next login. ✅
-- Click Log in to proceed. 🚀
-
-## 🖥️ **Step 2**: Launch Your JupyterHub Server
-
-Your HPC Jupyter environment is ready—let's start coding!
 
 1️⃣ Check Out the Launcher Page
 
@@ -89,12 +81,9 @@ Your HPC Jupyter environment is ready—let's start coding!
 
 3️⃣ Run Your Code & Save Your Work
 
-- Type your Python code and press Shift + Enter to run.
+- Type your Python code and press **Shift + Enter** to run or Click **Run** (▶).  
 - Save often to keep your work safe! 💾
 
-❓ **Why Use 2 GPUs and RTX A5000?**
-
-We are working with **huge datasets** that require powerful GPUs for efficient computation. 
 
 ## 📂 Step 3: Load a Sample Multimodal Dataset
 
@@ -105,9 +94,10 @@ We are working with **huge datasets** that require powerful GPUs for efficient c
 2️⃣ First, install the required packages:
 
 ```python
-!pip install torch torchvision transformers sklearn numpy
+!pip install -U torch torchvision transformers scikit-learn numpy
 ```
-🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67eba5c2-c300-800b-9f38-04f564237b13)
+
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/s/t_6911709978048191a0981593cec61a2e)
 
 3️⃣ Add a new code cell and copy and paste the following code:  
 
@@ -156,7 +146,7 @@ for images, labels in train_loader:
     print(f"Labels: {labels}")  # Show class labels
     break  # Only show the first batch for now
 ```
-🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67eb8d58-eef8-800b-b584-4cb7ab98e415)
+🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/68fff1cd-dc44-8010-a525-119f72d674fa)
 
 4️⃣ **Click Run (▶) and check the output!** 
 
@@ -172,7 +162,7 @@ for images, labels in train_loader:
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67eb9423-66d4-800b-990c-16b0dc74676f)
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/68ffbb22-9118-8010-9872-0ddbe2ff2aa7)
 
 ```python
 from transformers import ViTForImageClassification, ViTFeatureExtractor  # Import ViT model and feature extractor
@@ -195,7 +185,7 @@ model.to(device)
 print(f"Pre-trained Vision Transformer Model Loaded with {num_classes} output classes! 🚀")
 print(f"Model is using device: {next(model.parameters()).device}")
 ```
-🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67eb9488-7390-800b-b3cb-ab0024ba52e0)
+🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/68fff2d8-bfd8-8010-bbd3-a542f80c3cda)
 
 
 3️⃣ **Click Run (▶) and check the output!** 
@@ -209,49 +199,70 @@ print(f"Model is using device: {next(model.parameters()).device}")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67eb9692-8df4-800b-a7d3-ea29a125f76f)
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/68ffbb8f-b4b8-8010-b8bc-de0254e9fa9f)
 
 ```python
-import torch.optim as optim  # Import optimizers from PyTorch
+import torch
+import torch.nn as nn
+import torch.optim as optim
+from torch.utils.data import DataLoader, TensorDataset
 
-# Define loss function (CrossEntropyLoss for classification tasks)
+# Dummy sample data (replace with your real dataset)
+X_train = torch.randn(100, 10)  # 100 samples, 10 features each
+y_train = torch.randint(0, 3, (100,))  # 3 classes
+
+train_dataset = TensorDataset(X_train, y_train)
+train_loader = DataLoader(train_dataset, batch_size=8, shuffle=True)
+
+# Simple model (replace with your real architecture)
+class SimpleNet(nn.Module):
+    def __init__(self, input_dim=10, num_classes=3):
+        super(SimpleNet, self).__init__()
+        self.fc = nn.Linear(input_dim, num_classes)
+
+    def forward(self, x):
+        return self.fc(x)
+
+model = SimpleNet()
+
+# Loss function and Optimizer
 criterion = nn.CrossEntropyLoss()
+optimizer = optim.Adam(model.parameters(), lr=0.001)
 
-# Define optimizer (Adam with a learning rate of 0.0001)
-optimizer = optim.Adam(model.parameters(), lr=0.0001)
-
-# Training loop for a small number of epochs (for demonstration)
-num_epochs = 2  # Reduced for demonstration
+# Training Loop
+num_epochs = 2
+print_every = 2  # print progress every 2 batches
 
 for epoch in range(num_epochs):
-    running_loss = 0.0  # Initialize cumulative loss for the epoch
+    running_loss = 0.0
     
-    for i, (inputs, labels) in enumerate(train_loader):  # Iterate over batches in the training set
-        inputs, labels = inputs.to(device), labels.to(device)  # Move data to GPU (if available)
-        
-        optimizer.zero_grad()  # Reset gradients before each batch
-        outputs = model(inputs).logits  # Forward pass (ViT's output is stored in `.logits`)
-        loss = criterion(outputs, labels)  # Compute loss
-        loss.backward()  # Backpropagate gradients
-        optimizer.step()  # Update model parameters
-        
-        running_loss += loss.item()  # Accumulate loss
-        
+    for batch_idx, (inputs, labels) in enumerate(train_loader):
+        # Forward pass
+        outputs = model(inputs)
+        loss = criterion(outputs, labels)
+
+        # Backward and optimize
+        optimizer.zero_grad()
+        loss.backward()
+        optimizer.step()
+
+        running_loss += loss.item()
+
         # Print batch progress
-        if i % 2 == 0:  # Print every 2 batches
-            print(f"Epoch {epoch+1}, Batch {i+1}: Loss {loss.item():.4f}")
-        
-    # Print loss at the end of each epoch
-    print(f"Epoch {epoch+1}/{num_epochs}: Average Loss {running_loss/len(train_loader):.4f}")
+        if (batch_idx + 1) % print_every == 0:
+            print(f"Epoch [{0+epoch+1}/{num_epochs}], Batch [{batch_idx+1}/{len(train_loader)}], Loss: {loss.item():.4f}")
 
-print("Training Complete! 🚀")
+    # Print average loss for the epoch
+    avg_loss = running_loss / len(train_loader)
+    print(f"==> Epoch {epoch+1} Finished. Average Loss: {avg_loss:.4f}")
 
-# Save the model (optional)
-torch.save(model.state_dict(), "ethical_vit_model.pth")
-print("Model saved to 'ethical_vit_model.pth'")
+# Save model
+model_path = "trained_model.pth"
+torch.save(model.state_dict(), model_path)
+print(f"Model saved to: {model_path}")
 ```
 
-🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67eb970f-b8cc-800b-b1a4-cc9c5ff19e8b)
+🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/690bef8f-bad8-8010-85da-584560319bc1)
 
 
 3️⃣ **Click Run (▶) and check the output!** 
@@ -269,7 +280,7 @@ print("Model saved to 'ethical_vit_model.pth'")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67eb9a37-ee28-800b-96fd-7087ad6124d6)
+🔗 [**ChatGPT prompt for generating the code**](https://chatgpt.com/share/690bf066-7830-8010-8f76-aaabe7aef263)
 
 ```python
 import numpy as np  # Import NumPy for array operations
@@ -353,7 +364,7 @@ else:
     print(":white_check_mark: Model appears to be relatively fair across demographic groups")
 ```
 
-🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67eb9ace-4a5c-800b-bde5-2df8b662e461)
+🔗 [**ChatGPT explanation for the code**](https://chatgpt.com/share/68fff3e3-79a8-8010-8461-9753144db2fc)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
