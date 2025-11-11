@@ -141,6 +141,47 @@ GPUs are your go-to when you’re working on **big, parallel tasks** that need t
 
 We will use **CSUSB’s High-Performance Computing (HPC) system** to run our AI code. Follow these steps to access **JupyterHub on HPC**.
 
+### ✅ Access Requirements
+
+> **Most CSUSB students and staff can log in to the CSUSB HPC JupyterHub using their Coyote ID via CILogon.**  
+> However, **some course or workshop environments may require instructor or administrator authorization** before you can launch the notebooks.  
+> If your account has not been added yet, logging in may return a **403 Forbidden** error.
+
+**Before you begin**
+- In CILogon, select **“California State University, San Bernardino”** as your Identity Provider.  
+- If you see **403 Forbidden**, it likely means your account is not yet authorized for this specific HPC JupyterHub instance.  
+- Contact your **instructor** or the **HPC administrator** for access if you are participating in a course or workshop.  
+- External participants can use one of the **temporary alternatives** listed below.
+
+---
+
+### Troubleshooting 403 Forbidden (CILogon)
+
+If you see a **403 Forbidden** page immediately after logging in:
+
+1. **Check your Identity Provider** – confirm you selected *California State University, San Bernardino*.  
+2. **Account not authorized** – your account might not yet be on the allowlist for this HPC JupyterHub.  
+   - Contact your **instructor** or **HPC administrator** (include your CSUSB email and course/workshop name).  
+3. **Try a clean login** – open a private/incognito browser window and retry.  
+4. **Still blocked?** – you currently **cannot access this HPC JupyterHub** until authorization is granted.
+
+---
+
+### Temporary Alternatives
+
+If you cannot access the CSUSB HPC JupyterHub today:
+
+- **Run notebooks locally** – install Python + Jupyter (Anaconda or Miniforge) and open the `.ipynb` files on your laptop.  
+- **Use a cloud notebook** – for example, Google Colab (CPU is enough for these intro tasks).  
+- **Explore ACCESS-CI** – free U.S. academic HPC resources for students and researchers.
+
+---
+
+### 📬 Who to Contact
+
+- **Instructor / Workshop Organizer:** for access requests related to this class or training.  
+- **CSUSB HPC Administrator:** for technical issues or to confirm whether your account has HPC access.
+
 ### 🚀 Step 1: Log In to HPC with CI Logon 🔐  
 Let’s get you authenticated! Here’s how:
 
@@ -160,11 +201,22 @@ Let’s get you authenticated! Here’s how:
 Now that you’re logged in, let’s start **Jupyter on HPC**!  
 
 1️⃣ **Go to Server Options**  
-   - Once inside JupyterHub, you’ll see a **server configuration page**.  
+   - When you log in, you’ll see a page where you can choose your server settings. 
+ 
+🧠 **Choose Your Resources (Image, CPU, RAM, GPU)**  
+Use the sliders and dropdowns to set up your environment:  
+- **GPUs**: 0 (default)
+- **GPU Type**: Any (default)
+- **Cores**: 4 (default)
+- **RAM**: 16 GB (default)
+- **Image**: Stack Minimal  
+
+💡 **Tip:** These default settings are a good place to start. You can always change them later if you need more power.
 
 2️⃣ **Start Your Server!** 🚀  
-   - Scroll down and click the **big orange Start button** to launch your Jupyter environment! 🎉  
-   - **Stopping Your Server:** When finished, go to **File > Hub Control Panel > Stop Server** to properly exit.  
+   Scroll down and click the **big orange Start button** to launch your Jupyter environment! 🎉  
+🛑 **When You’re Done:**  
+Go to **File > Hub Control Panel > Stop Server** to properly shut it down.  
 
 ---
 
@@ -182,7 +234,7 @@ Your HPC Jupyter environment is ready—let’s start coding!
    - You can also browse and open existing files. 📂  
 
 3️⃣ **Run Your Code & Save Your Work**  
-   - Type your **Python code** and press **Shift + Enter** to run.  
+   - Type your **Python code** and press **Shift + Enter** or click **Run** (▶) to execute the cell.  
    - Save often to keep your work safe! 💾  
   
 
@@ -194,15 +246,17 @@ Your HPC Jupyter environment is ready—let’s start coding!
  
 ### **➕🐍 Add a New Code Cell**                              
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
-2️⃣ Copy and paste the following into the new code cell.
+2️⃣ Copy and paste the following into the new code cell. 
 
-🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b2ac-9fc4-800e-bd82-c8dd2d9e8619)     
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/69012cc0-af0c-8010-8e32-873a4e652d85)  
+
 ```python
 # The print function outputs the message to the screen
 print("Hello AI World!")  
 ```
-🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d10831-ef2c-800e-af89-1b0241fc58ce) 
-        
+    
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/690129af-0e74-8010-8b0a-240f1e889d1a)
+
 ▶ Click **Run** (▶) and check the output!   
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
@@ -212,9 +266,10 @@ print("Hello AI World!")
  
 ### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** to add another code cell.  
-2️⃣ Copy and paste the following code into the new code cell.
+2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b3c9-02d0-800e-9040-48507ab4de7f)    
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/69012ceb-0a54-8010-8d37-ee6ad1bd062a)
+
 ```python
 # Assigning the value 10 to variable 'a'
 a = 10
@@ -228,8 +283,9 @@ sum = a + b
 # Printing the result of the sum to the screen
 print("The sum is:", sum)  
 ```
-🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d1089c-6ebc-800e-ad20-492feda68d7f)
-             
+
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/690129d8-4938-8010-bef8-9256780ce87f)
+            
 ▶ Click **Run** (▶) and check the output. <br>
 🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢      
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
@@ -242,7 +298,8 @@ print("The sum is:", sum)
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.
 
-🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b4d3-7390-800e-89f7-a15c444f0556)
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/69012df2-7a00-8010-bbd1-965949c549a5)
+
 ```python
 # Asking the user for their name and storing the input in the variable 'name'
 name = input("What’s your name? ")
@@ -250,13 +307,14 @@ name = input("What’s your name? ")
 # Printing a greeting message that includes the user's name
 print("Nice to meet you, " + name + "!")  
 ```
-🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d108fb-2c58-800e-8dd3-845a2888eedf)
 
-▶ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/690129f9-f214-8010-90a5-4ce04839c4eb)
+
+▶ Click **Run** (▶) , then type your name in the box that appears and press **Enter**.  
 ✅ AI will greet you with: `Nice to meet you, [Your Name]!
 
-🎯 **Challenge:** Modify the message or numbers and rerun!<br>
-💡 **Extra Tip:** Jupyter allows you to run one code block at a time. If something goes wrong, just re-run the block!  
+🎯 **Challenge:** Try changing the message then run the code again!<br>
+💡 **Tip:** In Jupyter you can run one code cell at a time. If something goes wrong, re-run that cell.  
 
 ---
 
