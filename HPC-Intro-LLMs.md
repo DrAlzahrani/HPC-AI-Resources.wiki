@@ -52,6 +52,12 @@ credentials.
 2️⃣  Click CI Logon and authenticate.
 ### Step 2: Configure Your Server   
 
+💡 Important: If you’ve already started a Jupyter server before changing GPU or image settings, you must stop the existing server first.
+
+Go to File → Hub Control Panel → Stop Server, wait a few seconds, then relaunch with your new configuration.
+
+This ensures the new GPU nodes are allocated properly and prevents “node unavailable” errors.
+
 1️⃣  Click Start My Server or Launch Server if prompted.   
 2️⃣  Under Advanced Options, adjust the following:   
 
@@ -84,65 +90,38 @@ credentials.
 
   
 
-1️⃣  Click **+ Code** in Jupyter Notebook to add a new code cell.  
-2️⃣  Copy and paste the following code:  
+1️⃣  Click the **Blue + Sign at the Top Left**, select Python 3 (ipykernel)  
+2️⃣  Click **+ Code** in Jupyter Notebook to add a new code cell.  
+3️⃣  Copy and paste the following code:  
 
     
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5abb-0af8-800b-9b60-4154d5672d07)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/690d6b12-27f4-8010-a19e-91940ecf1860)
 
 ```bash
 
-# Install essential Python libraries for data manipulation and analysis
+# Install essential Python libraries for data manipulation and visualization
+!pip install --user pandas seaborn matplotlib kaggle
 
-!pip install --user pandas  
+# Import necessary libraries
+import os
 
-# Install seaborn for data visualization, useful for plotting and analyzing trends
+# Create a new directory for the dataset
+os.makedirs('playstore_data', exist_ok=True)
 
-!pip install --user seaborn  
+# Download the dataset from Kaggle
+# (In some environments, Kaggle authentication is already set up)
+!kaggle datasets download -d gauthamp10/google-playstore-apps -p playstore_data
 
-# Install matplotlib for creating static, animated, and interactive visualizations
+# Unzip the dataset
+!unzip -o playstore_data/google-playstore-apps.zip -d playstore_data
 
-!pip install --user matplotlib  
-
-# Install Kaggle API to download datasets directly from Kaggle into the HPC environment
-
-!pip install --user kaggle  
-
-# Temporarily add Kaggle to system PATH
-
-!export PATH=~/.local/bin:$PATH  
-
-# Permanently add Kaggle to system PATH
-
-!echo 'export PATH=~/.local/bin:$PATH' >> ~/.bashrc 
-# Apply changes immediately
-
-!source ~/.bashrc  
-
-# Create a new directory for dataset storage
-
-!mkdir -p ~/playstore_data  
-
-# Navigate into the dataset directory
-
-!cd ~/playstore_data  
-
-# Download the Google Playstore dataset from Kaggle
-
-!kaggle datasets download -d gauthamp10/google-playstore-apps  
-
-# Unzip the downloaded dataset
-
-!unzip google-playstore-apps.zip  
-
-# List extracted files to confirm successful download
-
-!ls -lh  
+# List files to confirm
+!ls -lh playstore_data
 
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb5e1d-9974-800b-84a7-ceec827a3e81)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/690d6c54-e630-8010-8900-3102f3622f3c)
 
 3️⃣  **Click Run (▶) and check the output!** 
 
@@ -159,7 +138,7 @@ credentials.
 
   
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5fd5-e628-800b-aec0-b30566644a25)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/69005bc2-7290-8010-a434-e51a822cb1e4)
 
 ```python
 
@@ -183,14 +162,16 @@ print(df.columns)
 
 ```
 
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb604e-a088-800b-aa4b-fc119455f325)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/69005c8d-6e80-8010-8cd5-9b02b9ad583c)
 
 
 3️⃣  **Click Run (▶) and check the output!** 
 
  
 
-✅  **Success!** Dataset is now loaded into your notebook and ready for analysis.
+✅  **Success!** Dataset is now loaded into your notebook and ready for analysis.  
+
+⚠️ **Tip:** If you get an error when running this, try to run the cell again.
 
 ## ✍  Step 2: Using **Hugging Face Transformers** for text generation and QA  
 
@@ -201,65 +182,43 @@ This step demonstrates how an LLM can generate text based on a given prompt.
 1️⃣  Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb61f7-8edc-800b-bbf6-1a8cf29ffb7c)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_691396e46f308191944d7ec0784b8512)  
 
-3️⃣  import the necessary library:
-
-```python
-
-# Import Hugging Face pipeline
-
-from transformers import pipeline  
-
-```
-
-4️⃣  Load the GPT-2 model, which is a pre-trained language model:
-
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e503cf-3fa8-800b-bb16-a1301ceb6602)
+3️⃣ Install dependencies:
 
 ```python
 
-# Define text generation task
-
-task = "text-generation"  
-
-# Specify model name
-
-model_name = "gpt2"  
-
-# Load the pre-trained GPT-2 model
-
-generator = pipeline(task, model=model_name)  
+# Install PyTorch and Transformers in user space
+!pip install --user --upgrade torch transformers
 
 ```
 
-5️⃣  Generate text based on a given prompt:
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_69139728152c8191b180c23ce178069c)  
+
+4️⃣ Load GPT-2 and generate text:
 
 ```python
 
-# Define input prompt
+from transformers import pipeline
 
-prompt = "Once upon a time, in a futuristic city,"  
+# Load GPT-2 text-generation pipeline
+generator = pipeline("text-generation", model="gpt2")
 
-# Set maximum number of new tokens
+# Define prompt
+prompt = "Once upon a time, in a futuristic city,"
 
-max_tokens = 50  
+# Generate text
+max_tokens = 50
+output = generator(prompt, max_new_tokens=max_tokens, do_sample=True, temperature=0.8)
 
-# Generate text based on prompt
-
-output = generator(prompt, max_new_tokens=max_tokens)  
-
-# Extract generated text
-
-generated_story = output[0]['generated_text']  
-# Print generated story
-
-print("Generated Story:")  
-
-print(generated_story)  
+# Extract and print generated story
+generated_story = output[0]['generated_text']
+print("Generated Story:")
+print(generated_story)
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb626a-2720-800b-a4a0-1f4f7f831651)
+
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/690db980-51b4-8010-b71d-b51dc8111271)
 
 
 6️⃣  **Click Run (▶) and check the output!** 
@@ -281,21 +240,28 @@ automatically.
 1️⃣  Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣  Copy and paste the following code:  
 
-🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb63d0-c008-800b-b164-b056dd7579cc)
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/share/690da059-5f74-8010-b13d-6322a2ddc3f1)
 
 3️⃣  Extract app names and format them into prompts:
 
 ```python
 
-# Extract app names from dataset
+import pandas as pd
 
-app_names = playstore_df['App Name'].dropna()  
+# Load dataset into DataFrame variable 'df'
+df = pd.read_csv('~/playstore_data/Google-Playstore.csv')
 
-# Convert app names into prompts for description generation
+# Extract non-null app names from the DataFrame
+app_names = df['App Name'].dropna()
 
-app_descriptions = [f"{str(app)} is an app that " for app in app_names]  
+# Create prompts for text generation based on app names
+app_descriptions = [f"{str(app)} is an app that " for app in app_names]
+
+# Optional: print first 10 prompts to verify
+print(app_descriptions[:10])  
 
 ```
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_691177a8f038819190e6ee7396e94c8d)  
 
 4️⃣  Use GPT-2 to generate descriptions for each app:
 
@@ -315,22 +281,20 @@ outputs = generator(selected_apps, max_new_tokens=max_description_tokens)
 
 ```
 
+🔗  [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_691177d6ad9481919976a9af79103e3a)  
 
 5️⃣  Print generated app descriptions:
 
 ```python
 
 # Print generated descriptions for each app
-
-print("Generated App Descriptions:")  
-for app, output in zip(playstore_df['App Name'][:10], outputs):  
-
-    generated_text = output[0]['generated_text']  
-
+print("Generated App Descriptions:")
+for app, output in zip(df['App Name'][:10], outputs):
+    generated_text = output[0]['generated_text']
     print(f"{app}: {generated_text}")  
 
 ```
-🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/67eb6438-a558-800b-9d3f-3b879acb5820)
+🔗  [ChatGPT explanation for the code](https://chatgpt.com/share/690061c2-c3f4-8010-835e-4644c8e21ad8)
 
 
 6️⃣  **Click Run (▶) and check the output!** 
