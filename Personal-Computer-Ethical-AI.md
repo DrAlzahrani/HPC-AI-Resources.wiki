@@ -35,10 +35,10 @@ By the end of this session, you'll know how to **detect bias in AI**, **make AI 
 
 ## 📚 2. Hands-on Experiment - Detecting AI Bias in Hiring
 
-## 🚀 **Step 1: Open [Google Colab](https://colab.research.google.com/)** 
+## 🚀 **Step 1: Open Google Colab** 
  
 1️⃣ **Open your browser** and go to **[Google Colab](https://colab.research.google.com/)**.  
-
+🔹 Make sure you are signed into your Google account. You need a Google account to create and save notebooks.  
 2️⃣ **Click** **+ New notebook** to create a new notebook.  
 
 
@@ -48,7 +48,7 @@ By the end of this session, you'll know how to **detect bias in AI**, **make AI 
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
  
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4b9ba-2f64-8011-b888-bff6849b1cf0)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/690e3985-059c-8010-95c5-131d45e25a65)
 
 ```python
 import pandas as pd
@@ -63,15 +63,15 @@ df = pd.DataFrame(data)
 print(df)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/685de042-7c6c-8000-8010-d6410cc8d05d)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690e3a4b-dc54-8010-91cb-5ba005b33c5f)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
 ✅ Notice that all males were hired, and all females were rejected—the dataset is biased!
 
-🎯 Challenge: Make your own *intentionally biased* dataset. Try adding only one female and make her always rejected. Or create a world where AI only hires people named "Zorg." 🤖🚫
+🎯 **Challenge:** Create your own unfair dataset. Try adding just one female and make her always rejected. Or create a world where AI only hires people named "Zorg" 🤖🚫
 
-💡 Extra Tip: Edit the `data = {...}` section and see how badly AI can behave when trained on unfair data!
+💡 **Tip:** Change the `data = {...}` section and see how the AI’s results can become unfair when the data is unbalanced.
 
 
 ## 📌 **Step 3: Train the Biased AI Model**  
@@ -80,7 +80,7 @@ print(df)
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4ba58-c7c8-8011-9b89-7f5790e04de8)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff675d-e99c-8010-a258-6b7ead6d4569)
 
 ```python
 from sklearn.tree import DecisionTreeClassifier
@@ -123,7 +123,7 @@ except ValueError as e:
     print(e)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e4ba1d-9d8c-8011-a77a-587d72832a28)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69025b84-59ec-8010-9f46-a95ef6b05368)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -138,7 +138,7 @@ Now, let's **train AI with fair data** by **balancing the dataset**.
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
 2️⃣ Copy and paste the following into the new code cell.             
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67e4baee-d64c-8011-95f5-ece8cd8f45a0)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/68ff6895-1fdc-8010-b0c7-19b753c6081f)
 
 ```python
 # Create a fair dataset (equal male & female hiring)
@@ -165,7 +165,7 @@ except ValueError as e:
     print(e)
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/685e1c5a-cf80-8000-a2bc-dc4f1d54e621)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69025b84-59ec-8010-9f46-a95ef6b05368)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
