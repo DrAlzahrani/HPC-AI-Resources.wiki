@@ -133,29 +133,25 @@ import torch
 import torchvision
 import torchvision.transforms as transforms
 
-
-# Ensure the dataset directory exists before os.makedirs
-root = "~/datasets"
+# Expand root path correctly
+root = os.path.expanduser("~/datasets")
 os.makedirs(root, exist_ok=True)
 
-
-# Device before device definition
+# Device selection
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-
-# Transforms (keep the original settings)
+# Transform settings
 transform = transforms.Compose([
     transforms.Resize((256, 256)),
     transforms.ToTensor(),
     transforms.Normalize((0.5, 0.5, 0.5), (0.5, 0.5, 0.5))
 ])
 
-
-# Datasets (same as original; no 'small' flag)
+# Use small=True to stay well below HPC quota
 train_dataset = torchvision.datasets.Places365(
     root=root,
     split="train-standard",
-    small=False,
+    small=True,
     transform=transform,
     download=True
 )
@@ -163,13 +159,11 @@ train_dataset = torchvision.datasets.Places365(
 val_dataset = torchvision.datasets.Places365(
     root=root,
     split="val",
-    small=False,
+    small=True,
     transform=transform,
     download=True
 )
 
-
-# DataLoaders (only change: num_workers=0 for JupyterHub stability)
 train_loader = torch.utils.data.DataLoader(
     train_dataset,
     batch_size=512,
@@ -186,8 +180,7 @@ val_loader = torch.utils.data.DataLoader(
     pin_memory=True
 )
 
-
-print(f"Dataset loaded: Places365 with {len(train_dataset)} training images.")
+print(f"Dataset loaded (small version): {len(train_dataset)} training images.")
 
 ```
 
