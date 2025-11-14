@@ -135,7 +135,7 @@ import torchvision.transforms as transforms
 
 
 # Ensure the dataset directory exists before os.makedirs
-root = "/scratch/datasets"
+root = "~/datasets"
 os.makedirs(root, exist_ok=True)
 
 
@@ -281,7 +281,41 @@ print("Model created!")
 
 ### **➕🐍 Add a New Code Cell**    
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
-2️⃣ Copy and paste the following code:   
+2️⃣ Copy and paste the following code:  
+
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_6916c6a8e67081918678b4f8cadf9eb4)
+
+```python
+
+from torchvision import datasets, transforms
+from torch.utils.data import DataLoader
+
+# Transform (same as training)
+transform = transforms.Compose([
+    transforms.Resize((256, 256)),
+    transforms.ToTensor(),
+])
+
+root = "./places365_small"
+
+# Use the small dataset to avoid HPC timeouts
+test_dataset = datasets.Places365(
+    root=root,
+    split="val",
+    small=True,
+    transform=transform,
+    download=True
+)
+
+test_loader = DataLoader(test_dataset, batch_size=32, shuffle=False)
+
+print("Test loader created with", len(test_dataset), "samples.")
+
+```
+
+3️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
+4️⃣ Copy and paste the following code:  
+ 
 
 🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69013146-e4e4-8010-b22b-5d01493dd7fb)
 
