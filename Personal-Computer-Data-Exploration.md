@@ -244,7 +244,7 @@ plt.show()  # Show the graph
 🚀 Next Workshop: [🤖 Simple ML Model! ](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-simple-ml)
 
 ### 🔗 **Additional AI Resources** 📚   
-- [Google Colab Guide](https://colab.research.google.com/#)     
+- [Google Colab Guide](https://colab.research.google.com/notebooks/intro.ipynb)     
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>
 - [W3Schools Data Science Introduction](https://www.w3schools.com/datascience/ds_introduction.asp)
 - [Microsoft Foundations of data science for machine learning](https://learn.microsoft.com/en-us/training/paths/machine-learning-foundations-using-data-science/)
