@@ -426,7 +426,7 @@ inspect_retrieved_documents(query)
 
 ### 🔗 **Additional AI Resources** 📚   
 
-- [Google Colab Guide](https://colab.research.google.com/)     
+- [Google Colab Guide](https://colab.research.google.com/notebooks/intro.ipynb)     
 - [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>       
 - [Microsoft: AI for Beginners](https://microsoft.github.io/AI-For-Beginners/?id=other-curricula)
 - [Microsoft: RAG and Knowledge Retrieval Fundamentals](https://learn.microsoft.com/en-us/shows/rag-time-ai-learning/rag-and-knowledge-retrieval-fundamentals)
