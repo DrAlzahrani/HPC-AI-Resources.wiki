@@ -61,14 +61,24 @@ We will use CSUSB’s High-Performance Computing (HPC) system to run our AI code
 
 Let’s get you authenticated! Here’s how:
 
-1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at [CSUSB](https://csusb.edu/). If not, follow the steps [here](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC).<br>
+1️⃣ Go to [CSUSB HPC](https://csusb-hpc.nrp-nautilus.io/) if you're a student or teacher at [CSUSB](https://csusb.edu/). If not, follow the steps [here](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/Extra-Steps-to-Connect-to-HPC).<br>
 2️⃣ Click CI Logon to log in using your school account.<br>
+⚠️ Reminder: If your server is still running from the last workshop, make sure to shut it down to adjust the HPC settings. Go to **File > Hub Control Panel > Stop Server** to properly shut it down.<br>
 3️⃣ Select GPU & Image.<br>
 
-Once logged in:
-- Under **GPU Type**, select **RTX A5000**.
-- Choose **2 GPU cores**.
-- In the **Image selection**, pick **Stack PyTorch 2**.
+Once logged in under **Advanced Options**, set the following values:  
+
+- **GPUs**: 1
+
+- **GPU Type**: **RTX A5000**
+
+- **Cores**: 4 (default)
+
+- **RAM**: 16 GB (default)
+
+- In the **Image selection**, pick **Stack PyTorch 2**.  
+
+⚠️ Tip: If you see an error about “Insufficient GPU” or no nodes available, it means the selected GPU is currently busy. You can either try again later or select a different GPU type to continue.
 
 4️⃣ After logging in, Welcome to JupyterLab
 
@@ -78,7 +88,7 @@ Once logged in:
 
 Once we have access to JupyterHub we can begin loading our dataset!
 
-## 🖥️ **Step 2**: Launch Your JupyterHub Server
+## 🖥️ **Step 1**: Launch Your JupyterHub Server
 
 Your HPC Jupyter environment is ready—let’s start coding!
 
@@ -96,14 +106,14 @@ Your HPC Jupyter environment is ready—let’s start coding!
 
 3️⃣ Run Your Code & Save Your Work
 
-- Type your Python code and press Shift + Enter to run.
+- Type your Python code and press **Shift + Enter** to run or **Click Run** (▶).
 - Save often to keep your work safe! 💾
 
-❓ **Why Use 2 GPU Cores and RTX A5000?**
+❓ **Why Use a RTX A5000 GPU?**
 
 - We are working with **huge datasets** that require powerful GPUs for efficient computation. 
 
-## 📂 Step 3: Load the Places365 Dataset
+## 📂 Step 2: Load the Places365 Dataset
 
 🏞️ **Places365** (PyTorch)
 - A large-scale dataset used for **scene classification**.
@@ -115,63 +125,73 @@ Your HPC Jupyter environment is ready—let’s start coding!
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb5fc0-ff70-8002-b5ee-04d1b45f45a3)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/s/t_6913b566a5048191b1e186a6ba46b621)
 
 ```python
-import torch  # Import PyTorch library
-import torchvision  # Import torchvision for dataset handling
-import torchvision.transforms as transforms  # Import transforms for preprocessing
+import os
+import torch
+import torchvision
+import torchvision.transforms as transforms
 
-# Check GPU availability and set the device
+
+# Ensure the dataset directory exists before os.makedirs
+root = "/scratch/datasets"
+os.makedirs(root, exist_ok=True)
+
+
+# Device before device definition
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-# Define dataset transformation pipeline
+
+# Transforms (keep the original settings)
 transform = transforms.Compose([
-    transforms.Resize((256, 256)),  # Resize images to 256x256
-    transforms.ToTensor(),  # Convert images to tensor format
-    transforms.Normalize((0.5,), (0.5,))  # Normalize images to range [-1, 1]
+    transforms.Resize((256, 256)),
+    transforms.ToTensor(),
+    transforms.Normalize((0.5, 0.5, 0.5), (0.5, 0.5, 0.5))
 ])
 
-# Load the Places365 training dataset with transformations applied
+
+# Datasets (same as original; no 'small' flag)
 train_dataset = torchvision.datasets.Places365(
-    root="/scratch/datasets",  # Path to dataset storage
-    split='train-standard',  # Use standard training set
-    download=True,  # Download dataset if not already present
-    transform=transform  # Apply defined transformations
+    root=root,
+    split="train-standard",
+    small=False,
+    transform=transform,
+    download=True
 )
 
-# Load the Places365 validation dataset with the same transformations
-test_dataset = torchvision.datasets.Places365(
-    root="/scratch/datasets",  # Path to dataset storage
-    split='val',  # Use validation set
-    download=True,  # Download dataset if not already present
-    transform=transform  # Apply defined transformations
+val_dataset = torchvision.datasets.Places365(
+    root=root,
+    split="val",
+    small=False,
+    transform=transform,
+    download=True
 )
 
-# Create DataLoader for efficient data processing in training
+
+# DataLoaders (only change: num_workers=0 for JupyterHub stability)
 train_loader = torch.utils.data.DataLoader(
-    train_dataset,  # Use training dataset
-    batch_size=512,  # Process images in batches of 512
-    shuffle=True,  # Shuffle data to improve model learning
-    num_workers=16,  # Use 16 worker threads for data loading
-    pin_memory=True  # Pin memory to optimize data transfer to GPU
+    train_dataset,
+    batch_size=512,
+    shuffle=True,
+    num_workers=0,
+    pin_memory=True
 )
 
-# Create DataLoader for validation dataset
-test_loader = torch.utils.data.DataLoader(
-    test_dataset,  # Use validation dataset
-    batch_size=512,  # Process images in batches of 512
-    shuffle=False,  # No need to shuffle validation set
-    num_workers=16,  # Use 16 worker threads for data loading
-    pin_memory=True  # Pin memory to optimize data transfer to GPU
+val_loader = torch.utils.data.DataLoader(
+    val_dataset,
+    batch_size=512,
+    shuffle=False,
+    num_workers=0,
+    pin_memory=True
 )
 
-# Print dataset information
-print(f"Dataset Loaded: Places365 with {len(train_dataset)} training images")
+
+print(f"Dataset loaded: Places365 with {len(train_dataset)} training images.")
 
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e6ff6d-444c-8009-9b89-fc857a8c9175)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/69013586-91bc-8010-ac1f-45c37d0800f7)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -188,48 +208,66 @@ print(f"Dataset Loaded: Places365 with {len(train_dataset)} training images")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:  
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb6139-6fcc-8009-abd9-0dbf86fa6dd1)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69013690-0fc0-8010-932f-9d9026780b9d)
 
 ```python
-import torch.nn as nn  # Import neural network module from PyTorch
-import torch.optim as optim  # Import optimizers for training
+import torch
+import torch.nn as nn
+import torch.optim as optim
+
+
+# Fallback device assignment
+device = device if 'device' in globals() else torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
 
 # Define a deep convolutional neural network (CNN)
 class DeepCNN(nn.Module):
     def __init__(self):
-        super(DeepCNN, self).__init__()  # Initialize parent class (nn.Module)
-
-        # First convolutional layer: input channels = 3 (RGB), output channels = 64
+        super(DeepCNN, self).__init__()
+        
+        # First convolutional layer: input RGB image (3 channels), output 64 feature maps
         self.conv1 = nn.Conv2d(in_channels=3, out_channels=64, kernel_size=3, stride=1, padding=1)
-        self.relu = nn.ReLU()  # ReLU activation function
-
-        # Second convolutional layer: input channels = 64, output channels = 128
+        self.relu = nn.ReLU()
+        
+        # Second convolutional layer: input 64 feature maps, output 128 feature maps
         self.conv2 = nn.Conv2d(in_channels=64, out_channels=128, kernel_size=3, stride=1, padding=1)
         
-        # Max pooling layer: downsample feature maps by a factor of 2
+        # Max pooling layer to reduce spatial dimensions by half
         self.pool = nn.MaxPool2d(kernel_size=2, stride=2)
-
-        # Fully connected layer 1: flatten input size = (128 * 128 * 128), output size = 1024
-        self.fc1 = nn.Linear(in_features=128 * 128 * 128, out_features=1024)
-
-        # Fully connected layer 2 (output layer): output size = 365 (Places365 categories)
-        self.fc2 = nn.Linear(in_features=1024, out_features=365)
+        
+        # Add global average pooling to avoid gigantic FC
+        self.gap = nn.AdaptiveAvgPool2d((1, 1))  # After GAP: features = 128
+        
+        # Fully connected layers
+        self.fc1 = nn.Linear(128, 1024)
+        self.fc2 = nn.Linear(1024, 365)
 
     def forward(self, x):
-        x = self.pool(self.relu(self.conv1(x)))  # Apply Conv1 -> ReLU -> MaxPool
-        x = self.pool(self.relu(self.conv2(x)))  # Apply Conv2 -> ReLU -> MaxPool
-        x = x.view(-1, 128 * 128 * 128)  # Flatten tensor for fully connected layers
-        x = self.relu(self.fc1(x))  # Fully connected layer with ReLU activation
-        x = self.fc2(x)  # Output layer (logits)
+        # Input: (N, 3, 256, 256)
+        x = self.conv1(x)        # -> (N, 64, 256, 256)
+        x = self.relu(x)
+        x = self.pool(x)         # -> (N, 64, 128, 128)
+        
+        x = self.conv2(x)        # -> (N, 128, 128, 128)
+        x = self.relu(x)
+        x = self.pool(x)         # -> (N, 128, 64, 64)
+        
+        x = self.gap(x)          # -> (N, 128, 1, 1)
+        x = x.view(x.size(0), -1)  # Flatten -> (N, 128)
+        
+        x = self.fc1(x)
+        x = self.relu(x)
+        x = self.fc2(x)
         return x
 
-# Create an instance of DeepCNN and move it to the available device (CPU or GPU)
+
+# Create the model and move it to device
 model = DeepCNN().to(device)
 print("Model created!")
 
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e70195-8e74-8009-a0ed-a0a2a45d024a)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690136f3-40d4-8010-ab66-1674a01a4e6f)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -245,31 +283,42 @@ print("Model created!")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:   
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb6313-c670-8009-9ee8-73e2b7244e3d)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69013146-e4e4-8010-b22b-5d01493dd7fb)
 
 ```python
-# Initialize counters for correct predictions and total samples
+
+import torch
+
+# Fallbacks & sanity checks
+device = device if 'device' in globals() else torch.device("cuda" if torch.cuda.is_available() else "cpu")
+assert 'model' in globals(), "Model instance 'model' not found. Create the model first."
+assert 'test_loader' in globals(), "DataLoader 'test_loader' not found. Create the test loader first."
+
+model.to(device)
+model.eval()
+
 correct = 0
 total = 0
 
-# Disable gradient calculation to save memory and speed up inference
 with torch.no_grad():
-    for inputs, labels in test_loader:  # Iterate through test dataset
-        inputs, labels = inputs.to(device), labels.to(device)  # Move data to GPU (if available)
-        
-        outputs = model(inputs)  # Forward pass: get model predictions
-        
-        _, predicted = torch.max(outputs, 1)  # Get class index with highest score
-        
-        total += labels.size(0)  # Count total samples
-        correct += (predicted == labels).sum().item()  # Count correct predictions
+    for inputs, labels in test_loader:
+        inputs = inputs.to(device, non_blocking=True)
+        labels = labels.to(device, non_blocking=True)
 
-# Calculate test accuracy as a percentage
-accuracy = 100 * correct / total
-print(f"Test Accuracy: {accuracy:.2f}% 🎯")
+        outputs = model(inputs)
+        predicted = outputs.argmax(dim=1)
+        total += labels.size(0)
+        correct += (predicted == labels).sum().item()
+
+if total > 0:
+    accuracy = 100.0 * correct / total
+    print(f"Test Accuracy: {accuracy:.2f}% 🎯")
+else:
+    print("Test set is empty; accuracy is undefined.")
 
 ```
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e701bc-d190-8009-bc0a-009f608566a5)
+
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/690131a2-6e78-8010-83a4-d68b906e2c06)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
@@ -286,27 +335,29 @@ print(f"Test Accuracy: {accuracy:.2f}% 🎯")
 1️⃣ Click **+ Code** in Jupyter Notebook to add a new code cell.  
 2️⃣ Copy and paste the following code:   
 
-🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/67eb6415-ac88-8009-b44c-7d95542aa442)
+🔗 [ChatGPT prompt to generate the code](https://chatgpt.com/share/69013205-5cac-8010-b246-204b61830fe7)
 
 ```python
-import numpy as np  # Import NumPy for numerical operations
+import torch
 
-# Generate a random test image with shape (1, 3, 256, 256) to simulate an input sample
-new_sample = torch.randn(1, 3, 256, 256).to(device)  # Create a random tensor and move to device
+# Fallback & check
+device = device if 'device' in globals() else torch.device("cuda" if torch.cuda.is_available() else "cpu")
+assert 'model' in globals(), "Model instance 'model' not found. Create/load the model first."
 
-# Perform forward pass through the model to get predictions
-prediction = model(new_sample)
+model.to(device)
+model.eval()
 
-# Get the index of the highest probability class
-predicted_class = torch.argmax(prediction, dim=1).item()
+with torch.no_grad():
+    # Random RGB sample shaped like your training input
+    new_sample = torch.randn(1, 3, 256, 256, device=device)
+    prediction = model(new_sample)
+    predicted_class = prediction.argmax(dim=1).item()
 
-# Print the predicted class index
 print(f"Predicted Class: {predicted_class} 🎯")
 
 ```
 
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67e701e2-a2c0-8009-b8df-48fabb92d6b7)
-
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/6901326f-3e60-8010-8c43-3279f4aa7a59)
 
 3️⃣ **Click Run (▶) and check the output!** 
 
